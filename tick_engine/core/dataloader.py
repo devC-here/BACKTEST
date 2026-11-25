@@ -252,12 +252,26 @@ def load_ticks(file_path: Union[str, Path], mmap: bool = True) -> np.ndarray:
 
     elif suffix in ('.parquet', '.pq'):
         import pyarrow.parquet as pq
-        table = pq.read_table(str(file_path), columns=['timestamp', 'bid', 'ask'])
+        table = pq.read_table(str(file_path))
+        col_names = set(table.column_names)
         n = len(table)
         ticks = np.empty(n, dtype=TICK_DTYPE)
-        ticks['timestamp'] = table['timestamp'].to_numpy().astype(np.int64)
-        ticks['bid'] = table['bid'].to_numpy().astype(np.float64)
-        ticks['ask'] = table['ask'].to_numpy().astype(np.float64)
+        if n == 0:
+            return ticks
+        if {'dt', 'b', 'sp'}.issubset(col_names):
+            meta = table.schema.metadata or {}
+            ts0 = int(meta[b'ts0'].decode('ascii'))
+            scale = float(meta[b'scale'].decode('ascii'))
+            dt = table['dt'].to_numpy().astype(np.int64)
+            ticks['timestamp'] = ts0 + np.cumsum(dt)
+            b_i = table['b'].to_numpy().astype(np.int64)
+            sp_i = table['sp'].to_numpy().astype(np.int64)
+            ticks['bid'] = b_i.astype(np.float64) / scale
+            ticks['ask'] = (b_i + sp_i).astype(np.float64) / scale
+        else:
+            ticks['timestamp'] = table['timestamp'].to_numpy().astype(np.int64)
+            ticks['bid'] = table['bid'].to_numpy().astype(np.float64)
+            ticks['ask'] = table['ask'].to_numpy().astype(np.float64)
         return ticks
 
     elif suffix == '.csv':
@@ -496,31 +510,37 @@ def get_week_dataset(
 
     processed_dir.mkdir(parents=True, exist_ok=True)
     target_npy = processed_dir / f"week_{week:02d}.npy"
+    target_pq = processed_dir / f"week_{week:02d}.parquet"
 
     manifest = load_manifest(raw_dir)
     meta = dict(manifest.get(week, {"week": week, "tick_count": 0}))
 
     if target_npy.exists():
         ticks = load_ticks(target_npy, mmap=True)
+    elif target_pq.exists():
+        ticks = load_ticks(target_pq, mmap=False)
     else:
         # Locate raw CSV
         candidates = list(raw_dir.glob(f"week_{week:02d}_*.csv"))
         if not candidates:
-            raise FileNotFoundError(f"Could not find raw weekly CSV for week {week} in {raw_dir}")
+            raise FileNotFoundError(f"Could not find processed .npy/.parquet or raw CSV for week {week} in {processed_dir} / {raw_dir}")
 
         csv_file = candidates[0]
         if auto_convert:
             csv_to_npy(csv_file, target_npy)
             ticks = load_ticks(target_npy, mmap=True)
         else:
-            raise FileNotFoundError(f"Processed .npy not found for week {week} and auto_convert is False")
+            raise FileNotFoundError(f"Processed .npy/.parquet not found for week {week} and auto_convert is False")
 
     warmup_parts = []
     if warmup_prev_weeks > 0 and week > 1:
         for pw in range(max(1, week - int(warmup_prev_weeks)), week):
             pw_npy = processed_dir / f"week_{pw:02d}.npy"
+            pw_pq = processed_dir / f"week_{pw:02d}.parquet"
             if pw_npy.exists():
                 warmup_parts.append(load_ticks(pw_npy, mmap=True))
+            elif pw_pq.exists():
+                warmup_parts.append(load_ticks(pw_pq, mmap=False))
             elif auto_convert:
                 pw_cands = list(raw_dir.glob(f"week_{pw:02d}_*.csv"))
                 if pw_cands:
@@ -528,8 +548,13 @@ def get_week_dataset(
                     warmup_parts.append(load_ticks(pw_npy, mmap=True))
     elif warmup_prev_week_ticks > 0 and week > 1:
         prev_npy = processed_dir / f"week_{week-1:02d}.npy"
+        prev_pq = processed_dir / f"week_{week-1:02d}.parquet"
+        prev_ticks = None
         if prev_npy.exists():
             prev_ticks = load_ticks(prev_npy, mmap=True)
+        elif prev_pq.exists():
+            prev_ticks = load_ticks(prev_pq, mmap=False)
+        if prev_ticks is not None:
             warmup_slice = prev_ticks[-warmup_prev_week_ticks:] if len(prev_ticks) > warmup_prev_week_ticks else prev_ticks
             warmup_parts.append(warmup_slice)
 

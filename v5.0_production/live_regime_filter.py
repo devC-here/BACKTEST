@@ -21,7 +21,8 @@ from typing import Dict, Any, Tuple, Optional, Union
 import numpy as np
 import pandas as pd
 
-_ROOT_DIR = Path(__file__).resolve().parent
+_cur = Path(__file__).resolve()
+_ROOT_DIR = next((p for p in _cur.parents if (p / "tick_engine").exists()), _cur.parent)
 if str(_ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(_ROOT_DIR))
 

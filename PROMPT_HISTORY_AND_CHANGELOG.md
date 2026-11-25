@@ -9788,3 +9788,20 @@ esults/non_usdjpy_regime_audit.json with pair-by-pair breakdowns.
   - Authored artifact `V50_CAUSAL_FLEET_AND_SWARM_REBUILD_REPORT.md` and synced `LIVE_DEPLOYMENT_REGIME_SPECIFICATION_AND_FORMULAS.md`.
 
 ---
+
+## Turn 269: Hybrid CPU-Only Kaggle + Local `v5.0_production/` Expansion Attempt, Gate-6 Upgrade & Full Verification
+- **Timestamp**: `2026-11-25 13:05:00 IST`
+- **User Prompts**:
+  > *"well . then lets start finding statergies for v5.0 ( make new folder and transfer these statergies there , and we are going to use 30:70 data split as we do , any question i'll clarify then we can start )"*
+  > *"sorry , to intrrept you but we setup connection with kaggle ssh , you can use that to done work fast by sharing computation work"*
+
+- **Assistant Response**:
+  Initialized [`v5.0_production/`](v5.0_production/) and [`results/v5_production_manifests/`](results/v5_production_manifests/) by transferring verified Slots 1–4 (`AUDCAD`, `EURUSD`, `GBPJPY`, `USDCAD`; `USDJPY` permanently excluded) while leaving `v5.0/` intact. Upgraded `scripts/verify_strategy_candidate.py` with Gate 6 (`--require-stress-5of5`, enforcing survival on 5/5 broker stress profiles) and `--fast-fail-holdout`. Using hybrid CPU-only Kaggle Shards 1–3 (`devchaudharyyyy/trd-v5p-mine-shard-1..3`, 0% GPU/TPU) + local `EURUSD` Discovery screening on Weeks 1..210 across all 9 non-USDJPY pairs, completed a Wave-2 root-cause miner upgrade (`_BarPosLock`, weekly Friday EOD forced closes, `1.10x/1.55x` spread cushions, L/S symmetry, `>=3/4` positive years + `2024` recency, adaptive ATR stops, 14 low-DOF archetypes) producing `17` orthogonal Discovery setups across 6 pairs (`140.3s`). Under full 7-gate raw-tick certification (`752.6s`, `results/v5_production_mining_summary.json`), `17/17` passed Gate 0 (`0` lookahead violations) and Gate 5 (`<50%` overlap / `<0.50` corr), while `0/17` simultaneously satisfied Holdout PF `>= 1.20`, Ex-Top-3 `> 0`, and `5/5` Stress (`EURGBP H4_BB_EMA_MR` nearest at `37tr`, `PF 1.35`, `+91.1p`, `5/5` Stress, Ex-Top-3 `-31.0p`). Retained Slots 1–4 cleanly without relaxing Holdout gates, recalibrated the 5-state regime bundle (`results/v5_production_regime_report.json`; Base Holdout `151tr` PF `1.68` `+1,136.2p` vs Gated `111tr` PF `1.59` `+831.7p`), ran causal 20-slot MTM portfolio simulation (`results/v5_production_portfolio_simulation.json`; `no_cut__risk_0.5pct` `+25.27%`, Sharpe `2.12`, PF `1.77`, Max DD `3.09%`), and verified all 5 test suites passing (`12/12` unittest, `7/7` pytest, `5/5` regime integration, and both regime self-tests).
+
+- **Changes Done Respectively**:
+  - Initialized [`v5.0_production/`](v5.0_production/) (`FLEET_MANIFEST.json` with `stress_tier` annotations, `README.md`, synced `live_regime_filter.py` with ancestor root resolution, `trade_controller.py`, `run_portfolio_simulation.py`, and Slots `1..4`) and removed transient candidate files.
+  - Added `--require-stress-5of5` and `--fast-fail-holdout` to `scripts/verify_strategy_candidate.py`.
+  - Generated and verified `results/v5_production_mining_summary.json`, `results/v5_production_regime_report.json`, and `results/v5_production_portfolio_simulation.json`.
+  - Authored artifact `V50_PRODUCTION_EXPANDED_FLEET_REPORT.md` and synced `LIVE_DEPLOYMENT_REGIME_SPECIFICATION_AND_FORMULAS.md`.
+
+---

@@ -280,16 +280,16 @@ def certify_strategy(
 
     if mode == "holdout":
         target_weeks = get_complete_split_weeks(sym, "holdout_test_30")
-        split_version = "canonical_continuous_holdout_30 (Weeks 211..300)"
-        start_w, end_w = 211, 300
+        start_w, end_w = (min(target_weeks), max(target_weeks)) if target_weeks else (101, 200)
+        split_version = f"canonical_middle_100_holdout (Weeks {start_w}..{end_w})"
     elif mode == "discovery":
         target_weeks = get_complete_split_weeks(sym, "discovery_70")
-        split_version = "canonical_continuous_discovery_70 (Weeks 1..210)"
-        start_w, end_w = 1, 210
+        start_w, end_w = (min(target_weeks), max(target_weeks)) if target_weeks else (1, 300)
+        split_version = "canonical_outer_200_discovery (Weeks 1..100, 201..300)"
     else:
-        target_weeks = get_complete_split_weeks(sym, "discovery_70") + get_complete_split_weeks(sym, "holdout_test_30")
-        split_version = "canonical_continuous_full_300 (Weeks 1..300)"
-        start_w, end_w = 1, 300
+        target_weeks = sorted(set(get_complete_split_weeks(sym, "discovery_70") + get_complete_split_weeks(sym, "holdout_test_30")))
+        start_w, end_w = (min(target_weeks), max(target_weeks)) if target_weeks else (1, 300)
+        split_version = f"canonical_full_active (Weeks {start_w}..{end_w})"
 
     print(f"Evaluating across {len(target_weeks)} quality-certified trading weeks...")
 
@@ -298,6 +298,12 @@ def certify_strategy(
     t0 = time.time()
 
     for w in target_weeks:
+        # Clamp rolling warmup across Week 200 -> Week 201 seam so Discovery never reads Holdout ticks
+        eff_warmup = (
+            (w - 201)
+            if (mode == "discovery" and 201 <= w < 201 + WARMUP_PREV_WEEKS)
+            else WARMUP_PREV_WEEKS
+        )
         res = evaluate_week_causal(
             strat_cls=strat_cls,
             symbol=sym,
@@ -306,7 +312,7 @@ def certify_strategy(
             comm_pips=comm_pips,
             slip_pips=slip_pips,
             enforce_subsequent_tick=True,
-            warmup_prev_weeks=WARMUP_PREV_WEEKS,
+            warmup_prev_weeks=eff_warmup,
             run_stress_profiles=run_stress,
         )
         if run_stress:

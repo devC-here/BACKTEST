@@ -1,0 +1,193 @@
+"""
+Shared Strictly-Causal TA Strategy Library (`ta_edge_sop.lib`)
+===============================================================
+
+Example (writing a new causal family):
+```python
+from ta_edge_sop.lib import (
+    ensure_base_ind, zscore, session_mask, cartesian_grid, dispatch_family_signals
+)
+
+def precompute_my_fam(fam, ctx, ind):
+    ensure_base_ind(ctx, ind)
+    ind["z20"] = zscore(ind["c"], 20)
+    return ind
+
+def my_fam_signals(ind, params, base_ok):
+    ok = base_ok & session_mask(ind["o_hr"], params["sess"])
+    return ok & (ind["z20"] < -2.0), ok & (ind["z20"] > 2.0), None, None
+```
+"""
+from __future__ import annotations
+
+from ta_edge_sop.lib.execution import (
+    MODULAR_SWARM_PREFIXES,
+    MR_EXIT_PREFIXES,
+    SWING_EXIT_PREFIXES,
+    apply_exit_profile,
+    apply_side_filter,
+    arm_pullback_limit_entries,
+    arm_stop_breakout_entries,
+    build_empty_signals,
+    cartesian_grid,
+    dispatch_family_signals,
+    finalize_signals,
+)
+from ta_edge_sop.lib.indicators import (
+    HTF_REGIME_KEYS,
+    adx,
+    alligator,
+    anchored_vwap_swing,
+    anchored_vwap_weekly,
+    aroon,
+    atr,
+    awesome_osc,
+    body_ratio,
+    bollinger,
+    calc_ibs,
+    causal_atr_renko,
+    causal_vol_clock_bars,
+    choppiness_index,
+    donchian_prev,
+    efficiency_ratio,
+    ehlers_fisher,
+    ehlers_supersmoother,
+    ema,
+    ensure_base_ind,
+    garman_klass_vol,
+    heikin_ashi_causal,
+    hma,
+    kalman_1d,
+    kama,
+    keltner,
+    linreg_channel,
+    linreg_slope,
+    mfi_tick,
+    obv_tick,
+    psar,
+    resolve_c_dow,
+    resolve_dom,
+    resolve_session_hours,
+    resolve_ts_ms,
+    resolve_vol,
+    roc,
+    rolling_ou_halflife,
+    rolling_std,
+    rsi,
+    semivariance_ratio,
+    session_mask,
+    shift_past,
+    sma,
+    stoch_rsi,
+    trix,
+    variance_ratio,
+    vidya,
+    vortex,
+    weekly_open_series,
+    wma,
+    zscore,
+)
+from ta_edge_sop.lib.kaggle_wave import (
+    CODE_SYNC_SLUG,
+    get_10yr_datasets,
+    get_instance_info,
+    make_strategy_meta,
+    run_kaggle_cli,
+    sync_all_accounts,
+    validate_wave_script_ast,
+)
+from ta_edge_sop.lib.validation import (
+    DEFAULT_SPREAD_LIMITS,
+    TICK_DTYPE,
+    compute_account_metrics,
+    evaluate_ta_candidate,
+    grade_dual_era_viability,
+    load_symbol_tf_segments,
+    smoke_test_rendered_strategy,
+    verify_family_causality,
+)
+
+__all__ = [
+    # indicators
+    "HTF_REGIME_KEYS",
+    "adx",
+    "alligator",
+    "anchored_vwap_swing",
+    "anchored_vwap_weekly",
+    "aroon",
+    "atr",
+    "awesome_osc",
+    "body_ratio",
+    "bollinger",
+    "calc_ibs",
+    "causal_atr_renko",
+    "causal_vol_clock_bars",
+    "choppiness_index",
+    "donchian_prev",
+    "efficiency_ratio",
+    "ehlers_fisher",
+    "ehlers_supersmoother",
+    "ema",
+    "ensure_base_ind",
+    "garman_klass_vol",
+    "heikin_ashi_causal",
+    "hma",
+    "kalman_1d",
+    "kama",
+    "keltner",
+    "linreg_channel",
+    "linreg_slope",
+    "mfi_tick",
+    "obv_tick",
+    "psar",
+    "resolve_c_dow",
+    "resolve_dom",
+    "resolve_session_hours",
+    "resolve_ts_ms",
+    "resolve_vol",
+    "roc",
+    "rolling_ou_halflife",
+    "rolling_std",
+    "rsi",
+    "semivariance_ratio",
+    "session_mask",
+    "shift_past",
+    "sma",
+    "stoch_rsi",
+    "trix",
+    "variance_ratio",
+    "vidya",
+    "vortex",
+    "weekly_open_series",
+    "wma",
+    "zscore",
+    # execution
+    "MODULAR_SWARM_PREFIXES",
+    "MR_EXIT_PREFIXES",
+    "SWING_EXIT_PREFIXES",
+    "apply_exit_profile",
+    "apply_side_filter",
+    "arm_pullback_limit_entries",
+    "arm_stop_breakout_entries",
+    "build_empty_signals",
+    "cartesian_grid",
+    "dispatch_family_signals",
+    "finalize_signals",
+    # validation
+    "DEFAULT_SPREAD_LIMITS",
+    "TICK_DTYPE",
+    "compute_account_metrics",
+    "evaluate_ta_candidate",
+    "grade_dual_era_viability",
+    "load_symbol_tf_segments",
+    "smoke_test_rendered_strategy",
+    "verify_family_causality",
+    # kaggle_wave
+    "CODE_SYNC_SLUG",
+    "get_10yr_datasets",
+    "get_instance_info",
+    "make_strategy_meta",
+    "run_kaggle_cli",
+    "sync_all_accounts",
+    "validate_wave_script_ast",
+]

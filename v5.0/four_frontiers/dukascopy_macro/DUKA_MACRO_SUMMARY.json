@@ -1,0 +1,326 @@
+{
+  "pipeline": "DUKASCOPY_MACRO_MINING",
+  "results": [
+    {
+      "symbol": "AAPL",
+      "mode": "macro28",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2017_2019",
+        "era_2021_2026"
+      ],
+      "tested_configs": 12844,
+      "disc_survivors": 62,
+      "comp_survivors": 14,
+      "holdout_finalists": 19,
+      "certified_count": 1,
+      "strategies_saved": 1,
+      "elapsed_s": 339.4
+    },
+    {
+      "symbol": "BCOUSD",
+      "mode": "macro28",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 13234,
+      "disc_survivors": 35,
+      "comp_survivors": 7,
+      "holdout_finalists": 13,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 282.5
+    },
+    {
+      "symbol": "FRXEUR",
+      "mode": "macro28",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 13240,
+      "disc_survivors": 0,
+      "comp_survivors": 2,
+      "holdout_finalists": 1,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 182.8
+    },
+    {
+      "symbol": "HKXHKD",
+      "mode": "macro28",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 13220,
+      "disc_survivors": 3,
+      "comp_survivors": 8,
+      "holdout_finalists": 8,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 233.2
+    },
+    {
+      "symbol": "MSFT",
+      "mode": "macro28",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2017_2019",
+        "era_2021_2026"
+      ],
+      "tested_configs": 12853,
+      "disc_survivors": 164,
+      "comp_survivors": 16,
+      "holdout_finalists": 20,
+      "certified_count": 2,
+      "strategies_saved": 2,
+      "elapsed_s": 454.9
+    },
+    {
+      "symbol": "NGASUSD",
+      "mode": "macro28",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 13218,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 122.1
+    },
+    {
+      "symbol": "SPXUSD",
+      "mode": "macro28",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 13248,
+      "disc_survivors": 23,
+      "comp_survivors": 8,
+      "holdout_finalists": 14,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 409.4
+    },
+    {
+      "symbol": "UKXGBP",
+      "mode": "macro28",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 13224,
+      "disc_survivors": 5,
+      "comp_survivors": 2,
+      "holdout_finalists": 3,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 222.9
+    },
+    {
+      "symbol": "WTIUSD",
+      "mode": "macro28",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 13236,
+      "disc_survivors": 54,
+      "comp_survivors": 9,
+      "holdout_finalists": 16,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 384.9
+    },
+    {
+      "symbol": "XAGUSD",
+      "mode": "macro28",
+      "accelerator": "CUDA:Tesla T4 (4 host vCPUs)",
+      "eras": [
+        "era_2015_2019",
+        "era_2021_2026"
+      ],
+      "tested_configs": 13239,
+      "disc_survivors": 0,
+      "comp_survivors": 1,
+      "holdout_finalists": 1,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 200.1
+    },
+    {
+      "symbol": "XAUUSD",
+      "mode": "macro28",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2015_2019",
+        "era_2021_2026"
+      ],
+      "tested_configs": 8806,
+      "disc_survivors": 33,
+      "comp_survivors": 7,
+      "holdout_finalists": 12,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 853.0
+    },
+    {
+      "symbol": "AAPL",
+      "mode": "micro12",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2017_2019",
+        "era_2021_2026"
+      ],
+      "tested_configs": 5230,
+      "disc_survivors": 3,
+      "comp_survivors": 3,
+      "holdout_finalists": 4,
+      "certified_count": 2,
+      "strategies_saved": 2,
+      "elapsed_s": 306.7
+    },
+    {
+      "symbol": "BCOUSD",
+      "mode": "micro12",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 5421,
+      "disc_survivors": 5,
+      "comp_survivors": 1,
+      "holdout_finalists": 2,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 187.0
+    },
+    {
+      "symbol": "FRXEUR",
+      "mode": "micro12",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 5418,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 105.5
+    },
+    {
+      "symbol": "HKXHKD",
+      "mode": "micro12",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 5469,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 116.0
+    },
+    {
+      "symbol": "NGASUSD",
+      "mode": "micro12",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 5466,
+      "disc_survivors": 1,
+      "comp_survivors": 0,
+      "holdout_finalists": 1,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 110.0
+    },
+    {
+      "symbol": "SPXUSD",
+      "mode": "micro12",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 5469,
+      "disc_survivors": 13,
+      "comp_survivors": 1,
+      "holdout_finalists": 2,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 260.8
+    },
+    {
+      "symbol": "UKXGBP",
+      "mode": "micro12",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 5388,
+      "disc_survivors": 1,
+      "comp_survivors": 1,
+      "holdout_finalists": 2,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 303.9
+    },
+    {
+      "symbol": "WTIUSD",
+      "mode": "micro12",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2013_2019",
+        "era_2021_2024"
+      ],
+      "tested_configs": 5430,
+      "disc_survivors": 11,
+      "comp_survivors": 7,
+      "holdout_finalists": 10,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 680.2
+    },
+    {
+      "symbol": "XAGUSD",
+      "mode": "micro12",
+      "accelerator": "CPU:CPU (4 vCPUs)",
+      "eras": [
+        "era_2015_2019",
+        "era_2021_2026"
+      ],
+      "tested_configs": 5449,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 99.3
+    }
+  ],
+  "total_certified": 5
+}

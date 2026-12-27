@@ -1,0 +1,19 @@
+{
+  "id": "devchaudharyyyy/trd-k1-s54-gpu2-idx-ukx-frx",
+  "title": "TRD K1 S54 GPU2 IDX UKX FRX",
+  "code_file": "run_s54_idx_gb.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "devchaudharyyy2/trd-10yr-macro-ukxgbp",
+    "devchaudharyyy2/trd-10yr-macro-frxeur",
+    "devchaudharyyyy/trd-10yr-code-sync"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

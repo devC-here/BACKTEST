@@ -1,0 +1,157 @@
+{
+  "slot": "w10_gpu2_indices6",
+  "symbols": [
+    "DJI30",
+    "FRXEUR",
+    "GER40",
+    "HKXHKD",
+    "SPXUSD",
+    "UKXGBP"
+  ],
+  "symbol_era_spans": [
+    {
+      "symbol": "DJI30",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357569001001,
+      "max_ts_ms": 1578086099889,
+      "holdout_min_ts_ms": 1428274800173,
+      "holdout_max_ts_ms": 1507319999839,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 127024692
+    },
+    {
+      "symbol": "DJI30",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609714800379,
+      "max_ts_ms": 1728072898121,
+      "holdout_min_ts_ms": 1647208810738,
+      "holdout_max_ts_ms": 1689970497863,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 179144401
+    },
+    {
+      "symbol": "FRXEUR",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357545607977,
+      "max_ts_ms": 1578085199108,
+      "holdout_min_ts_ms": 1428386432583,
+      "holdout_max_ts_ms": 1507319998786,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 72469024
+    },
+    {
+      "symbol": "FRXEUR",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609743610148,
+      "max_ts_ms": 1728071995757,
+      "holdout_min_ts_ms": 1647241200082,
+      "holdout_max_ts_ms": 1689969599985,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 37909768
+    },
+    {
+      "symbol": "GER40",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357545743374,
+      "max_ts_ms": 1578085199602,
+      "holdout_min_ts_ms": 1428386405670,
+      "holdout_max_ts_ms": 1507319998499,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 114479501
+    },
+    {
+      "symbol": "GER40",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609714949867,
+      "max_ts_ms": 1728072000140,
+      "holdout_min_ts_ms": 1647212402041,
+      "holdout_max_ts_ms": 1689969595251,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 89847691
+    },
+    {
+      "symbol": "HKXHKD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357518559565,
+      "max_ts_ms": 1578070797113,
+      "holdout_min_ts_ms": 1428386401710,
+      "holdout_max_ts_ms": 1507304697787,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 57966702
+    },
+    {
+      "symbol": "HKXHKD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609722900738,
+      "max_ts_ms": 1728061199685,
+      "holdout_min_ts_ms": 1647220500297,
+      "holdout_max_ts_ms": 1689958797725,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 37784113
+    },
+    {
+      "symbol": "SPXUSD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357570206096,
+      "max_ts_ms": 1578086095329,
+      "holdout_min_ts_ms": 1428274800215,
+      "holdout_max_ts_ms": 1507319999703,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 58206260
+    },
+    {
+      "symbol": "SPXUSD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609714801137,
+      "max_ts_ms": 1728072894801,
+      "holdout_min_ts_ms": 1647208810071,
+      "holdout_max_ts_ms": 1689970494031,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 66657684
+    },
+    {
+      "symbol": "UKXGBP",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357530693125,
+      "max_ts_ms": 1578085199126,
+      "holdout_min_ts_ms": 1428386445566,
+      "holdout_max_ts_ms": 1507319999645,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 79574630
+    },
+    {
+      "symbol": "UKXGBP",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609722010338,
+      "max_ts_ms": 1728072000129,
+      "holdout_min_ts_ms": 1647212400044,
+      "holdout_max_ts_ms": 1689969600035,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 59586513
+    }
+  ]
+}

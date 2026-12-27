@@ -1,0 +1,14 @@
+{
+  "shards": [
+    "indices"
+  ],
+  "audits": [],
+  "missing_symbols": [
+    "UKXGBP",
+    "FRXEUR",
+    "HKXHKD",
+    "SPXUSD"
+  ],
+  "total_parquets": 0,
+  "total_bytes": 0
+}

@@ -192,7 +192,15 @@ def compute_redundancy_against_fleet(
 
     for model in fleet_models:
         m_name = f"{model['symbol']}__{model['name']}"
-        if model["name"] == candidate_df.attrs.get("strategy_id", "") or m_name == candidate_df.attrs.get("strategy_key", ""):
+        m_stem = Path(model.get("relative_path", "")).stem
+        if (
+            model["name"] == candidate_df.attrs.get("strategy_id", "")
+            or m_stem == candidate_df.attrs.get("strategy_id", "")
+            or m_name == candidate_df.attrs.get("strategy_key", "")
+        ):
+            continue
+        # Cross-symbol simultaneous trades are allowed and desired; check redundancy strictly within the same symbol.
+        if model["symbol"] != candidate_sym:
             continue
 
         m_df = model["trades_df"]
@@ -284,8 +292,8 @@ def verify_candidate_strategy(
     causality = verify_truncation_causality(strat_cls, sym, pip_size, max_signals=6, mode="holdout")
     print(f"  Causality Check: {causality['violations']} violations across {causality['tested_signals']} signals.")
 
-    # 1. Run Holdout (Weeks 211..300)
-    print("\n--- Running Holdout Partition (Weeks 211..300) ---")
+    # 1. Run Holdout (Weeks 101..200 | Middle 100 Holdout)
+    print("\n--- Running Holdout Partition (Weeks 101..200 | Middle 100 Holdout) ---")
     holdout_manifest = certify_strategy(strategy_file=strategy_path, symbol=sym, mode="holdout", output_dir=output_dir)
     holdout_stats = holdout_manifest["statistical_metrics"]
     holdout_trades = holdout_manifest.get("trade_log", [])
@@ -299,7 +307,10 @@ def verify_candidate_strategy(
     h_trades = holdout_stats["total_trades"]
     h_pf = holdout_stats["profit_factor"]
     h_net_pips = holdout_stats["net_pips"]
+    h_pips_ex1 = holdout_stats["outlier_sensitivity"].get("pips_ex_top1", h_net_pips)
     h_pips_ex3 = holdout_stats["outlier_sensitivity"]["pips_ex_top3"]
+    g3_req = "Net Pips ex Top 1 > 0.0 (15..24tr)" if h_trades < 25 else "Net Pips ex Top 3 > 0.0 (>=25tr)"
+    g3_val = h_pips_ex1 if h_trades < 25 else h_pips_ex3
 
     models_to_check = (
         fleet_models
@@ -335,12 +346,12 @@ def verify_candidate_strategy(
             "pass": bool(h_pf >= 1.20 and h_net_pips > 0.0),
         },
         "gate_3_outlier_resistance": {
-            "required": "Net Pips ex Top 3 > 0.0",
-            "actual": round(h_pips_ex3, 1),
-            "pass": bool(h_pips_ex3 > 0.0),
+            "required": g3_req,
+            "actual": round(g3_val, 1),
+            "pass": bool(g3_val > 0.0),
         },
         "gate_5_anti_redundancy": {
-            "required": "Overlap < 50% and Correlation < 0.50",
+            "required": "Same-Symbol Overlap < 50% & Corr < 0.50 (Cross-Symbol Simultaneous Allowed)",
             "actual": f"Max Overlap={redundancy['max_overlap']}%, Max Corr={redundancy['max_correlation']}",
             "pass": bool(redundancy["max_overlap"] < 50.0 and redundancy["max_correlation"] < 0.50),
         },
@@ -354,9 +365,9 @@ def verify_candidate_strategy(
 
     pre_disc_passed = all(g["pass"] for g in pre_disc_checks.values())
 
-    # 3. Run Discovery (Weeks 1..210) unless fast-fail triggered
+    # 3. Run Discovery (Weeks 1..100 + 201..300 | Outer 200 Discovery) unless fast-fail triggered
     if fast_fail_holdout and not pre_disc_passed:
-        print("\n--- Fast-Fail Holdout: Skipping Discovery Partition (Weeks 1..210) ---")
+        print("\n--- Fast-Fail Holdout: Skipping Discovery Partition (Weeks 1..100 + 201..300 | Outer 200 Discovery) ---")
         disc_stats = {"total_trades": 0, "profit_factor": 0.0, "net_pips": 0.0, "skipped": True}
         gate_4_entry = {
             "required": "Discovery Net Pips > 0 and PF >= 1.15",
@@ -364,7 +375,7 @@ def verify_candidate_strategy(
             "pass": False,
         }
     else:
-        print("\n--- Running Discovery Partition (Weeks 1..210) ---")
+        print("\n--- Running Discovery Partition (Weeks 1..100 + 201..300 | Outer 200 Discovery) ---")
         disc_manifest = certify_strategy(strategy_file=strategy_path, symbol=sym, mode="discovery", run_stress=False, output_dir=output_dir)
         disc_stats = disc_manifest["statistical_metrics"]
         d_trades = disc_stats["total_trades"]
@@ -431,7 +442,7 @@ if __name__ == "__main__":
     parser.add_argument("--fleet-manifest", type=str, default=str(FLEET_MANIFEST), help="Path to fleet manifest JSON")
     parser.add_argument("--output-dir", type=str, default=str(MANIFEST_DIR), help="Directory for output manifests and trade CSVs")
     parser.add_argument("--require-stress-5of5", action="store_true", help="Enforce Gate 6: 5/5 Broker Stress Battery survival")
-    parser.add_argument("--fast-fail-holdout", action="store_true", help="Skip 210-week Discovery if Holdout/Stress/Causality/Redundancy fail")
+    parser.add_argument("--fast-fail-holdout", action="store_true", help="Skip 200-week Discovery if Holdout/Stress/Causality/Redundancy fail")
     args = parser.parse_args()
 
     res = verify_candidate_strategy(

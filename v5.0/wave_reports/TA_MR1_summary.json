@@ -1,0 +1,1939 @@
+{
+  "ta_id": "TA_MR1",
+  "family_name": "TA_MR1",
+  "symbols": [
+    {
+      "symbol": "EURUSD",
+      "tested": 1200,
+      "hope_seeds": 3,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 25.1
+    },
+    {
+      "symbol": "USDCAD",
+      "tested": 1392,
+      "hope_seeds": 6,
+      "refined_surv": 3,
+      "disc_surv": 4,
+      "finalists": 3,
+      "certified": 1,
+      "elapsed_s": 70.3
+    },
+    {
+      "symbol": "GBPJPY",
+      "tested": 1264,
+      "hope_seeds": 4,
+      "refined_surv": 1,
+      "disc_surv": 1,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 78.2
+    },
+    {
+      "symbol": "AUDUSD",
+      "tested": 1584,
+      "hope_seeds": 9,
+      "refined_surv": 0,
+      "disc_surv": 2,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 74.7
+    },
+    {
+      "symbol": "GBPUSD",
+      "tested": 1264,
+      "hope_seeds": 4,
+      "refined_surv": 3,
+      "disc_surv": 3,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 72.3
+    },
+    {
+      "symbol": "USDCHF",
+      "tested": 1648,
+      "hope_seeds": 10,
+      "refined_surv": 4,
+      "disc_surv": 5,
+      "finalists": 2,
+      "certified": 0,
+      "elapsed_s": 84.4
+    },
+    {
+      "symbol": "AUDNZD",
+      "tested": 1200,
+      "hope_seeds": 3,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 20.6
+    },
+    {
+      "symbol": "AUDCAD",
+      "tested": 1264,
+      "hope_seeds": 4,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 21.3
+    },
+    {
+      "symbol": "EURJPY",
+      "tested": 1264,
+      "hope_seeds": 4,
+      "refined_surv": 1,
+      "disc_surv": 1,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 115.2
+    },
+    {
+      "symbol": "EURNZD",
+      "tested": 1456,
+      "hope_seeds": 7,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 27.5
+    },
+    {
+      "symbol": "AUDJPY",
+      "tested": 1328,
+      "hope_seeds": 5,
+      "refined_surv": 2,
+      "disc_surv": 2,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 63.0
+    },
+    {
+      "symbol": "EURGBP",
+      "tested": 1200,
+      "hope_seeds": 3,
+      "refined_surv": 6,
+      "disc_surv": 7,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 66.4
+    },
+    {
+      "symbol": "GBPCHF",
+      "tested": 1520,
+      "hope_seeds": 8,
+      "refined_surv": 1,
+      "disc_surv": 1,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 78.5
+    },
+    {
+      "symbol": "NZDCAD",
+      "tested": 1072,
+      "hope_seeds": 1,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 18.3
+    }
+  ],
+  "new_certified_count": 1,
+  "new_certified": [
+    {
+      "strategy_id": "USDCAD_MR_01_M240_REF007",
+      "symbol": "USDCAD",
+      "ta_id": "TA_MR1",
+      "family": "MR_01",
+      "family_name": "OU_ZSCORE_LOW_ER_EQUILIBRIUM_FADE",
+      "tf": 240,
+      "tier": "PORTFOLIO_COMPONENT",
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0,
+      "file": "v5.0/strategies/USDCAD/USDCAD_MR_01_M240_REF007.py",
+      "params": {
+        "z_len": 24,
+        "z_th": 1.95,
+        "er_max": 0.42,
+        "guard": "h4_guard",
+        "exit_mode": "tp_time",
+        "sl_m": 1.8,
+        "tp_m": 3.6,
+        "max_hold": 38,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "base",
+        "risk_usd": 72.0
+      },
+      "holdout_viability": {
+        "comb_ann_return_pct": 6.51,
+        "worst_dd_pct": 3.65,
+        "worst_calmar": 1.78,
+        "min_trades_per_yr": 15.1,
+        "avg_trades_per_yr": 15.3,
+        "stress_both_pos": true
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 30,
+        "trades_per_yr": 15.6,
+        "wr": 60.0,
+        "pf": 2.58,
+        "net": 976.3,
+        "ann_pips": 507.7,
+        "max_dd": 256.1,
+        "t": 2.42,
+        "ex3": 637.8,
+        "ann_return_pct": 7.23,
+        "total_return_pct": 13.9,
+        "max_dd_pct": 3.65,
+        "calmar": 1.98,
+        "avg_lot": 0.161,
+        "max_lot_used": 0.21
+      },
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 29,
+        "trades_per_yr": 15.1,
+        "wr": 55.2,
+        "pf": 2.17,
+        "net": 782.1,
+        "ann_pips": 406.7,
+        "max_dd": 204.8,
+        "t": 1.94,
+        "ex3": 472.6,
+        "ann_return_pct": 5.79,
+        "total_return_pct": 11.14,
+        "max_dd_pct": 2.92,
+        "calmar": 1.98,
+        "avg_lot": 0.212,
+        "max_lot_used": 0.33
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 27,
+        "trades_per_yr": 14.0,
+        "wr": 66.7,
+        "pf": 3.44,
+        "net": 1130.4,
+        "ann_pips": 587.8,
+        "max_dd": 101.8,
+        "t": 3.03,
+        "ex3": 793.5,
+        "ann_return_pct": 8.37,
+        "total_return_pct": 16.1,
+        "max_dd_pct": 1.45,
+        "calmar": 5.77,
+        "avg_lot": 0.161,
+        "max_lot_used": 0.21
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 6,
+        "trades_per_yr": 3.1,
+        "wr": 66.7,
+        "pf": 3.94,
+        "net": 302.1,
+        "ann_pips": 157.1,
+        "max_dd": 102.6,
+        "t": 1.57,
+        "ex3": -3.3,
+        "ann_return_pct": 2.24,
+        "total_return_pct": 4.3,
+        "max_dd_pct": 1.46,
+        "calmar": 1.53,
+        "avg_lot": 0.255,
+        "max_lot_used": 0.28
+      },
+      "holdout_15_19_tr": [
+        [
+          1472563466107,
+          1.4251
+        ],
+        [
+          1474545243737,
+          -0.7422
+        ],
+        [
+          1474664399685,
+          1.2594
+        ],
+        [
+          1478622063877,
+          -0.7262
+        ],
+        [
+          1480505736187,
+          -0.729
+        ],
+        [
+          1480600705051,
+          -0.7383
+        ],
+        [
+          1481807111077,
+          -0.744
+        ],
+        [
+          1485391768865,
+          -0.7093
+        ],
+        [
+          1486763991053,
+          0.6842
+        ],
+        [
+          1487757145119,
+          1.4026
+        ],
+        [
+          1490875200223,
+          0.3672
+        ],
+        [
+          1492005603951,
+          1.5631
+        ],
+        [
+          1494957076593,
+          -0.7093
+        ],
+        [
+          1496390712157,
+          -0.7223
+        ],
+        [
+          1497268800107,
+          1.1883
+        ],
+        [
+          1498142556103,
+          1.4183
+        ],
+        [
+          1503071378643,
+          -0.7505
+        ],
+        [
+          1504269088232,
+          1.4338
+        ],
+        [
+          1505992620197,
+          -0.744
+        ],
+        [
+          1508251387524,
+          1.4061
+        ],
+        [
+          1511946391072,
+          1.4494
+        ],
+        [
+          1513702800168,
+          1.688
+        ],
+        [
+          1516201203767,
+          1.5683
+        ],
+        [
+          1517842064711,
+          -0.7365
+        ],
+        [
+          1519134720132,
+          1.4746
+        ],
+        [
+          1520970062053,
+          1.4308
+        ],
+        [
+          1525751805143,
+          -0.7467
+        ],
+        [
+          1526390446588,
+          1.4609
+        ],
+        [
+          1527148800021,
+          0.0332
+        ],
+        [
+          1528990900036,
+          1.4471
+        ]
+      ],
+      "holdout_21_26_tr": [
+        [
+          1672148706056,
+          -0.7435
+        ],
+        [
+          1672853995272,
+          1.4193
+        ],
+        [
+          1674435538072,
+          1.4209
+        ],
+        [
+          1675162949431,
+          1.4803
+        ],
+        [
+          1675432073760,
+          -0.7313
+        ],
+        [
+          1680016423088,
+          1.4119
+        ],
+        [
+          1684937588716,
+          -0.744
+        ],
+        [
+          1690885854119,
+          -0.73
+        ],
+        [
+          1695981546645,
+          1.4434
+        ],
+        [
+          1696254743084,
+          1.429
+        ],
+        [
+          1697630400140,
+          0.5234
+        ],
+        [
+          1700258398253,
+          0.0287
+        ],
+        [
+          1700835732153,
+          -0.7442
+        ],
+        [
+          1702495271539,
+          -0.7187
+        ],
+        [
+          1702562844055,
+          -0.7095
+        ],
+        [
+          1704449286463,
+          -0.7442
+        ],
+        [
+          1706129403331,
+          1.4434
+        ],
+        [
+          1707485548271,
+          1.4614
+        ],
+        [
+          1708585702787,
+          1.4118
+        ],
+        [
+          1709124102326,
+          1.4385
+        ],
+        [
+          1710851420425,
+          1.4656
+        ],
+        [
+          1711075002062,
+          1.4155
+        ],
+        [
+          1715760332041,
+          1.448
+        ],
+        [
+          1716483025411,
+          -0.7212
+        ],
+        [
+          1719846445342,
+          -0.7388
+        ],
+        [
+          1720010341344,
+          1.414
+        ],
+        [
+          1721134364660,
+          -0.7392
+        ],
+        [
+          1725359761299,
+          -0.726
+        ],
+        [
+          1725641349925,
+          -0.7268
+        ]
+      ],
+      "holdout_15_19_stress_tr": [
+        [
+          1472563466272,
+          1.4296
+        ],
+        [
+          1474545243395,
+          -0.7436
+        ],
+        [
+          1474664399685,
+          1.2458
+        ],
+        [
+          1480600705051,
+          -0.7408
+        ],
+        [
+          1485391154543,
+          -0.7089
+        ],
+        [
+          1486763991053,
+          0.6736
+        ],
+        [
+          1487757146153,
+          1.4037
+        ],
+        [
+          1490875200223,
+          0.3638
+        ],
+        [
+          1492005603951,
+          1.5558
+        ],
+        [
+          1494957075926,
+          -0.7105
+        ],
+        [
+          1496390711953,
+          -0.7192
+        ],
+        [
+          1497268800107,
+          1.1834
+        ],
+        [
+          1498142556206,
+          1.4182
+        ],
+        [
+          1503071378643,
+          -0.7545
+        ],
+        [
+          1504269089288,
+          1.4865
+        ],
+        [
+          1505992595900,
+          -0.7428
+        ],
+        [
+          1508251387830,
+          1.4062
+        ],
+        [
+          1511946405530,
+          1.4509
+        ],
+        [
+          1513702800168,
+          1.6822
+        ],
+        [
+          1516201203767,
+          1.5599
+        ],
+        [
+          1517841801499,
+          -0.7383
+        ],
+        [
+          1519134720287,
+          1.4781
+        ],
+        [
+          1520970062260,
+          1.4375
+        ],
+        [
+          1525751742356,
+          -0.7464
+        ],
+        [
+          1526390446588,
+          1.456
+        ],
+        [
+          1527148800021,
+          0.0281
+        ],
+        [
+          1528990900036,
+          1.4431
+        ]
+      ],
+      "holdout_21_26_stress_tr": [
+        [
+          1695981553968,
+          1.444
+        ],
+        [
+          1710851420425,
+          1.4584
+        ],
+        [
+          1715760619339,
+          1.4462
+        ],
+        [
+          1716482863070,
+          -0.7219
+        ],
+        [
+          1719846441277,
+          -0.739
+        ],
+        [
+          1720010341549,
+          1.4141
+        ]
+      ]
+    }
+  ],
+  "top_diagnostics": [
+    {
+      "candidate_id": "EURUSD_MR_03_M240_REF031",
+      "symbol": "EURUSD",
+      "family": "MR_03",
+      "family_name": "MULTI_DAY_RANGE_QUANTILE_SWEEP_FADE",
+      "tf": 240,
+      "params": {
+        "lb": 56,
+        "mode": "decile_fade",
+        "adx_max": 28.0,
+        "exit_mode": "tp_time",
+        "sl_m": 1.8,
+        "tp_m": 3.6,
+        "max_hold": 38,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "prime_lon_ny",
+        "risk_usd": 72.0
+      },
+      "max_spread": 1.8,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.43,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.47,
+        "worst_dd_pct": 3.74,
+        "worst_calmar": 0.66,
+        "min_trades_per_yr": 9.7,
+        "avg_trades_per_yr": 9.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "subs=3/4(min=0.54)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 30,
+        "trades_per_yr": 9.7,
+        "wr": 50.0,
+        "pf": 1.54,
+        "net": 358.4,
+        "ann_pips": 115.7,
+        "max_dd": 186.8,
+        "t": 1.11,
+        "ex3": 138.7,
+        "ann_return_pct": 2.31,
+        "total_return_pct": 7.17,
+        "max_dd_pct": 3.74,
+        "calmar": 0.62,
+        "avg_lot": 0.143,
+        "max_lot_used": 0.25
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 38,
+        "trades_per_yr": 9.9,
+        "wr": 47.4,
+        "pf": 1.69,
+        "net": 500.3,
+        "ann_pips": 130.1,
+        "max_dd": 110.0,
+        "t": 1.51,
+        "ex3": 278.6,
+        "ann_return_pct": 2.6,
+        "total_return_pct": 10.01,
+        "max_dd_pct": 2.2,
+        "calmar": 1.18,
+        "avg_lot": 0.156,
+        "max_lot_used": 0.23
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 68,
+        "trades_per_yr": 9.8,
+        "wr": 48.5,
+        "pf": 1.62,
+        "net": 858.7,
+        "ann_pips": 123.7,
+        "max_dd": 186.8,
+        "t": 1.87,
+        "ex3": 636.9,
+        "ann_return_pct": 2.47,
+        "total_return_pct": 17.17,
+        "max_dd_pct": 3.74,
+        "calmar": 0.66,
+        "avg_lot": 0.15,
+        "max_lot_used": 0.25
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "USDCAD_MR_02_M240_REF055",
+      "symbol": "USDCAD",
+      "family": "MR_02",
+      "family_name": "KELTNER_STOCH_EXTREME_SNAPBACK",
+      "tf": 240,
+      "params": {
+        "mode": "kc_fade",
+        "kc_k": 2.05,
+        "adx_max": 28.0,
+        "exit_mode": "tp_time",
+        "sl_m": 1.8,
+        "tp_m": 3.6,
+        "max_hold": 38,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "tight_spread_er_trend",
+        "risk_usd": 72.0
+      },
+      "max_spread": 1.8,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.89,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.05,
+        "worst_dd_pct": 2.19,
+        "worst_calmar": 0.94,
+        "min_trades_per_yr": 5.2,
+        "avg_trades_per_yr": 5.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.05%<3.00%",
+          "min_era_ann=1.67%<2.00%",
+          "min_tpy=5.2<9.5"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 20,
+        "trades_per_yr": 6.5,
+        "wr": 55.0,
+        "pf": 2.18,
+        "net": 548.9,
+        "ann_pips": 177.3,
+        "max_dd": 153.6,
+        "t": 1.61,
+        "ex3": 240.1,
+        "ann_return_pct": 2.52,
+        "total_return_pct": 7.82,
+        "max_dd_pct": 2.19,
+        "calmar": 1.15,
+        "avg_lot": 0.186,
+        "max_lot_used": 0.26
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 20,
+        "trades_per_yr": 5.2,
+        "wr": 55.0,
+        "pf": 1.98,
+        "net": 452.2,
+        "ann_pips": 117.6,
+        "max_dd": 103.6,
+        "t": 1.38,
+        "ex3": 146.0,
+        "ann_return_pct": 1.67,
+        "total_return_pct": 6.44,
+        "max_dd_pct": 1.48,
+        "calmar": 1.13,
+        "avg_lot": 0.191,
+        "max_lot_used": 0.29
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 40,
+        "trades_per_yr": 5.8,
+        "wr": 55.0,
+        "pf": 2.08,
+        "net": 1001.1,
+        "ann_pips": 144.2,
+        "max_dd": 153.6,
+        "t": 2.15,
+        "ex3": 692.0,
+        "ann_return_pct": 2.05,
+        "total_return_pct": 14.26,
+        "max_dd_pct": 2.19,
+        "calmar": 0.94,
+        "avg_lot": 0.188,
+        "max_lot_used": 0.29
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "GBPJPY_MR_01_M180_REF025",
+      "symbol": "GBPJPY",
+      "family": "MR_01",
+      "family_name": "OU_ZSCORE_LOW_ER_EQUILIBRIUM_FADE",
+      "tf": 180,
+      "params": {
+        "z_len": 48,
+        "z_th": 1.95,
+        "er_max": 0.42,
+        "guard": "none",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.4,
+        "tp_m": 2.8,
+        "max_hold": 22,
+        "atr_max": 1.75,
+        "roll_flat": 0,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "prime_lon_ny",
+        "risk_usd": 72.0
+      },
+      "max_spread": 3.5,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 2.45,
+      "diag_score": 1.7,
+      "disc_viability": {
+        "comb_ann_return_pct": 3.64,
+        "worst_dd_pct": 5.81,
+        "worst_calmar": 0.63,
+        "min_trades_per_yr": 25.8,
+        "avg_trades_per_yr": 29.0,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 80,
+        "trades_per_yr": 25.8,
+        "wr": 48.8,
+        "pf": 1.38,
+        "net": 767.6,
+        "ann_pips": 247.9,
+        "max_dd": 458.1,
+        "t": 1.28,
+        "ex3": 421.7,
+        "ann_return_pct": 3.14,
+        "total_return_pct": 9.73,
+        "max_dd_pct": 5.81,
+        "calmar": 0.54,
+        "avg_lot": 0.169,
+        "max_lot_used": 0.33
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 124,
+        "trades_per_yr": 32.2,
+        "wr": 50.8,
+        "pf": 1.39,
+        "net": 1227.1,
+        "ann_pips": 319.0,
+        "max_dd": 373.4,
+        "t": 1.65,
+        "ex3": 881.2,
+        "ann_return_pct": 4.05,
+        "total_return_pct": 15.56,
+        "max_dd_pct": 4.73,
+        "calmar": 0.86,
+        "avg_lot": 0.188,
+        "max_lot_used": 0.37
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 204,
+        "trades_per_yr": 29.4,
+        "wr": 50.0,
+        "pf": 1.38,
+        "net": 1994.7,
+        "ann_pips": 287.3,
+        "max_dd": 458.1,
+        "t": 2.09,
+        "ex3": 1647.0,
+        "ann_return_pct": 3.64,
+        "total_return_pct": 25.29,
+        "max_dd_pct": 5.81,
+        "calmar": 0.63,
+        "avg_lot": 0.181,
+        "max_lot_used": 0.37
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "AUDUSD_MR_01_M240_0073",
+      "symbol": "AUDUSD",
+      "family": "MR_01",
+      "family_name": "OU_ZSCORE_LOW_ER_EQUILIBRIUM_FADE",
+      "tf": 240,
+      "params": {
+        "z_len": 48,
+        "z_th": 1.95,
+        "er_max": 0.32,
+        "guard": "none",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.4,
+        "tp_m": 2.4,
+        "max_hold": 20,
+        "atr_max": 1.75,
+        "roll_flat": 0,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0
+      },
+      "max_spread": 1.8,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 2.01,
+      "diag_score": 1.41,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.78,
+        "worst_dd_pct": 4.98,
+        "worst_calmar": 0.56,
+        "min_trades_per_yr": 18.7,
+        "avg_trades_per_yr": 19.1,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 58,
+        "trades_per_yr": 18.7,
+        "wr": 53.4,
+        "pf": 1.36,
+        "net": 331.4,
+        "ann_pips": 107.0,
+        "max_dd": 131.0,
+        "t": 1.07,
+        "ex3": 142.2,
+        "ann_return_pct": 2.14,
+        "total_return_pct": 6.63,
+        "max_dd_pct": 2.62,
+        "calmar": 0.82,
+        "avg_lot": 0.2,
+        "max_lot_used": 0.35
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 75,
+        "trades_per_yr": 19.5,
+        "wr": 50.7,
+        "pf": 1.54,
+        "net": 633.8,
+        "ann_pips": 164.8,
+        "max_dd": 248.9,
+        "t": 1.73,
+        "ex3": 446.2,
+        "ann_return_pct": 3.3,
+        "total_return_pct": 12.68,
+        "max_dd_pct": 4.98,
+        "calmar": 0.66,
+        "avg_lot": 0.211,
+        "max_lot_used": 0.37
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 133,
+        "trades_per_yr": 19.2,
+        "wr": 51.9,
+        "pf": 1.46,
+        "net": 965.2,
+        "ann_pips": 139.0,
+        "max_dd": 248.9,
+        "t": 2.02,
+        "ex3": 775.8,
+        "ann_return_pct": 2.78,
+        "total_return_pct": 19.3,
+        "max_dd_pct": 4.98,
+        "calmar": 0.56,
+        "avg_lot": 0.206,
+        "max_lot_used": 0.37
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "GBPUSD_MR_01_M120_REF007",
+      "symbol": "GBPUSD",
+      "family": "MR_01",
+      "family_name": "OU_ZSCORE_LOW_ER_EQUILIBRIUM_FADE",
+      "tf": 120,
+      "params": {
+        "z_len": 24,
+        "z_th": 1.55,
+        "er_max": 0.32,
+        "guard": "none",
+        "exit_mode": "tp_time",
+        "sl_m": 1.8,
+        "tp_m": 3.6,
+        "max_hold": 38,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "base",
+        "risk_usd": 72.0
+      },
+      "max_spread": 1.8,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 2.08,
+      "disc_viability": {
+        "comb_ann_return_pct": 6.83,
+        "worst_dd_pct": 15.18,
+        "worst_calmar": 0.45,
+        "min_trades_per_yr": 69.4,
+        "avg_trades_per_yr": 81.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "min_cal=0.37<0.70"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 215,
+        "trades_per_yr": 69.4,
+        "wr": 42.3,
+        "pf": 1.27,
+        "net": 1292.1,
+        "ann_pips": 417.3,
+        "max_dd": 585.6,
+        "t": 1.62,
+        "ex3": 1069.0,
+        "ann_return_pct": 8.35,
+        "total_return_pct": 25.84,
+        "max_dd_pct": 11.71,
+        "calmar": 0.71,
+        "avg_lot": 0.141,
+        "max_lot_used": 0.35
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 362,
+        "trades_per_yr": 94.1,
+        "wr": 37.8,
+        "pf": 1.14,
+        "net": 1079.5,
+        "ann_pips": 280.7,
+        "max_dd": 759.1,
+        "t": 1.13,
+        "ex3": 854.0,
+        "ann_return_pct": 5.61,
+        "total_return_pct": 21.59,
+        "max_dd_pct": 15.18,
+        "calmar": 0.37,
+        "avg_lot": 0.165,
+        "max_lot_used": 0.3
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 577,
+        "trades_per_yr": 83.1,
+        "wr": 39.5,
+        "pf": 1.19,
+        "net": 2371.6,
+        "ann_pips": 341.6,
+        "max_dd": 759.1,
+        "t": 1.9,
+        "ex3": 2146.1,
+        "ann_return_pct": 6.83,
+        "total_return_pct": 47.43,
+        "max_dd_pct": 15.18,
+        "calmar": 0.45,
+        "avg_lot": 0.156,
+        "max_lot_used": 0.35
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "USDCHF_MR_01_M120_0076",
+      "symbol": "USDCHF",
+      "family": "MR_01",
+      "family_name": "OU_ZSCORE_LOW_ER_EQUILIBRIUM_FADE",
+      "tf": 120,
+      "params": {
+        "z_len": 48,
+        "z_th": 1.95,
+        "er_max": 0.32,
+        "guard": "none",
+        "exit_mode": "tp_time",
+        "sl_m": 1.6,
+        "tp_m": 2.8,
+        "max_hold": 28,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0
+      },
+      "max_spread": 1.8,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 4.98,
+      "diag_score": 3.31,
+      "disc_viability": {
+        "comb_ann_return_pct": 5.12,
+        "worst_dd_pct": 7.16,
+        "worst_calmar": 0.72,
+        "min_trades_per_yr": 38.5,
+        "avg_trades_per_yr": 39.8,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 127,
+        "trades_per_yr": 41.0,
+        "wr": 45.7,
+        "pf": 1.34,
+        "net": 685.7,
+        "ann_pips": 221.5,
+        "max_dd": 211.1,
+        "t": 1.56,
+        "ex3": 526.9,
+        "ann_return_pct": 5.43,
+        "total_return_pct": 16.8,
+        "max_dd_pct": 5.17,
+        "calmar": 1.05,
+        "avg_lot": 0.208,
+        "max_lot_used": 0.42
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 148,
+        "trades_per_yr": 38.5,
+        "wr": 44.6,
+        "pf": 1.32,
+        "net": 764.6,
+        "ann_pips": 198.8,
+        "max_dd": 292.3,
+        "t": 1.62,
+        "ex3": 607.5,
+        "ann_return_pct": 4.87,
+        "total_return_pct": 18.73,
+        "max_dd_pct": 7.16,
+        "calmar": 0.68,
+        "avg_lot": 0.23,
+        "max_lot_used": 0.34
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 275,
+        "trades_per_yr": 39.6,
+        "wr": 45.1,
+        "pf": 1.33,
+        "net": 1450.3,
+        "ann_pips": 208.9,
+        "max_dd": 292.3,
+        "t": 2.26,
+        "ex3": 1291.5,
+        "ann_return_pct": 5.12,
+        "total_return_pct": 35.53,
+        "max_dd_pct": 7.16,
+        "calmar": 0.72,
+        "avg_lot": 0.22,
+        "max_lot_used": 0.42
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "AUDNZD_MR_04_M240_REF036",
+      "symbol": "AUDNZD",
+      "family": "MR_04",
+      "family_name": "SESSION_HANDOFF_OVEREXTENSION_SNAPBACK",
+      "tf": 240,
+      "params": {
+        "win": "both_handoffs",
+        "ext_k": 1.55,
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.7,
+        "tp_m": 3.4,
+        "max_hold": 34,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "h4_strict",
+        "risk_usd": 72.0
+      },
+      "max_spread": 3.5,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 0.47,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.76,
+        "worst_dd_pct": 2.44,
+        "worst_calmar": 0.72,
+        "min_trades_per_yr": 6.5,
+        "avg_trades_per_yr": 7.2,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.76%<3.00%",
+          "min_era_ann=1.07%<2.00%",
+          "min_cal=0.44<0.70",
+          "min_tpy=6.5<9.5"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 24,
+        "trades_per_yr": 7.8,
+        "wr": 58.3,
+        "pf": 2.52,
+        "net": 732.8,
+        "ann_pips": 236.7,
+        "max_dd": 99.6,
+        "t": 1.87,
+        "ex3": 344.1,
+        "ann_return_pct": 2.63,
+        "total_return_pct": 8.15,
+        "max_dd_pct": 1.11,
+        "calmar": 2.37,
+        "avg_lot": 0.312,
+        "max_lot_used": 0.49
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 25,
+        "trades_per_yr": 6.5,
+        "wr": 48.0,
+        "pf": 1.66,
+        "net": 368.7,
+        "ann_pips": 95.9,
+        "max_dd": 219.8,
+        "t": 1.04,
+        "ex3": -19.2,
+        "ann_return_pct": 1.07,
+        "total_return_pct": 4.1,
+        "max_dd_pct": 2.44,
+        "calmar": 0.44,
+        "avg_lot": 0.365,
+        "max_lot_used": 0.5
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 49,
+        "trades_per_yr": 7.1,
+        "wr": 53.1,
+        "pf": 2.06,
+        "net": 1101.4,
+        "ann_pips": 158.7,
+        "max_dd": 219.8,
+        "t": 2.09,
+        "ex3": 711.1,
+        "ann_return_pct": 1.76,
+        "total_return_pct": 12.25,
+        "max_dd_pct": 2.44,
+        "calmar": 0.72,
+        "avg_lot": 0.339,
+        "max_lot_used": 0.5
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "AUDCAD_MR_04_M180_REF023",
+      "symbol": "AUDCAD",
+      "family": "MR_04",
+      "family_name": "SESSION_HANDOFF_OVEREXTENSION_SNAPBACK",
+      "tf": 180,
+      "params": {
+        "win": "ny_pm_fade",
+        "ext_k": 1.15,
+        "exit_mode": "tp_time",
+        "sl_m": 1.8,
+        "tp_m": 3.6,
+        "max_hold": 38,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "wick_or_body",
+        "risk_usd": 72.0
+      },
+      "max_spread": 2.5,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 0.4,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.8,
+        "worst_dd_pct": 3.82,
+        "worst_calmar": 0.47,
+        "min_trades_per_yr": 3.9,
+        "avg_trades_per_yr": 9.1,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.80%<3.00%",
+          "min_era_ann=1.06%<2.00%",
+          "min_cal=0.38<0.70",
+          "min_tpy=3.9<9.5",
+          "subs=3/4(min=0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 12,
+        "trades_per_yr": 3.9,
+        "wr": 50.0,
+        "pf": 1.62,
+        "net": 230.7,
+        "ann_pips": 74.5,
+        "max_dd": 197.7,
+        "t": 0.76,
+        "ex3": -72.4,
+        "ann_return_pct": 1.06,
+        "total_return_pct": 3.28,
+        "max_dd_pct": 2.82,
+        "calmar": 0.38,
+        "avg_lot": 0.333,
+        "max_lot_used": 0.4
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 55,
+        "trades_per_yr": 14.3,
+        "wr": 43.6,
+        "pf": 1.46,
+        "net": 646.6,
+        "ann_pips": 168.1,
+        "max_dd": 268.5,
+        "t": 1.27,
+        "ex3": 343.2,
+        "ann_return_pct": 2.39,
+        "total_return_pct": 9.21,
+        "max_dd_pct": 3.82,
+        "calmar": 0.63,
+        "avg_lot": 0.279,
+        "max_lot_used": 0.38
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 67,
+        "trades_per_yr": 9.7,
+        "wr": 44.8,
+        "pf": 1.5,
+        "net": 877.3,
+        "ann_pips": 126.4,
+        "max_dd": 268.5,
+        "t": 1.5,
+        "ex3": 573.5,
+        "ann_return_pct": 1.8,
+        "total_return_pct": 12.49,
+        "max_dd_pct": 3.82,
+        "calmar": 0.47,
+        "avg_lot": 0.289,
+        "max_lot_used": 0.4
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "EURJPY_MR_02_M60_REF026",
+      "symbol": "EURJPY",
+      "family": "MR_02",
+      "family_name": "KELTNER_STOCH_EXTREME_SNAPBACK",
+      "tf": 60,
+      "params": {
+        "mode": "stoch_pullback",
+        "kc_k": 1.65,
+        "adx_max": 28.0,
+        "exit_mode": "ind_exit",
+        "sl_m": 1.7,
+        "tp_m": 3.4,
+        "max_hold": 34,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "prime_lon_ny",
+        "risk_usd": 72.0
+      },
+      "max_spread": 2.5,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 3.05,
+      "diag_score": 2.22,
+      "disc_viability": {
+        "comb_ann_return_pct": 5.07,
+        "worst_dd_pct": 9.93,
+        "worst_calmar": 0.51,
+        "min_trades_per_yr": 65.2,
+        "avg_trades_per_yr": 76.4,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 202,
+        "trades_per_yr": 65.2,
+        "wr": 53.5,
+        "pf": 1.27,
+        "net": 1427.0,
+        "ann_pips": 460.9,
+        "max_dd": 783.1,
+        "t": 1.56,
+        "ex3": 1083.1,
+        "ann_return_pct": 5.84,
+        "total_return_pct": 18.09,
+        "max_dd_pct": 9.93,
+        "calmar": 0.59,
+        "avg_lot": 0.361,
+        "max_lot_used": 0.5
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 337,
+        "trades_per_yr": 87.6,
+        "wr": 51.6,
+        "pf": 1.15,
+        "net": 1347.5,
+        "ann_pips": 350.3,
+        "max_dd": 702.2,
+        "t": 1.17,
+        "ex3": 1001.6,
+        "ann_return_pct": 4.44,
+        "total_return_pct": 17.09,
+        "max_dd_pct": 8.9,
+        "calmar": 0.5,
+        "avg_lot": 0.356,
+        "max_lot_used": 0.5
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 539,
+        "trades_per_yr": 77.6,
+        "wr": 52.3,
+        "pf": 1.19,
+        "net": 2774.5,
+        "ann_pips": 399.6,
+        "max_dd": 783.1,
+        "t": 1.89,
+        "ex3": 2428.3,
+        "ann_return_pct": 5.07,
+        "total_return_pct": 35.18,
+        "max_dd_pct": 9.93,
+        "calmar": 0.51,
+        "avg_lot": 0.358,
+        "max_lot_used": 0.5
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "EURNZD_MR_01_M180_REF044",
+      "symbol": "EURNZD",
+      "family": "MR_01",
+      "family_name": "OU_ZSCORE_LOW_ER_EQUILIBRIUM_FADE",
+      "tf": 180,
+      "params": {
+        "z_len": 24,
+        "z_th": 1.55,
+        "er_max": 0.42,
+        "guard": "h4_guard",
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.7,
+        "tp_m": 3.4,
+        "max_hold": 34,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "no_runaway_adx",
+        "risk_usd": 72.0
+      },
+      "max_spread": 3.5,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.02,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.58,
+        "worst_dd_pct": 2.22,
+        "worst_calmar": 0.71,
+        "min_trades_per_yr": 8.6,
+        "avg_trades_per_yr": 11.6,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "subs=3/4(min=0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 45,
+        "trades_per_yr": 14.5,
+        "wr": 46.7,
+        "pf": 1.43,
+        "net": 468.3,
+        "ann_pips": 151.3,
+        "max_dd": 198.7,
+        "t": 0.98,
+        "ex3": 77.9,
+        "ann_return_pct": 1.68,
+        "total_return_pct": 5.21,
+        "max_dd_pct": 2.21,
+        "calmar": 0.76,
+        "avg_lot": 0.203,
+        "max_lot_used": 0.35
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 33,
+        "trades_per_yr": 8.6,
+        "wr": 57.6,
+        "pf": 1.61,
+        "net": 519.7,
+        "ann_pips": 135.1,
+        "max_dd": 199.3,
+        "t": 1.16,
+        "ex3": 127.3,
+        "ann_return_pct": 1.5,
+        "total_return_pct": 5.78,
+        "max_dd_pct": 2.22,
+        "calmar": 0.68,
+        "avg_lot": 0.185,
+        "max_lot_used": 0.27
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 78,
+        "trades_per_yr": 11.2,
+        "wr": 51.3,
+        "pf": 1.51,
+        "net": 988.0,
+        "ann_pips": 142.3,
+        "max_dd": 199.3,
+        "t": 1.52,
+        "ex3": 595.1,
+        "ann_return_pct": 1.58,
+        "total_return_pct": 10.99,
+        "max_dd_pct": 2.22,
+        "calmar": 0.71,
+        "avg_lot": 0.195,
+        "max_lot_used": 0.35
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "AUDJPY_MR_01_M180_REF031",
+      "symbol": "AUDJPY",
+      "family": "MR_01",
+      "family_name": "OU_ZSCORE_LOW_ER_EQUILIBRIUM_FADE",
+      "tf": 180,
+      "params": {
+        "z_len": 24,
+        "z_th": 1.95,
+        "er_max": 0.32,
+        "guard": "h4_guard",
+        "exit_mode": "tp_time",
+        "sl_m": 1.8,
+        "tp_m": 3.6,
+        "max_hold": 38,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "prime_lon_ny",
+        "risk_usd": 72.0
+      },
+      "max_spread": 2.5,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 3.65,
+      "diag_score": 2.41,
+      "disc_viability": {
+        "comb_ann_return_pct": 4.01,
+        "worst_dd_pct": 6.55,
+        "worst_calmar": 0.61,
+        "min_trades_per_yr": 14.2,
+        "avg_trades_per_yr": 19.2,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 44,
+        "trades_per_yr": 14.2,
+        "wr": 50.0,
+        "pf": 1.71,
+        "net": 905.5,
+        "ann_pips": 292.4,
+        "max_dd": 351.4,
+        "t": 1.64,
+        "ex3": 559.2,
+        "ann_return_pct": 3.71,
+        "total_return_pct": 11.48,
+        "max_dd_pct": 4.46,
+        "calmar": 0.83,
+        "avg_lot": 0.255,
+        "max_lot_used": 0.47
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 93,
+        "trades_per_yr": 24.2,
+        "wr": 44.1,
+        "pf": 1.44,
+        "net": 1289.4,
+        "ann_pips": 335.3,
+        "max_dd": 516.8,
+        "t": 1.64,
+        "ex3": 941.3,
+        "ann_return_pct": 4.25,
+        "total_return_pct": 16.35,
+        "max_dd_pct": 6.55,
+        "calmar": 0.65,
+        "avg_lot": 0.222,
+        "max_lot_used": 0.42
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 137,
+        "trades_per_yr": 19.7,
+        "wr": 46.0,
+        "pf": 1.52,
+        "net": 2194.9,
+        "ann_pips": 316.2,
+        "max_dd": 516.8,
+        "t": 2.29,
+        "ex3": 1846.7,
+        "ann_return_pct": 4.01,
+        "total_return_pct": 27.83,
+        "max_dd_pct": 6.55,
+        "calmar": 0.61,
+        "avg_lot": 0.233,
+        "max_lot_used": 0.47
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "EURGBP_MR_01_M240_REF006",
+      "symbol": "EURGBP",
+      "family": "MR_01",
+      "family_name": "OU_ZSCORE_LOW_ER_EQUILIBRIUM_FADE",
+      "tf": 240,
+      "params": {
+        "z_len": 48,
+        "z_th": 1.95,
+        "er_max": 0.32,
+        "guard": "h4_guard",
+        "exit_mode": "tp_time",
+        "sl_m": 1.5,
+        "tp_m": 2.8,
+        "max_hold": 24,
+        "atr_max": 1.75,
+        "roll_flat": 0,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "base",
+        "risk_usd": 72.0
+      },
+      "max_spread": 1.8,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 2.42,
+      "diag_score": 1.7,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.91,
+        "worst_dd_pct": 1.89,
+        "worst_calmar": 1.01,
+        "min_trades_per_yr": 6.5,
+        "avg_trades_per_yr": 6.5,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 20,
+        "trades_per_yr": 6.5,
+        "wr": 50.0,
+        "pf": 1.84,
+        "net": 230.6,
+        "ann_pips": 74.5,
+        "max_dd": 78.9,
+        "t": 1.25,
+        "ex3": 58.3,
+        "ann_return_pct": 1.79,
+        "total_return_pct": 5.53,
+        "max_dd_pct": 1.89,
+        "calmar": 0.95,
+        "avg_lot": 0.157,
+        "max_lot_used": 0.23
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 25,
+        "trades_per_yr": 6.5,
+        "wr": 56.0,
+        "pf": 1.97,
+        "net": 322.4,
+        "ann_pips": 83.8,
+        "max_dd": 60.4,
+        "t": 1.57,
+        "ex3": 154.0,
+        "ann_return_pct": 2.01,
+        "total_return_pct": 7.73,
+        "max_dd_pct": 1.45,
+        "calmar": 1.39,
+        "avg_lot": 0.245,
+        "max_lot_used": 0.39
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 45,
+        "trades_per_yr": 6.5,
+        "wr": 53.3,
+        "pf": 1.91,
+        "net": 553.0,
+        "ann_pips": 79.7,
+        "max_dd": 78.9,
+        "t": 2.03,
+        "ex3": 380.7,
+        "ann_return_pct": 1.91,
+        "total_return_pct": 13.26,
+        "max_dd_pct": 1.89,
+        "calmar": 1.01,
+        "avg_lot": 0.206,
+        "max_lot_used": 0.39
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "GBPCHF_MR_01_M180_REF047",
+      "symbol": "GBPCHF",
+      "family": "MR_01",
+      "family_name": "OU_ZSCORE_LOW_ER_EQUILIBRIUM_FADE",
+      "tf": 180,
+      "params": {
+        "z_len": 24,
+        "z_th": 1.95,
+        "er_max": 0.32,
+        "guard": "h4_guard",
+        "exit_mode": "tp_time",
+        "sl_m": 1.8,
+        "tp_m": 3.6,
+        "max_hold": 38,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "no_runaway_adx",
+        "risk_usd": 72.0
+      },
+      "max_spread": 3.5,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.04,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.58,
+        "worst_dd_pct": 6.33,
+        "worst_calmar": 0.41,
+        "min_trades_per_yr": 12.0,
+        "avg_trades_per_yr": 19.2,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.58%<3.00%",
+          "min_cal=0.41<0.70",
+          "subs=3/4(min=0.56)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 37,
+        "trades_per_yr": 12.0,
+        "wr": 45.9,
+        "pf": 1.54,
+        "net": 321.0,
+        "ann_pips": 103.7,
+        "max_dd": 116.0,
+        "t": 1.24,
+        "ex3": 142.0,
+        "ann_return_pct": 2.54,
+        "total_return_pct": 7.86,
+        "max_dd_pct": 2.84,
+        "calmar": 0.89,
+        "avg_lot": 0.094,
+        "max_lot_used": 0.16
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 102,
+        "trades_per_yr": 26.5,
+        "wr": 41.2,
+        "pf": 1.24,
+        "net": 409.4,
+        "ann_pips": 106.4,
+        "max_dd": 258.3,
+        "t": 1.0,
+        "ex3": 226.3,
+        "ann_return_pct": 2.61,
+        "total_return_pct": 10.03,
+        "max_dd_pct": 6.33,
+        "calmar": 0.41,
+        "avg_lot": 0.15,
+        "max_lot_used": 0.26
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 139,
+        "trades_per_yr": 20.0,
+        "wr": 42.4,
+        "pf": 1.32,
+        "net": 730.3,
+        "ann_pips": 105.2,
+        "max_dd": 258.3,
+        "t": 1.51,
+        "ex3": 547.3,
+        "ann_return_pct": 2.58,
+        "total_return_pct": 17.89,
+        "max_dd_pct": 6.33,
+        "calmar": 0.41,
+        "avg_lot": 0.135,
+        "max_lot_used": 0.26
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    },
+    {
+      "candidate_id": "NZDCAD_MR_02_M120_REF018",
+      "symbol": "NZDCAD",
+      "family": "MR_02",
+      "family_name": "KELTNER_STOCH_EXTREME_SNAPBACK",
+      "tf": 120,
+      "params": {
+        "mode": "kc_fade",
+        "kc_k": 2.05,
+        "adx_max": 38.0,
+        "exit_mode": "ind_exit",
+        "sl_m": 1.7,
+        "tp_m": 3.4,
+        "max_hold": 34,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 72.0,
+        "entry_ref": "wick_or_body",
+        "risk_usd": 72.0
+      },
+      "max_spread": 2.5,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 0.05,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.38,
+        "worst_dd_pct": 2.55,
+        "worst_calmar": 0.15,
+        "min_trades_per_yr": 3.9,
+        "avg_trades_per_yr": 5.7,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.38%<3.00%",
+          "min_era_ann=0.36%<2.00%",
+          "min_cal=0.15<0.70",
+          "min_tpy=3.9<9.5",
+          "subs=3/4(min=0.00)",
+          "ex3<=0",
+          "t=0.59(15:0.31,21:0.53)",
+          "dir(L:18t/2.22,S:20t/0.74)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 23,
+        "trades_per_yr": 7.4,
+        "wr": 56.5,
+        "pf": 1.17,
+        "net": 77.7,
+        "ann_pips": 25.1,
+        "max_dd": 172.7,
+        "t": 0.31,
+        "ex3": -204.9,
+        "ann_return_pct": 0.36,
+        "total_return_pct": 1.11,
+        "max_dd_pct": 2.46,
+        "calmar": 0.15,
+        "avg_lot": 0.354,
+        "max_lot_used": 0.5
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 15,
+        "trades_per_yr": 3.9,
+        "wr": 60.0,
+        "pf": 1.36,
+        "net": 109.5,
+        "ann_pips": 28.5,
+        "max_dd": 179.1,
+        "t": 0.53,
+        "ex3": -119.8,
+        "ann_return_pct": 0.41,
+        "total_return_pct": 1.56,
+        "max_dd_pct": 2.55,
+        "calmar": 0.16,
+        "avg_lot": 0.415,
+        "max_lot_used": 0.5
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 38,
+        "trades_per_yr": 5.5,
+        "wr": 57.9,
+        "pf": 1.24,
+        "net": 187.2,
+        "ann_pips": 27.0,
+        "max_dd": 179.1,
+        "t": 0.59,
+        "ex3": -114.1,
+        "ann_return_pct": 0.38,
+        "total_return_pct": 2.67,
+        "max_dd_pct": 2.55,
+        "calmar": 0.15,
+        "avg_lot": 0.378,
+        "max_lot_used": 0.5
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 72.0
+    }
+  ]
+}

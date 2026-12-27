@@ -1,0 +1,854 @@
+{
+  "schema": "trd_v52_19idx_10yr_sl_variants",
+  "status": "PASS",
+  "fail": "",
+  "slots_harvested": [
+    "w12_cpu_ger40",
+    "w12_tpu_us_idx",
+    "w12_gpu1_hkx",
+    "w12_gpu2_ukx_frx"
+  ],
+  "expected_slots": [
+    "w12_cpu_ger40",
+    "w12_tpu_us_idx",
+    "w12_gpu1_hkx",
+    "w12_gpu2_ukx_frx"
+  ],
+  "symbol_count": 6,
+  "symbols": [
+    "DJI30",
+    "FRXEUR",
+    "GER40",
+    "HKXHKD",
+    "SPXUSD",
+    "UKXGBP"
+  ],
+  "strategy_count": 19,
+  "sl_variants": [
+    {
+      "variant_id": "IDX_SL_100_BASE",
+      "sl_mult": 1.0,
+      "max_lot_mult": 1.0
+    },
+    {
+      "variant_id": "IDX_SL_050_TRUE1R",
+      "sl_mult": 0.5,
+      "max_lot_mult": 2.0
+    },
+    {
+      "variant_id": "IDX_SL_050_CAP2",
+      "sl_mult": 0.5,
+      "max_lot_mult": 1.0
+    },
+    {
+      "variant_id": "IDX_SL_060_TRUE1R",
+      "sl_mult": 0.6,
+      "max_lot_mult": 1.666667
+    },
+    {
+      "variant_id": "IDX_SL_070_TRUE1R",
+      "sl_mult": 0.7,
+      "max_lot_mult": 1.428571
+    }
+  ],
+  "entry_feature_names": [
+    "spread_to_atr_ratio",
+    "sl_to_atr_ratio",
+    "tp_to_sl_ratio",
+    "vol_regime_ratio",
+    "gk_vol_zscore",
+    "h1_er20",
+    "h4_er20",
+    "dir_htf_align",
+    "dir_d1_mom",
+    "dir_ofi_align",
+    "micro_jump_share",
+    "is_thin_hour",
+    "is_peak_session",
+    "fri_close_prox"
+  ],
+  "parquet_column_count": 41,
+  "compression": "zstd",
+  "merged_parquet": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.2\\indices_half_sl\\v52_19idx_10yr_sl_variants_trades.parquet",
+  "merged_parquet_bytes": 6337811,
+  "merged_rows": 112197,
+  "trades_1x_count": 55819,
+  "trades_stress13x_count": 56378,
+  "merged_pass_counts": {
+    "1x": 55819,
+    "stress13x": 56378
+  },
+  "merged_variant_counts": {
+    "IDX_SL_050_CAP2": 22446,
+    "IDX_SL_050_TRUE1R": 22446,
+    "IDX_SL_060_TRUE1R": 22446,
+    "IDX_SL_070_TRUE1R": 22446,
+    "IDX_SL_100_BASE": 22413
+  },
+  "sym_era_variant_cells": 60,
+  "strat_variant_pass_cells_present": 190,
+  "strat_variant_pass_cells_expected": 190,
+  "missing_zero_trade_cells": [],
+  "min_scaled_sl_by_variant": {
+    "IDX_SL_050_CAP2": 14.6308,
+    "IDX_SL_050_TRUE1R": 14.6308,
+    "IDX_SL_060_TRUE1R": 17.557,
+    "IDX_SL_070_TRUE1R": 20.4832,
+    "IDX_SL_100_BASE": 29.2617
+  },
+  "floor5_sl_hits_by_variant": {
+    "IDX_SL_100_BASE": 0,
+    "IDX_SL_050_TRUE1R": 0,
+    "IDX_SL_050_CAP2": 0,
+    "IDX_SL_060_TRUE1R": 0,
+    "IDX_SL_070_TRUE1R": 0
+  },
+  "nonfinite_feature_counts": {
+    "spread_to_atr_ratio": 0,
+    "sl_to_atr_ratio": 0,
+    "tp_to_sl_ratio": 0,
+    "vol_regime_ratio": 40,
+    "gk_vol_zscore": 0,
+    "h1_er20": 0,
+    "h4_er20": 0,
+    "dir_htf_align": 80,
+    "dir_d1_mom": 0,
+    "dir_ofi_align": 0,
+    "micro_jump_share": 0,
+    "is_thin_hour": 0,
+    "is_peak_session": 0,
+    "fri_close_prox": 0
+  },
+  "wave10_base_parity": {
+    "status": "PASS",
+    "max_r_tol": 0.0001,
+    "passes": {
+      "1x": {
+        "n_cur": 11151,
+        "n_ref": 11151,
+        "dn": 0,
+        "max_abs_realized_r_diff": 0.0,
+        "max_abs_lot_1x_diff": 0.0,
+        "max_abs_pips_diff": 0.0,
+        "per_strategy": {
+          "DJI30_CM_01_M120_0205": {
+            "n": 383,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "DJI30_IXRC2_NT_3X_IX_01M180_IX_17M240_IX_08M60_002433": {
+            "n": 633,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "DJI30_TA_15_M180_REF031": {
+            "n": 154,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "FRXEUR_CX_03_M240_REF055": {
+            "n": 162,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "GER40_C2_4X_WX_01M180_PX_02M60_SE_07M180": {
+            "n": 1588,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "GER40_C2_5X_DX_03M240_WX_01M180_LX_03M120_S09": {
+            "n": 1237,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "GER40_COMP_2X_WX_01M180_SW_03M60": {
+            "n": 907,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "GER40_P3C_NT_3X_CM_02M120_MR_01M120_TA_01M180": {
+            "n": 1654,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "GER40_WX_01_M180_REF060": {
+            "n": 543,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222": {
+            "n": 296,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016": {
+            "n": 523,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213": {
+            "n": 309,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824": {
+            "n": 321,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819": {
+            "n": 556,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521": {
+            "n": 334,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031": {
+            "n": 397,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "UKXGBP_IXRC_NT_2X_SE_11M240_IX_12M60_1127": {
+            "n": 204,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "UKXGBP_IXSC_NT_4X_TA_17M120_IX_15M60_CM_05M60_IX_12M60_03252627": {
+            "n": 784,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "UKXGBP_QX_02_M120_REF061": {
+            "n": 166,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          }
+        }
+      },
+      "stress13x": {
+        "n_cur": 11262,
+        "n_ref": 11262,
+        "dn": 0,
+        "max_abs_realized_r_diff": 0.0,
+        "max_abs_lot_1x_diff": 0.0,
+        "max_abs_pips_diff": 0.0,
+        "per_strategy": {
+          "DJI30_CM_01_M120_0205": {
+            "n": 382,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "DJI30_IXRC2_NT_3X_IX_01M180_IX_17M240_IX_08M60_002433": {
+            "n": 632,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "DJI30_TA_15_M180_REF031": {
+            "n": 154,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "FRXEUR_CX_03_M240_REF055": {
+            "n": 165,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "GER40_C2_4X_WX_01M180_PX_02M60_SE_07M180": {
+            "n": 1590,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "GER40_C2_5X_DX_03M240_WX_01M180_LX_03M120_S09": {
+            "n": 1238,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "GER40_COMP_2X_WX_01M180_SW_03M60": {
+            "n": 907,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "GER40_P3C_NT_3X_CM_02M120_MR_01M120_TA_01M180": {
+            "n": 1655,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "GER40_WX_01_M180_REF060": {
+            "n": 544,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222": {
+            "n": 313,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016": {
+            "n": 551,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213": {
+            "n": 327,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824": {
+            "n": 344,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819": {
+            "n": 560,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521": {
+            "n": 336,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031": {
+            "n": 399,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "UKXGBP_IXRC_NT_2X_SE_11M240_IX_12M60_1127": {
+            "n": 205,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "UKXGBP_IXSC_NT_4X_TA_17M120_IX_15M60_CM_05M60_IX_12M60_03252627": {
+            "n": 793,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          },
+          "UKXGBP_QX_02_M120_REF061": {
+            "n": 167,
+            "dn": 0,
+            "max_abs_realized_r_diff": 0.0,
+            "max_abs_lot_1x_diff": 0.0
+          }
+        }
+      }
+    }
+  },
+  "slots": [
+    {
+      "slot": "w12_cpu_ger40",
+      "accel": "cpu",
+      "status": "OK",
+      "fail": "",
+      "symbols": [
+        "GER40"
+      ],
+      "strategy_count": 5,
+      "trades_1x_count": 29689,
+      "trades_stress13x_count": 29726,
+      "total_rows": 59415,
+      "ctx_build_count": 72,
+      "min_scaled_sl_by_variant": {
+        "IDX_SL_050_CAP2": 60.4911,
+        "IDX_SL_050_TRUE1R": 60.4911,
+        "IDX_SL_060_TRUE1R": 72.5894,
+        "IDX_SL_070_TRUE1R": 84.6876,
+        "IDX_SL_100_BASE": 120.9823
+      },
+      "floor5_sl_hits_by_variant": {
+        "IDX_SL_100_BASE": 0,
+        "IDX_SL_050_TRUE1R": 0,
+        "IDX_SL_050_CAP2": 0,
+        "IDX_SL_060_TRUE1R": 0,
+        "IDX_SL_070_TRUE1R": 0
+      },
+      "elapsed_sec": 1175.75
+    },
+    {
+      "slot": "w12_tpu_us_idx",
+      "accel": "tpu",
+      "status": "OK",
+      "fail": "",
+      "symbols": [
+        "DJI30",
+        "SPXUSD"
+      ],
+      "strategy_count": 6,
+      "trades_1x_count": 12285,
+      "trades_stress13x_count": 12315,
+      "total_rows": 24600,
+      "ctx_build_count": 116,
+      "min_scaled_sl_by_variant": {
+        "IDX_SL_050_CAP2": 14.6308,
+        "IDX_SL_050_TRUE1R": 14.6308,
+        "IDX_SL_060_TRUE1R": 17.557,
+        "IDX_SL_070_TRUE1R": 20.4832,
+        "IDX_SL_100_BASE": 29.2617
+      },
+      "floor5_sl_hits_by_variant": {
+        "IDX_SL_100_BASE": 0,
+        "IDX_SL_050_TRUE1R": 0,
+        "IDX_SL_050_CAP2": 0,
+        "IDX_SL_060_TRUE1R": 0,
+        "IDX_SL_070_TRUE1R": 0
+      },
+      "elapsed_sec": 1469.65
+    },
+    {
+      "slot": "w12_gpu1_hkx",
+      "accel": "gpu",
+      "status": "OK",
+      "fail": "",
+      "symbols": [
+        "HKXHKD"
+      ],
+      "strategy_count": 4,
+      "trades_1x_count": 7253,
+      "trades_stress13x_count": 7683,
+      "total_rows": 14936,
+      "ctx_build_count": 58,
+      "min_scaled_sl_by_variant": {
+        "IDX_SL_050_CAP2": 40.1109,
+        "IDX_SL_050_TRUE1R": 40.1109,
+        "IDX_SL_060_TRUE1R": 48.1331,
+        "IDX_SL_070_TRUE1R": 56.1553,
+        "IDX_SL_100_BASE": 80.2219
+      },
+      "floor5_sl_hits_by_variant": {
+        "IDX_SL_100_BASE": 0,
+        "IDX_SL_050_TRUE1R": 0,
+        "IDX_SL_050_CAP2": 0,
+        "IDX_SL_060_TRUE1R": 0,
+        "IDX_SL_070_TRUE1R": 0
+      },
+      "elapsed_sec": 442.31
+    },
+    {
+      "slot": "w12_gpu2_ukx_frx",
+      "accel": "gpu",
+      "status": "OK",
+      "fail": "",
+      "symbols": [
+        "FRXEUR",
+        "UKXGBP"
+      ],
+      "strategy_count": 4,
+      "trades_1x_count": 6592,
+      "trades_stress13x_count": 6654,
+      "total_rows": 13246,
+      "ctx_build_count": 116,
+      "min_scaled_sl_by_variant": {
+        "IDX_SL_050_CAP2": 40.9178,
+        "IDX_SL_050_TRUE1R": 40.9178,
+        "IDX_SL_060_TRUE1R": 49.1013,
+        "IDX_SL_070_TRUE1R": 57.2849,
+        "IDX_SL_100_BASE": 81.8356
+      },
+      "floor5_sl_hits_by_variant": {
+        "IDX_SL_100_BASE": 0,
+        "IDX_SL_050_TRUE1R": 0,
+        "IDX_SL_050_CAP2": 0,
+        "IDX_SL_060_TRUE1R": 0,
+        "IDX_SL_070_TRUE1R": 0
+      },
+      "elapsed_sec": 727.92
+    }
+  ],
+  "symbol_era_spans": [
+    {
+      "symbol": "DJI30",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357569001001,
+      "max_ts_ms": 1578086099889,
+      "holdout_min_ts_ms": 1428274800173,
+      "holdout_max_ts_ms": 1507319999839,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 127024692
+    },
+    {
+      "symbol": "DJI30",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609714800379,
+      "max_ts_ms": 1728072898121,
+      "holdout_min_ts_ms": 1647208810738,
+      "holdout_max_ts_ms": 1689970497863,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 179144401
+    },
+    {
+      "symbol": "FRXEUR",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357545607977,
+      "max_ts_ms": 1578085199108,
+      "holdout_min_ts_ms": 1428386432583,
+      "holdout_max_ts_ms": 1507319998786,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 72469024
+    },
+    {
+      "symbol": "FRXEUR",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609743610148,
+      "max_ts_ms": 1728071995757,
+      "holdout_min_ts_ms": 1647241200082,
+      "holdout_max_ts_ms": 1689969599985,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 37909768
+    },
+    {
+      "symbol": "GER40",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357545743374,
+      "max_ts_ms": 1578085199602,
+      "holdout_min_ts_ms": 1428386405670,
+      "holdout_max_ts_ms": 1507319998499,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 114479501
+    },
+    {
+      "symbol": "GER40",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609714949867,
+      "max_ts_ms": 1728072000140,
+      "holdout_min_ts_ms": 1647212402041,
+      "holdout_max_ts_ms": 1689969595251,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 89847691
+    },
+    {
+      "symbol": "HKXHKD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357518559565,
+      "max_ts_ms": 1578070797113,
+      "holdout_min_ts_ms": 1428386401710,
+      "holdout_max_ts_ms": 1507304697787,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 57966702
+    },
+    {
+      "symbol": "HKXHKD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609722900738,
+      "max_ts_ms": 1728061199685,
+      "holdout_min_ts_ms": 1647220500297,
+      "holdout_max_ts_ms": 1689958797725,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 37784113
+    },
+    {
+      "symbol": "SPXUSD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357570206096,
+      "max_ts_ms": 1578086095329,
+      "holdout_min_ts_ms": 1428274800215,
+      "holdout_max_ts_ms": 1507319999703,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 58206260
+    },
+    {
+      "symbol": "SPXUSD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609714801137,
+      "max_ts_ms": 1728072894801,
+      "holdout_min_ts_ms": 1647208810071,
+      "holdout_max_ts_ms": 1689970494031,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 66657684
+    },
+    {
+      "symbol": "UKXGBP",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357530693125,
+      "max_ts_ms": 1578085199126,
+      "holdout_min_ts_ms": 1428386445566,
+      "holdout_max_ts_ms": 1507319999645,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 79574630
+    },
+    {
+      "symbol": "UKXGBP",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609722010338,
+      "max_ts_ms": 1728072000129,
+      "holdout_min_ts_ms": 1647212400044,
+      "holdout_max_ts_ms": 1689969600035,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 59586513
+    }
+  ],
+  "per_strategy_counts": {
+    "DJI30_CM_01_M120_0205": {
+      "symbol": "DJI30",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "f47a1b2b2c4f84f4b7d6860a96d5a23f69530b3cc275d2f50db0b3cec8330b41",
+      "signals_1x": 425,
+      "signals_stress13x": 424,
+      "trades_1x": 1915,
+      "trades_stress13x": 1910
+    },
+    "DJI30_IXRC2_NT_3X_IX_01M180_IX_17M240_IX_08M60_002433": {
+      "symbol": "DJI30",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "79febc44f5b41ecb0aea49692eedf4e5294a409cc83c8105a48f2b0bf2904b34",
+      "signals_1x": 694,
+      "signals_stress13x": 693,
+      "trades_1x": 3165,
+      "trades_stress13x": 3160
+    },
+    "DJI30_TA_15_M180_REF031": {
+      "symbol": "DJI30",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "f75ab4b3d9cece46085cbd8f2161fc49d7539818d166db547116c6a6342f290e",
+      "signals_1x": 169,
+      "signals_stress13x": 169,
+      "trades_1x": 770,
+      "trades_stress13x": 770
+    },
+    "FRXEUR_CX_03_M240_REF055": {
+      "symbol": "FRXEUR",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "7259f83f621b404623a7c49aa75653f18d7ea3bb505018c021b1c2b8ad2d9d3b",
+      "signals_1x": 178,
+      "signals_stress13x": 181,
+      "trades_1x": 810,
+      "trades_stress13x": 825
+    },
+    "GER40_C2_4X_WX_01M180_PX_02M60_SE_07M180": {
+      "symbol": "GER40",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "a76cf9eb0912ef46c8fa96f225921dea5a8edc5d5627705e1291d0fb6d9877a6",
+      "signals_1x": 1809,
+      "signals_stress13x": 1812,
+      "trades_1x": 7952,
+      "trades_stress13x": 7970
+    },
+    "GER40_C2_5X_DX_03M240_WX_01M180_LX_03M120_S09": {
+      "symbol": "GER40",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "f02078df5d153b0ff364ea48c0d72c7aba297f15a4a774d7df70826982d6a826",
+      "signals_1x": 1410,
+      "signals_stress13x": 1411,
+      "trades_1x": 6193,
+      "trades_stress13x": 6198
+    },
+    "GER40_COMP_2X_WX_01M180_SW_03M60": {
+      "symbol": "GER40",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "sha256": "26a137498f372fd0d64c92cb6264a6e9bcbac992973c1e392a7fd50467260670",
+      "signals_1x": 1048,
+      "signals_stress13x": 1049,
+      "trades_1x": 4539,
+      "trades_stress13x": 4543
+    },
+    "GER40_P3C_NT_3X_CM_02M120_MR_01M120_TA_01M180": {
+      "symbol": "GER40",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "e3816171ab812e48fa99995070aebcc1ebf378a990efba1d271ebfda087f5cd1",
+      "signals_1x": 1877,
+      "signals_stress13x": 1880,
+      "trades_1x": 8282,
+      "trades_stress13x": 8291
+    },
+    "GER40_WX_01_M180_REF060": {
+      "symbol": "GER40",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": false,
+      "sha256": "958e449c6b5a09db3caa1c06ffbc9d513cc92539098877f5b3e8413c73b62901",
+      "signals_1x": 576,
+      "signals_stress13x": 576,
+      "trades_1x": 2723,
+      "trades_stress13x": 2724
+    },
+    "HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "b0ad15d93902f2202252a18682998bd133af4d113cb851d53638774d59f0bf8a",
+      "signals_1x": 321,
+      "signals_stress13x": 339,
+      "trades_1x": 1480,
+      "trades_stress13x": 1565
+    },
+    "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "287e1806a2e6730f36883a395ad90ef2d387fbd885efeefbc37d8352bcc4e930",
+      "signals_1x": 538,
+      "signals_stress13x": 568,
+      "trades_1x": 2615,
+      "trades_stress13x": 2759
+    },
+    "HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "6365cbb906dcca314be3c9e51d65b8a55e96ec8145a7402064f66e7bee35d818",
+      "signals_1x": 328,
+      "signals_stress13x": 348,
+      "trades_1x": 1549,
+      "trades_stress13x": 1639
+    },
+    "HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "a8d7a94afacb707756e27ffaee60426b15ea8b859bd3730db393018412800ff0",
+      "signals_1x": 350,
+      "signals_stress13x": 372,
+      "trades_1x": 1609,
+      "trades_stress13x": 1720
+    },
+    "SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819": {
+      "symbol": "SPXUSD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "a8bc3e26e0405a81279d710f6b8450f19e63c315c035fb603c7df90b4fbef9ad",
+      "signals_1x": 601,
+      "signals_stress13x": 605,
+      "trades_1x": 2780,
+      "trades_stress13x": 2800
+    },
+    "SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521": {
+      "symbol": "SPXUSD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "bb5d22f64e70539b28e0dbae60a48f42f10e0df04fecb3d285a7566dbe7c4a3b",
+      "signals_1x": 362,
+      "signals_stress13x": 364,
+      "trades_1x": 1670,
+      "trades_stress13x": 1680
+    },
+    "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031": {
+      "symbol": "SPXUSD",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "9bd99d2c5d0b9957f31f4916ea5bf38ddaa813c4aeafdf2dda81b93714bdca02",
+      "signals_1x": 423,
+      "signals_stress13x": 425,
+      "trades_1x": 1985,
+      "trades_stress13x": 1995
+    },
+    "UKXGBP_IXRC_NT_2X_SE_11M240_IX_12M60_1127": {
+      "symbol": "UKXGBP",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "b16f2accb1c06c66084cb8a5c37f26b8eefd7d1acfabecacbbe111f6d36b5369",
+      "signals_1x": 216,
+      "signals_stress13x": 216,
+      "trades_1x": 1024,
+      "trades_stress13x": 1025
+    },
+    "UKXGBP_IXSC_NT_4X_TA_17M120_IX_15M60_CM_05M60_IX_12M60_03252627": {
+      "symbol": "UKXGBP",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "ecf6291d3776442951400ed750f619967c25fae13267b764aea4047f967c1e3d",
+      "signals_1x": 848,
+      "signals_stress13x": 857,
+      "trades_1x": 3924,
+      "trades_stress13x": 3965
+    },
+    "UKXGBP_QX_02_M120_REF061": {
+      "symbol": "UKXGBP",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "0872c9dd13106734e2e91ff7956548b37d596c915229e736e65128d8adafd025",
+      "signals_1x": 172,
+      "signals_stress13x": 173,
+      "trades_1x": 834,
+      "trades_stress13x": 839
+    }
+  },
+  "created_at_utc": "2026-12-26T09:34:51.428280+00:00"
+}

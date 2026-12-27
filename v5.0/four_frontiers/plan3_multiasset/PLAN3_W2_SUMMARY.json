@@ -1,0 +1,91 @@
+{
+  "plan": "PLAN3_MULTIASSET",
+  "wave": "wave2",
+  "assets": [
+    {
+      "symbol": "UDXUSD",
+      "wave": "wave2",
+      "asset_class": "FX_INDEX",
+      "tested_configs": 8694,
+      "disc_survivors": 0,
+      "holdout_finalists": 0,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "modern_2023_2025_oos": {
+        "modern_oos_evaluated": 0
+      },
+      "elapsed_s": 447.6
+    },
+    {
+      "symbol": "GRXEUR",
+      "wave": "wave2",
+      "asset_class": "INDICES",
+      "tested_configs": 8786,
+      "disc_survivors": 0,
+      "holdout_finalists": 0,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "modern_2023_2025_oos": {
+        "modern_oos_evaluated": 0
+      },
+      "elapsed_s": 666.2
+    },
+    {
+      "symbol": "JPXJPY",
+      "wave": "wave2",
+      "asset_class": "INDICES",
+      "tested_configs": 8840,
+      "disc_survivors": 1,
+      "holdout_finalists": 8,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "modern_2023_2025_oos": {
+        "modern_oos_evaluated": 0
+      },
+      "elapsed_s": 255.5
+    },
+    {
+      "symbol": "FRXEUR",
+      "wave": "wave2",
+      "asset_class": "INDICES",
+      "tested_configs": 8804,
+      "disc_survivors": 63,
+      "holdout_finalists": 20,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "modern_2023_2025_oos": {
+        "modern_oos_evaluated": 0
+      },
+      "elapsed_s": 498.0
+    },
+    {
+      "symbol": "ETXEUR",
+      "wave": "wave2",
+      "asset_class": "INDICES",
+      "tested_configs": 6712,
+      "disc_survivors": 0,
+      "holdout_finalists": 0,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "modern_2023_2025_oos": {
+        "modern_oos_evaluated": 0
+      },
+      "elapsed_s": 152.8
+    },
+    {
+      "symbol": "HKXHKD",
+      "wave": "wave2",
+      "asset_class": "INDICES",
+      "tested_configs": 8643,
+      "disc_survivors": 14,
+      "holdout_finalists": 4,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "modern_2023_2025_oos": {
+        "modern_oos_evaluated": 0
+      },
+      "elapsed_s": 492.7
+    }
+  ],
+  "total_certified": 0
+}

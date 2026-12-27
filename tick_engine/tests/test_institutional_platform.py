@@ -3,7 +3,7 @@
   INSTITUTIONAL STRATEGY VERIFICATION PLATFORM: INTEGRATION TEST SUITE
 ================================================================================
 Implements Requirement 9 of the Institutional Verification Standard:
-1. test_continuous_split_integrity: Zero random weeks, unbroken 1..210 and 211..300.
+1. test_continuous_split_integrity: Zero random weeks, middle-100 Holdout (101..200), outer-200 Discovery (1..100 + 201..300).
 2. test_data_quality_gate_rejections: Inverted quotes, non-positive prices, short span.
 3. test_order_timing_contract: No pre-bar fills, fill_ts strictly after bar close.
 4. test_causal_warmup_exclusion: Zero trade entries during warmup period.
@@ -44,24 +44,27 @@ class TestInstitutionalPlatform(unittest.TestCase):
         self.pip_size = 0.0001
 
     def test_continuous_split_integrity(self):
-        """Validates that splits across all 10 assets are 100% continuous with zero overlap."""
+        """Validates centered middle-100 Holdout (101..200) and outer-200 Discovery (1..100 + 201..300) across 14 active assets."""
         self.assertTrue(SPLITS_FILE.exists(), "Splits file must exist")
         with open(SPLITS_FILE, "r", encoding="utf-8") as f:
             data = json.load(f)
 
         assets = data["assets"]
-        self.assertEqual(len(assets), 10, "Must cover all 10 assets")
+        self.assertEqual(len(assets), 14, "Must cover all 14 active non-USDJPY assets")
+        self.assertNotIn("USDJPY", assets, "USDJPY must remain permanently excluded")
+        expected_disc = list(range(1, 101)) + list(range(201, 301))
+        expected_hold = list(range(101, 201))
+
         for sym, d in assets.items():
             disc = d["discovery_70"]["weeks"]
             hold = d["holdout_test_30"]["weeks"]
-            
-            # 1..210 and 211..300
-            self.assertEqual(disc, list(range(1, 211)), f"{sym} discovery must be unbroken 1..210")
-            self.assertEqual(hold, list(range(211, 301)), f"{sym} holdout must be unbroken 211..300")
-            
-            # Disjoint
-            intersection = set(disc).intersection(set(hold))
-            self.assertEqual(len(intersection), 0, f"{sym} discovery and holdout must have zero overlap")
+
+            self.assertEqual(disc, expected_disc, f"{sym} discovery must be 1..100 + 201..300")
+            self.assertEqual(hold, expected_hold, f"{sym} holdout must be unbroken middle 101..200")
+            self.assertNotIn("embargo_purge", d, f"{sym} should keep all 300 weeks without embargo drops")
+
+            self.assertEqual(len(set(disc).intersection(set(hold))), 0, f"{sym} discovery and holdout must have zero overlap")
+            self.assertEqual(sorted(disc + hold), list(range(1, 301)), f"{sym} partition must cover all weeks 1..300")
 
     def test_data_quality_gate_rejections(self):
         """Validates that inverted quotes, non-positive prices, and short spans are rejected."""
@@ -400,6 +403,97 @@ class TestInstitutionalPlatform(unittest.TestCase):
         for col in ("open", "high", "low", "close"):
             np.testing.assert_allclose(h4_resampled[col].to_numpy(), h4_direct[col].to_numpy(), atol=1e-12)
         np.testing.assert_array_equal(h4_resampled["vol"].to_numpy(), h4_direct["vol"].to_numpy())
+
+    def test_multipair_factor_causality(self):
+        """Verifies Option B currency factors and multi-pair alignment are invariant to future truncation."""
+        from tick_engine.core.multipair import compute_currency_factors_m15, ACTIVE_14_SYMBOLS
+
+        idx = pd.date_range("2025-01-20 00:00:00+00:00", periods=700, freq="15min", unit="ms")
+        rng = np.random.default_rng(42)
+        panel_full = pd.DataFrame(
+            {s: 1.1 + np.cumsum(rng.normal(0.0, 0.0005, len(idx))) for s in ACTIVE_14_SYMBOLS},
+            index=idx,
+        )
+        fac_full = compute_currency_factors_m15(panel_full, lookback_bars=16, z_window=240)
+        cut = 580
+        fac_trunc = compute_currency_factors_m15(panel_full.iloc[: cut + 1], lookback_bars=16, z_window=240)
+        for col in ("USD", "EUR", "GBP", "AUD", "JPY", "CAD", "NZD", "CHF", "z_EURUSD"):
+            np.testing.assert_allclose(
+                fac_full[col].iloc[300 : cut + 1].to_numpy(),
+                fac_trunc[col].iloc[300 : cut + 1].to_numpy(),
+                atol=1e-12,
+                rtol=0.0,
+            )
+
+    def test_walkforward_refit_causality(self):
+        """Walk-forward trailing refit selection and strategy prefix truncation must ignore future weeks."""
+        import importlib.util
+
+        root_dir = Path(__file__).resolve().parents[2]
+        wf_path = root_dir / "edge_discovery" / "walkforward_engine.py"
+        spec_wf = importlib.util.spec_from_file_location("wf_mod", wf_path)
+        wf_mod = importlib.util.module_from_spec(spec_wf)
+        assert spec_wf and spec_wf.loader
+        spec_wf.loader.exec_module(wf_mod)
+
+        # Synthetic pre-simulated arms covering weeks 1..250: mutate future weeks >= 211 severely
+        rng = np.random.default_rng(7)
+        wks = np.repeat(np.arange(1, 251, dtype=np.int16), 1)
+        arm1_bp = np.where(wks <= 210, rng.normal(8.0, 12.0, len(wks)), 5.0)
+        arm2_bp = np.where(wks <= 210, rng.normal(-4.0, 12.0, len(wks)), 250.0)
+        arm1_dir = np.where(np.arange(len(wks)) % 2 == 0, 1, -1).astype(np.int8)
+        arm2_dir = arm1_dir.copy()
+
+        def select_arm_at(w_start: int, arms):
+            tr_lo, tr_hi = max(1, w_start - 104), w_start - 1
+            rec_lo = max(tr_lo, w_start - 52)
+            best_name, best_sc = "CASH", -1e9
+            for name, bwk, bp, bdir in arms:
+                p_tr = bp[(bwk >= tr_lo) & (bwk <= tr_hi)]
+                p_rec = bp[(bwk >= rec_lo) & (bwk <= tr_hi)]
+                d_tr = bdir[(bwk >= tr_lo) & (bwk <= tr_hi)]
+                if len(p_tr) < 20 or len(p_rec) < 8:
+                    continue
+                pf_tr, pf_rec, t_tr = wf_mod._pf(p_tr), wf_mod._pf(p_rec), wf_mod._t_stat(p_tr)
+                if pf_tr < 1.25 or pf_rec < 1.12 or t_tr < 1.25:
+                    continue
+                lp, sp_d = p_tr[d_tr == 1], p_tr[d_tr == -1]
+                if len(lp) < 6 or len(sp_d) < 6 or wf_mod._pf(lp) < 0.90 or wf_mod._pf(sp_d) < 0.90:
+                    continue
+                sc = min(pf_tr, pf_rec) * min(t_tr, 2.5) * np.sqrt(len(p_tr))
+                if sc > best_sc:
+                    best_sc, best_name = sc, name
+            return best_name
+
+        base_arms = [("ARM1", wks, arm1_bp, arm1_dir), ("ARM2", wks, arm2_bp, arm2_dir)]
+        flipped_arms = [
+            ("ARM1", wks, np.where(wks >= 211, -999.0, arm1_bp), arm1_dir),
+            ("ARM2", wks, np.where(wks >= 211, 9999.0, arm2_bp), arm2_dir),
+        ]
+        self.assertEqual(select_arm_at(211, base_arms), select_arm_at(211, flipped_arms))
+
+        # Verify V5UsdchfWfH4Bb generates identical signals under future prefix truncation
+        strat_path = root_dir / "v5.0_production" / "strategy_05_usdchf_wf_h4_bb.py"
+        spec_st = importlib.util.spec_from_file_location("wf_strat", strat_path)
+        st_mod = importlib.util.module_from_spec(spec_st)
+        assert spec_st and spec_st.loader
+        spec_st.loader.exec_module(st_mod)
+
+        strat = st_mod.Strategy()
+        ts_start = int(pd.Timestamp("2024-09-25T00:00:00Z").timestamp() * 1000)
+        n_ticks = 6000
+        ticks_full = np.zeros(n_ticks, dtype=TICK_DTYPE)
+        ticks_full["timestamp"] = ts_start + np.arange(n_ticks, dtype=np.int64) * 300_000
+        mid = 0.88 + 0.015 * np.sin(np.linspace(0, 18.0 * np.pi, n_ticks))
+        ticks_full["bid"] = mid - 0.00005
+        ticks_full["ask"] = mid + 0.00005
+        cut_tick = 4200
+        ticks_trunc = ticks_full[: cut_tick + 1].copy()
+        sig_full, sl_full, tp_full = strat.generate_signals(ticks_full)
+        sig_tr, sl_tr, tp_tr = strat.generate_signals(ticks_trunc)
+        np.testing.assert_array_equal(sig_full[: cut_tick + 1], sig_tr)
+        np.testing.assert_allclose(sl_full[: cut_tick + 1], sl_tr, atol=1e-12)
+        np.testing.assert_allclose(tp_full[: cut_tick + 1], tp_tr, atol=1e-12)
 
 
 if __name__ == '__main__':

@@ -1,0 +1,141 @@
+{
+  "plan": "PLAN2_TICK_MICROSTRUCTURE",
+  "wave": "wave1",
+  "symbols_harvested": 12,
+  "total_certified": 0,
+  "rows": [
+    {
+      "symbol": "EURGBP",
+      "wave": "wave1",
+      "tested_configs": 960,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified": 0,
+      "elapsed_s": 79.7,
+      "report_file": "v5.0/four_frontiers/plan2_microstructure/eurgbp_plan2_ms_report.json"
+    },
+    {
+      "symbol": "GBPCHF",
+      "wave": "wave1",
+      "tested_configs": 960,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified": 0,
+      "elapsed_s": 87.7,
+      "report_file": "v5.0/four_frontiers/plan2_microstructure/gbpchf_plan2_ms_report.json"
+    },
+    {
+      "symbol": "AUDCAD",
+      "wave": "wave1",
+      "tested_configs": 960,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified": 0,
+      "elapsed_s": 79.6,
+      "report_file": "v5.0/four_frontiers/plan2_microstructure/audcad_plan2_ms_report.json"
+    },
+    {
+      "symbol": "AUDNZD",
+      "wave": "wave1",
+      "tested_configs": 960,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified": 0,
+      "elapsed_s": 67.8,
+      "report_file": "v5.0/four_frontiers/plan2_microstructure/audnzd_plan2_ms_report.json"
+    },
+    {
+      "symbol": "EURNZD",
+      "wave": "wave1",
+      "tested_configs": 960,
+      "disc_survivors": 1,
+      "comp_survivors": 0,
+      "holdout_finalists": 1,
+      "certified": 0,
+      "elapsed_s": 216.2,
+      "report_file": "v5.0/four_frontiers/plan2_microstructure/eurnzd_plan2_ms_report.json"
+    },
+    {
+      "symbol": "NZDCAD",
+      "wave": "wave1",
+      "tested_configs": 960,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified": 0,
+      "elapsed_s": 66.2,
+      "report_file": "v5.0/four_frontiers/plan2_microstructure/nzdcad_plan2_ms_report.json"
+    },
+    {
+      "symbol": "AUDUSD",
+      "wave": "wave1",
+      "tested_configs": 960,
+      "disc_survivors": 1,
+      "comp_survivors": 0,
+      "holdout_finalists": 1,
+      "certified": 0,
+      "elapsed_s": 156.9,
+      "report_file": "v5.0/four_frontiers/plan2_microstructure/audusd_plan2_ms_report.json"
+    },
+    {
+      "symbol": "GBPUSD",
+      "wave": "wave1",
+      "tested_configs": 960,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified": 0,
+      "elapsed_s": 77.4,
+      "report_file": "v5.0/four_frontiers/plan2_microstructure/gbpusd_plan2_ms_report.json"
+    },
+    {
+      "symbol": "USDCHF",
+      "wave": "wave1",
+      "tested_configs": 960,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified": 0,
+      "elapsed_s": 71.4,
+      "report_file": "v5.0/four_frontiers/plan2_microstructure/usdchf_plan2_ms_report.json"
+    },
+    {
+      "symbol": "USDCAD",
+      "wave": "wave1",
+      "tested_configs": 960,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified": 0,
+      "elapsed_s": 70.3,
+      "report_file": "v5.0/four_frontiers/plan2_microstructure/usdcad_plan2_ms_report.json"
+    },
+    {
+      "symbol": "EURUSD",
+      "wave": "wave1",
+      "tested_configs": 960,
+      "disc_survivors": 0,
+      "comp_survivors": 0,
+      "holdout_finalists": 0,
+      "certified": 0,
+      "elapsed_s": 84.0,
+      "report_file": "v5.0/four_frontiers/plan2_microstructure/eurusd_plan2_ms_report.json"
+    },
+    {
+      "symbol": "GBPJPY",
+      "wave": "wave1",
+      "tested_configs": 960,
+      "disc_survivors": 1,
+      "comp_survivors": 0,
+      "holdout_finalists": 1,
+      "certified": 0,
+      "elapsed_s": 264.6,
+      "report_file": "v5.0/four_frontiers/plan2_microstructure/gbpjpy_plan2_ms_report.json"
+    }
+  ],
+  "certified_strategies": []
+}

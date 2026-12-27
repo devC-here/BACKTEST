@@ -1,0 +1,111 @@
+{
+  "instance": 1,
+  "username": "devchaudharyyyy",
+  "mode": "pushed",
+  "arch_id": "ARCH_00_BASELINE",
+  "updated_at_utc": "2026-12-25T15:13:07.526258+00:00",
+  "slots": [
+    {
+      "slot": "w10_cpu_fx_s14",
+      "accel": "cpu",
+      "machine_shape": null,
+      "iid": 1,
+      "username": "devchaudharyyyy",
+      "slug": "devchaudharyyyy/trd-k1-w10-cpu-fx-s14",
+      "title": "TRD K1 W10 CPU FX S14",
+      "symbols": [
+        "EURUSD",
+        "USDCAD",
+        "AUDJPY",
+        "AUDUSD"
+      ],
+      "strategy_count": 14,
+      "datasets": [
+        "devchaudharyyy2/trd-10yr-ticks-shard-1",
+        "devchaudharyyy2/trd-10yr-ticks-shard-4",
+        "devchaudharyyyy/trd-10yr-code-sync"
+      ],
+      "kdir": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\kaggle_runs\\wave10_whitebox\\w10_cpu_fx_s14",
+      "push_rc": 0,
+      "push_out": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/devchaudharyyyy/trd-k1-w10-cpu-fx-s14",
+      "pushed_at_utc": "2026-12-25T15:12:24.924962+00:00"
+    },
+    {
+      "slot": "w10_tpu_fx_s5",
+      "accel": "tpu",
+      "machine_shape": "TpuV5E8",
+      "iid": 1,
+      "username": "devchaudharyyyy",
+      "slug": "devchaudharyyyy/trd-k1-w10-tpu-fx-s5",
+      "title": "TRD K1 W10 TPU FX S5",
+      "symbols": [
+        "EURJPY"
+      ],
+      "strategy_count": 14,
+      "datasets": [
+        "devchaudharyyy2/trd-10yr-ticks-shard-5",
+        "devchaudharyyyy/trd-10yr-code-sync"
+      ],
+      "kdir": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\kaggle_runs\\wave10_whitebox\\w10_tpu_fx_s5",
+      "push_rc": 0,
+      "push_out": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/devchaudharyyyy/trd-k1-w10-tpu-fx-s5",
+      "pushed_at_utc": "2026-12-25T15:12:38.595774+00:00"
+    },
+    {
+      "slot": "w10_gpu1_fx_s6_xau",
+      "accel": "gpu",
+      "machine_shape": "NvidiaTeslaT4",
+      "iid": 1,
+      "username": "devchaudharyyyy",
+      "slug": "devchaudharyyyy/trd-k1-w10-gpu1-fx-s6-xau",
+      "title": "TRD K1 W10 GPU1 FX S6 XAU",
+      "symbols": [
+        "GBPUSD",
+        "GBPJPY",
+        "USDCHF",
+        "XAUUSD"
+      ],
+      "strategy_count": 13,
+      "datasets": [
+        "devchaudharyyy2/trd-10yr-ticks-shard-6",
+        "devchaudharyyy2/trd-10yr-macro-xauusd",
+        "devchaudharyyyy/trd-10yr-code-sync"
+      ],
+      "kdir": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\kaggle_runs\\wave10_whitebox\\w10_gpu1_fx_s6_xau",
+      "push_rc": 0,
+      "push_out": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/devchaudharyyyy/trd-k1-w10-gpu1-fx-s6-xau",
+      "pushed_at_utc": "2026-12-25T15:12:53.182264+00:00"
+    },
+    {
+      "slot": "w10_gpu2_indices6",
+      "accel": "gpu",
+      "machine_shape": "NvidiaTeslaT4",
+      "iid": 1,
+      "username": "devchaudharyyyy",
+      "slug": "devchaudharyyyy/trd-k1-w10-gpu2-indices6",
+      "title": "TRD K1 W10 GPU2 Indices6",
+      "symbols": [
+        "DJI30",
+        "FRXEUR",
+        "GER40",
+        "HKXHKD",
+        "SPXUSD",
+        "UKXGBP"
+      ],
+      "strategy_count": 19,
+      "datasets": [
+        "devchaudharyyy2/trd-10yr-macro-dji30",
+        "devchaudharyyy2/trd-10yr-macro-frxeur",
+        "devchaudharyyy2/trd-10yr-macro-ger40",
+        "devchaudharyyy2/trd-10yr-macro-hkxhkd",
+        "devchaudharyyy2/trd-10yr-macro-spxusd",
+        "devchaudharyyy2/trd-10yr-macro-ukxgbp",
+        "devchaudharyyyy/trd-10yr-code-sync"
+      ],
+      "kdir": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\kaggle_runs\\wave10_whitebox\\w10_gpu2_indices6",
+      "push_rc": 0,
+      "push_out": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/devchaudharyyyy/trd-k1-w10-gpu2-indices6",
+      "pushed_at_utc": "2026-12-25T15:13:07.525976+00:00"
+    }
+  ]
+}

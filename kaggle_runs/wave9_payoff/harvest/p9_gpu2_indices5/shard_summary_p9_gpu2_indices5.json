@@ -1,0 +1,297 @@
+{
+  "slot": "p9_gpu2_indices5",
+  "accel": "gpu",
+  "status": "OK",
+  "errors": [],
+  "symbols": [
+    "DJI30",
+    "FRXEUR",
+    "HKXHKD",
+    "SPXUSD",
+    "UKXGBP"
+  ],
+  "strategy_count": 14,
+  "expected_strategy_count": 14,
+  "fleet_total_strategies": 55,
+  "fleet_total_symbols": 14,
+  "trades_1x_count": 51964,
+  "trades_stress13x_count": 53016,
+  "total_rows": 104980,
+  "arch_counts": {
+    "ARCH_00_BASELINE": 10550,
+    "ARCH_01_SPLIT_50_50_BE": 10554,
+    "ARCH_02_SPLIT_50_50_TRAIL_EXT": 10380,
+    "ARCH_03_LADDER_3T_40_35_25": 10291,
+    "ARCH_04_PROP_SMOOTH_60_40": 10560,
+    "ARCH_05_FAT_TAIL_25_75_AUTOTRAIL": 10420,
+    "ARCH_06_ASYM_LEFT_TAIL_CUT": 10558,
+    "ARCH_07_FREEROLL_PYRAMID": 10558,
+    "ARCH_08_PROGRESSIVE_R_RATCHET": 10557,
+    "ARCH_09_LIMIT_RETRACE_2T": 10552
+  },
+  "per_strategy_counts": {
+    "DJI30_CM_01_M120_0205": {
+      "symbol": "DJI30",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 425,
+      "signals_stress13x": 424,
+      "trades_1x": 3777,
+      "trades_stress13x": 3768
+    },
+    "DJI30_IXRC2_NT_3X_IX_01M180_IX_17M240_IX_08M60_002433": {
+      "symbol": "DJI30",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 694,
+      "signals_stress13x": 693,
+      "trades_1x": 6291,
+      "trades_stress13x": 6282
+    },
+    "DJI30_TA_15_M180_REF031": {
+      "symbol": "DJI30",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 169,
+      "signals_stress13x": 169,
+      "trades_1x": 1540,
+      "trades_stress13x": 1540
+    },
+    "FRXEUR_CX_03_M240_REF055": {
+      "symbol": "FRXEUR",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 178,
+      "signals_stress13x": 181,
+      "trades_1x": 1620,
+      "trades_stress13x": 1650
+    },
+    "HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 321,
+      "signals_stress13x": 339,
+      "trades_1x": 2942,
+      "trades_stress13x": 3109
+    },
+    "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 538,
+      "signals_stress13x": 568,
+      "trades_1x": 5193,
+      "trades_stress13x": 5481
+    },
+    "HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 328,
+      "signals_stress13x": 348,
+      "trades_1x": 3076,
+      "trades_stress13x": 3256
+    },
+    "HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 350,
+      "signals_stress13x": 372,
+      "trades_1x": 3201,
+      "trades_stress13x": 3422
+    },
+    "SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819": {
+      "symbol": "SPXUSD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 601,
+      "signals_stress13x": 605,
+      "trades_1x": 5549,
+      "trades_stress13x": 5589
+    },
+    "SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521": {
+      "symbol": "SPXUSD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 362,
+      "signals_stress13x": 364,
+      "trades_1x": 3302,
+      "trades_stress13x": 3322
+    },
+    "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031": {
+      "symbol": "SPXUSD",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 423,
+      "signals_stress13x": 425,
+      "trades_1x": 3953,
+      "trades_stress13x": 3973
+    },
+    "UKXGBP_IXRC_NT_2X_SE_11M240_IX_12M60_1127": {
+      "symbol": "UKXGBP",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 216,
+      "signals_stress13x": 216,
+      "trades_1x": 2047,
+      "trades_stress13x": 2049
+    },
+    "UKXGBP_IXSC_NT_4X_TA_17M120_IX_15M60_CM_05M60_IX_12M60_03252627": {
+      "symbol": "UKXGBP",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 848,
+      "signals_stress13x": 857,
+      "trades_1x": 7812,
+      "trades_stress13x": 7904
+    },
+    "UKXGBP_QX_02_M120_REF061": {
+      "symbol": "UKXGBP",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 172,
+      "signals_stress13x": 173,
+      "trades_1x": 1661,
+      "trades_stress13x": 1671
+    }
+  },
+  "symbol_era_spans": [
+    {
+      "symbol": "DJI30",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357569001001,
+      "max_ts_ms": 1578086099889,
+      "holdout_min_ts_ms": 1428274800173,
+      "holdout_max_ts_ms": 1507319999839,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 127024692
+    },
+    {
+      "symbol": "DJI30",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609714800379,
+      "max_ts_ms": 1728072898121,
+      "holdout_min_ts_ms": 1647208810738,
+      "holdout_max_ts_ms": 1689970497863,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 179144401
+    },
+    {
+      "symbol": "FRXEUR",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357545607977,
+      "max_ts_ms": 1578085199108,
+      "holdout_min_ts_ms": 1428386432583,
+      "holdout_max_ts_ms": 1507319998786,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 72469024
+    },
+    {
+      "symbol": "FRXEUR",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609743610148,
+      "max_ts_ms": 1728071995757,
+      "holdout_min_ts_ms": 1647241200082,
+      "holdout_max_ts_ms": 1689969599985,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 37909768
+    },
+    {
+      "symbol": "HKXHKD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357518559565,
+      "max_ts_ms": 1578070797113,
+      "holdout_min_ts_ms": 1428386401710,
+      "holdout_max_ts_ms": 1507304697787,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 57966702
+    },
+    {
+      "symbol": "HKXHKD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609722900738,
+      "max_ts_ms": 1728061199685,
+      "holdout_min_ts_ms": 1647220500297,
+      "holdout_max_ts_ms": 1689958797725,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 37784113
+    },
+    {
+      "symbol": "SPXUSD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357570206096,
+      "max_ts_ms": 1578086095329,
+      "holdout_min_ts_ms": 1428274800215,
+      "holdout_max_ts_ms": 1507319999703,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 58206260
+    },
+    {
+      "symbol": "SPXUSD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609714801137,
+      "max_ts_ms": 1728072894801,
+      "holdout_min_ts_ms": 1647208810071,
+      "holdout_max_ts_ms": 1689970494031,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 66657684
+    },
+    {
+      "symbol": "UKXGBP",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357530693125,
+      "max_ts_ms": 1578085199126,
+      "holdout_min_ts_ms": 1428386445566,
+      "holdout_max_ts_ms": 1507319999645,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 79574630
+    },
+    {
+      "symbol": "UKXGBP",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609722010338,
+      "max_ts_ms": 1728072000129,
+      "holdout_min_ts_ms": 1647212400044,
+      "holdout_max_ts_ms": 1689969600035,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 59586513
+    }
+  ],
+  "elapsed_sec": 1952.6
+}

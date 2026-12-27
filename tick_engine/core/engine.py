@@ -311,7 +311,7 @@ def run_matching_loop_signals(
                         cur_tp = tp_pips_arr[i]
                         sl_price = entry_price + (cur_sl * pip_size) if cur_sl > 0.0 else 0.0
                         tp_price = entry_price - (cur_tp * pip_size) if cur_tp > 0.0 else 0.0
-                else:
+                elif sig == SIGNAL_LONG or sig == SIGNAL_SHORT:
                     pending_dir = sig
                     pending_sig_time = sig_ts
                     pending_sl_pips = sl_pips_arr[i]

@@ -1,0 +1,27 @@
+{
+  "shard_id": "ma_metals",
+  "era": "era_2026_10_12",
+  "symbols": [
+    "XAUUSD"
+  ],
+  "strategy_count": 3,
+  "trades_1x_count": 21,
+  "trades_stress13x_count": 21,
+  "symbol_era_spans": [
+    {
+      "symbol": "XAUUSD",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791151202078,
+      "max_ts_ms": 1797026399047,
+      "holdout_min_ts_ms": 1791151202078,
+      "holdout_max_ts_ms": 1797026399047,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 4,
+      "warmup_ticks": 5982755,
+      "total_ticks": 23416569
+    }
+  ],
+  "elapsed_sec": 78.3
+}

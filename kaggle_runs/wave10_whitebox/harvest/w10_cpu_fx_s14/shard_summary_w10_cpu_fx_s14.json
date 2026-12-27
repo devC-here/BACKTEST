@@ -1,0 +1,298 @@
+{
+  "slot": "w10_cpu_fx_s14",
+  "accel": "cpu",
+  "status": "OK",
+  "errors": [],
+  "arch_id": "ARCH_00_BASELINE",
+  "symbols": [
+    "AUDJPY",
+    "AUDUSD",
+    "EURUSD",
+    "USDCAD"
+  ],
+  "strategy_count": 14,
+  "expected_strategy_count": 14,
+  "fleet_total_strategies": 60,
+  "fleet_total_symbols": 15,
+  "feature_columns": [
+    "spread_to_atr_ratio",
+    "sl_to_atr_ratio",
+    "tp_to_sl_ratio",
+    "vol_regime_ratio",
+    "gk_vol_zscore",
+    "h1_er20",
+    "h4_er20",
+    "dir_htf_align",
+    "dir_d1_mom",
+    "dir_ofi_align",
+    "micro_jump_share",
+    "is_thin_hour",
+    "is_peak_session",
+    "fri_close_prox"
+  ],
+  "parquet_column_count": 41,
+  "ctx_build_count": 226,
+  "nonfinite_feature_counts": {
+    "spread_to_atr_ratio": 0,
+    "sl_to_atr_ratio": 0,
+    "tp_to_sl_ratio": 0,
+    "vol_regime_ratio": 2,
+    "gk_vol_zscore": 0,
+    "h1_er20": 0,
+    "h4_er20": 0,
+    "dir_htf_align": 8,
+    "dir_d1_mom": 0,
+    "dir_ofi_align": 0,
+    "micro_jump_share": 0,
+    "is_thin_hour": 0,
+    "is_peak_session": 0,
+    "fri_close_prox": 0
+  },
+  "trades_1x_count": 6104,
+  "trades_stress13x_count": 6111,
+  "total_rows": 12215,
+  "arch_counts": {
+    "ARCH_00_BASELINE": 12215
+  },
+  "per_strategy_counts": {
+    "AUDJPY_COMP_2X_SW_04M120_TA_02M180": {
+      "symbol": "AUDJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 624,
+      "signals_stress13x": 624,
+      "trades_1x": 612,
+      "trades_stress13x": 613
+    },
+    "AUDJPY_COMP_3X_TA_09M180_TA_14M60_TA_22M120": {
+      "symbol": "AUDJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 813,
+      "signals_stress13x": 818,
+      "trades_1x": 796,
+      "trades_stress13x": 798
+    },
+    "AUDJPY_TA_14_M180_D33_RN": {
+      "symbol": "AUDJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 231,
+      "signals_stress13x": 231,
+      "trades_1x": 226,
+      "trades_stress13x": 226
+    },
+    "AUDUSD_SX_01_M180_REF036": {
+      "symbol": "AUDUSD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 291,
+      "signals_stress13x": 291,
+      "trades_1x": 291,
+      "trades_stress13x": 291
+    },
+    "EURUSD_COMP_2X_TA_12M120_TA_22M180": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 615,
+      "signals_stress13x": 615,
+      "trades_1x": 590,
+      "trades_stress13x": 590
+    },
+    "EURUSD_COMP_2X_TA_22M180_SE_02M60": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 316,
+      "signals_stress13x": 316,
+      "trades_1x": 283,
+      "trades_stress13x": 283
+    },
+    "EURUSD_COMP_3X_TA_13M240_TA_14M120_TA_22M180": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": false,
+      "signals_1x": 321,
+      "signals_stress13x": 321,
+      "trades_1x": 310,
+      "trades_stress13x": 310
+    },
+    "EURUSD_COMP_3X_TA_14M120_HX_01M180_TA_22M180": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 540,
+      "signals_stress13x": 540,
+      "trades_1x": 523,
+      "trades_stress13x": 522
+    },
+    "EURUSD_COMP_3X_TA_14M120_TA_01M180_SE_02M120": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 628,
+      "signals_stress13x": 628,
+      "trades_1x": 599,
+      "trades_stress13x": 600
+    },
+    "EURUSD_COMP_3X_TA_22M180_SE_02M120_TA_13M120": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 392,
+      "signals_stress13x": 392,
+      "trades_1x": 370,
+      "trades_stress13x": 370
+    },
+    "EURUSD_TA_01_M240_D36_RAW": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 413,
+      "signals_stress13x": 413,
+      "trades_1x": 388,
+      "trades_stress13x": 388
+    },
+    "USDCAD_COMP_2X_SW_04M240_CX_03M240": {
+      "symbol": "USDCAD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": false,
+      "signals_1x": 340,
+      "signals_stress13x": 342,
+      "trades_1x": 335,
+      "trades_stress13x": 337
+    },
+    "USDCAD_COMP_3X_SW_03M240_OX_01M180_OX_01M240": {
+      "symbol": "USDCAD",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 650,
+      "signals_stress13x": 648,
+      "trades_1x": 595,
+      "trades_stress13x": 596
+    },
+    "USDCAD_MR_01_M240_REF007": {
+      "symbol": "USDCAD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 190,
+      "signals_stress13x": 191,
+      "trades_1x": 186,
+      "trades_stress13x": 187
+    }
+  },
+  "symbol_era_spans": [
+    {
+      "symbol": "AUDJPY",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2015_2019",
+      "min_ts_ms": 1420423200424,
+      "max_ts_ms": 1577829586986,
+      "holdout_min_ts_ms": 1468796400219,
+      "holdout_max_ts_ms": 1529096396111,
+      "target_weeks_count": 261,
+      "holdout_weeks_count": 100,
+      "total_ticks": 118662374
+    },
+    {
+      "symbol": "AUDJPY",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2026",
+      "min_ts_ms": 1609711200205,
+      "max_ts_ms": 1790812799989,
+      "holdout_min_ts_ms": 1670191345195,
+      "holdout_max_ts_ms": 1730494796524,
+      "target_weeks_count": 300,
+      "holdout_weeks_count": 100,
+      "total_ticks": 197324201
+    },
+    {
+      "symbol": "AUDUSD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2015_2019",
+      "min_ts_ms": 1420419600520,
+      "max_ts_ms": 1577829585121,
+      "holdout_min_ts_ms": 1468821603055,
+      "holdout_max_ts_ms": 1529096390224,
+      "target_weeks_count": 261,
+      "holdout_weeks_count": 100,
+      "total_ticks": 89760844
+    },
+    {
+      "symbol": "AUDUSD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2026",
+      "min_ts_ms": 1609711200202,
+      "max_ts_ms": 1790812799986,
+      "holdout_min_ts_ms": 1670191212039,
+      "holdout_max_ts_ms": 1730494799161,
+      "target_weeks_count": 300,
+      "holdout_weeks_count": 100,
+      "total_ticks": 114297281
+    },
+    {
+      "symbol": "EURUSD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2015_2019",
+      "min_ts_ms": 1420426800493,
+      "max_ts_ms": 1577829597829,
+      "holdout_min_ts_ms": 1468789214117,
+      "holdout_max_ts_ms": 1529096385317,
+      "target_weeks_count": 261,
+      "holdout_weeks_count": 100,
+      "total_ticks": 124048697
+    },
+    {
+      "symbol": "EURUSD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2026",
+      "min_ts_ms": 1609711200040,
+      "max_ts_ms": 1790812791355,
+      "holdout_min_ts_ms": 1670191205501,
+      "holdout_max_ts_ms": 1730494799785,
+      "target_weeks_count": 300,
+      "holdout_weeks_count": 100,
+      "total_ticks": 139552229
+    },
+    {
+      "symbol": "USDCAD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2015_2019",
+      "min_ts_ms": 1420470000818,
+      "max_ts_ms": 1577829597896,
+      "holdout_min_ts_ms": 1468789441828,
+      "holdout_max_ts_ms": 1529096397396,
+      "target_weeks_count": 261,
+      "holdout_weeks_count": 100,
+      "total_ticks": 112459599
+    },
+    {
+      "symbol": "USDCAD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2026",
+      "min_ts_ms": 1609711200204,
+      "max_ts_ms": 1790812789481,
+      "holdout_min_ts_ms": 1670191300246,
+      "holdout_max_ts_ms": 1730494796798,
+      "target_weeks_count": 300,
+      "holdout_weeks_count": 100,
+      "total_ticks": 127134992
+    }
+  ],
+  "elapsed_sec": 2623.65
+}

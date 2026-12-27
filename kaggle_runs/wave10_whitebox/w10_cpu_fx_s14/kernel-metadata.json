@@ -1,0 +1,18 @@
+{
+  "id": "devchaudharyyyy/trd-k1-w10-cpu-fx-s14",
+  "title": "TRD K1 W10 CPU FX S14",
+  "code_file": "run_w10.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "devchaudharyyy2/trd-10yr-ticks-shard-1",
+    "devchaudharyyy2/trd-10yr-ticks-shard-4",
+    "devchaudharyyyy/trd-10yr-code-sync"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

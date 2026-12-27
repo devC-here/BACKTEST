@@ -1,0 +1,237 @@
+{
+  "ta_id": "SE_04",
+  "family_name": "STRUCT_OPEN_GAP_IMBALANCE_FADE_BREAK",
+  "symbols": [
+    {
+      "symbol": "EURUSD",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 19.8
+    },
+    {
+      "symbol": "GBPJPY",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 20.7
+    },
+    {
+      "symbol": "GBPUSD",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 20.6
+    },
+    {
+      "symbol": "EURGBP",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 21.9
+    },
+    {
+      "symbol": "AUDUSD",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 19.5
+    },
+    {
+      "symbol": "USDCAD",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 19.7
+    },
+    {
+      "symbol": "USDCHF",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 12.8
+    },
+    {
+      "symbol": "AUDCAD",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 16.1
+    },
+    {
+      "symbol": "NZDCAD",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 16.4
+    },
+    {
+      "symbol": "AUDNZD",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 15.8
+    },
+    {
+      "symbol": "EURJPY",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 18.1
+    },
+    {
+      "symbol": "AUDJPY",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 20.8
+    },
+    {
+      "symbol": "GBPCHF",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 14.7
+    },
+    {
+      "symbol": "EURNZD",
+      "tested": 504,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 15.0
+    }
+  ],
+  "new_certified_count": 0,
+  "new_certified": [],
+  "top_diagnostics": [
+    {
+      "candidate_id": "EURGBP_SE_04_M120_0055",
+      "symbol": "EURGBP",
+      "family": "SE_04",
+      "family_name": "STRUCT_OPEN_GAP_IMBALANCE_FADE_BREAK",
+      "tf": 120,
+      "params": {
+        "mode": "session_open_imb",
+        "dir_m": "go",
+        "g_th": 0.25,
+        "exit_mode": "tp_time",
+        "sl_m": 1.3,
+        "tp_m": 2.8,
+        "max_hold": 18,
+        "atr_max": 1.65
+      },
+      "max_spread": 1.8,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 0.01,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.19,
+        "worst_dd_pct": 2.37,
+        "worst_calmar": 0.08,
+        "min_trades_per_yr": 3.9,
+        "avg_trades_per_yr": 5.5,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.19%<4.00%",
+          "min_era_ann=0.14%<2.90%",
+          "min_cal=0.06<1.15",
+          "min_pf=1.11<1.13",
+          "min_tpy=3.9<20.0",
+          "subs=2/4(min=0.00)",
+          "ex3<=0",
+          "t=0.33(15:0.25,21:0.21)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 12,
+        "trades_per_yr": 3.9,
+        "wr": 33.3,
+        "pf": 1.19,
+        "net": 31.2,
+        "ann_pips": 10.1,
+        "max_dd": 66.8,
+        "t": 0.25,
+        "ex3": -131.0,
+        "ann_return_pct": 0.24,
+        "total_return_pct": 0.75,
+        "max_dd_pct": 1.6,
+        "calmar": 0.15
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 27,
+        "trades_per_yr": 7.0,
+        "wr": 37.0,
+        "pf": 1.11,
+        "net": 23.0,
+        "ann_pips": 6.0,
+        "max_dd": 98.9,
+        "t": 0.21,
+        "ex3": -85.5,
+        "ann_return_pct": 0.14,
+        "total_return_pct": 0.55,
+        "max_dd_pct": 2.37,
+        "calmar": 0.06
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 39,
+        "trades_per_yr": 5.6,
+        "wr": 35.9,
+        "pf": 1.14,
+        "net": 54.2,
+        "ann_pips": 7.8,
+        "max_dd": 98.9,
+        "t": 0.33,
+        "ex3": -115.1,
+        "ann_return_pct": 0.19,
+        "total_return_pct": 1.3,
+        "max_dd_pct": 2.37,
+        "calmar": 0.08
+      }
+    }
+  ]
+}

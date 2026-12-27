@@ -1,0 +1,223 @@
+{
+  "slot": "w10_tpu_fx_s5",
+  "accel": "tpu",
+  "status": "OK",
+  "errors": [],
+  "arch_id": "ARCH_00_BASELINE",
+  "symbols": [
+    "EURJPY"
+  ],
+  "strategy_count": 14,
+  "expected_strategy_count": 14,
+  "fleet_total_strategies": 60,
+  "fleet_total_symbols": 15,
+  "feature_columns": [
+    "spread_to_atr_ratio",
+    "sl_to_atr_ratio",
+    "tp_to_sl_ratio",
+    "vol_regime_ratio",
+    "gk_vol_zscore",
+    "h1_er20",
+    "h4_er20",
+    "dir_htf_align",
+    "dir_d1_mom",
+    "dir_ofi_align",
+    "micro_jump_share",
+    "is_thin_hour",
+    "is_peak_session",
+    "fri_close_prox"
+  ],
+  "parquet_column_count": 41,
+  "ctx_build_count": 94,
+  "nonfinite_feature_counts": {
+    "spread_to_atr_ratio": 0,
+    "sl_to_atr_ratio": 0,
+    "tp_to_sl_ratio": 0,
+    "vol_regime_ratio": 38,
+    "gk_vol_zscore": 22,
+    "h1_er20": 0,
+    "h4_er20": 0,
+    "dir_htf_align": 84,
+    "dir_d1_mom": 10,
+    "dir_ofi_align": 0,
+    "micro_jump_share": 0,
+    "is_thin_hour": 0,
+    "is_peak_session": 0,
+    "fri_close_prox": 0
+  },
+  "trades_1x_count": 13253,
+  "trades_stress13x_count": 13221,
+  "total_rows": 26474,
+  "arch_counts": {
+    "ARCH_00_BASELINE": 26474
+  },
+  "per_strategy_counts": {
+    "EURJPY_COMP_2X_TA_14M120_SE_02M240": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 536,
+      "signals_stress13x": 537,
+      "trades_1x": 500,
+      "trades_stress13x": 501
+    },
+    "EURJPY_COMP_2X_TA_14M120_SW_05M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 406,
+      "signals_stress13x": 406,
+      "trades_1x": 393,
+      "trades_stress13x": 392
+    },
+    "EURJPY_COMP_2X_TA_14M120_TA_10M180": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 335,
+      "signals_stress13x": 336,
+      "trades_1x": 321,
+      "trades_stress13x": 322
+    },
+    "EURJPY_COMP_3X_SE_01M60_TA_01M180_TA_01M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 1715,
+      "signals_stress13x": 1724,
+      "trades_1x": 1481,
+      "trades_stress13x": 1489
+    },
+    "EURJPY_COMP_3X_SE_01M60_TA_01M240_TA_12M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "HIGH_FREQ_EXCEPTION",
+      "in_non_overlapping": true,
+      "signals_1x": 1366,
+      "signals_stress13x": 1373,
+      "trades_1x": 1209,
+      "trades_stress13x": 1214
+    },
+    "EURJPY_COMP_3X_SE_08M60_TA_01M180_TA_03M240": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "HIGH_FREQ_EXCEPTION",
+      "in_non_overlapping": false,
+      "signals_1x": 1208,
+      "signals_stress13x": 1216,
+      "trades_1x": 1165,
+      "trades_stress13x": 1173
+    },
+    "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_14M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 1006,
+      "signals_stress13x": 1011,
+      "trades_1x": 966,
+      "trades_stress13x": 970
+    },
+    "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_19M180": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "HIGH_FREQ_EXCEPTION",
+      "in_non_overlapping": false,
+      "signals_1x": 1018,
+      "signals_stress13x": 1025,
+      "trades_1x": 981,
+      "trades_stress13x": 988
+    },
+    "EURJPY_COMP_3X_TA_01M240_TA_09M240_SE_01M60": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 1496,
+      "signals_stress13x": 1506,
+      "trades_1x": 1371,
+      "trades_stress13x": 1378
+    },
+    "EURJPY_COMP_3X_TA_01M240_TA_12M120_TA_01M180": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 1195,
+      "signals_stress13x": 1206,
+      "trades_1x": 1070,
+      "trades_stress13x": 1080
+    },
+    "EURJPY_COMP_3X_TA_03M240_TA_01M120_TA_14M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": false,
+      "signals_1x": 1320,
+      "signals_stress13x": 1322,
+      "trades_1x": 1169,
+      "trades_stress13x": 1170
+    },
+    "EURJPY_HYB2NT_MS05M60_SE02M180_3_26": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 262,
+      "signals_stress13x": 212,
+      "trades_1x": 232,
+      "trades_stress13x": 185
+    },
+    "EURJPY_HYB3NT_MS05M60_TA01M240_TA01M120_3_14_20": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": false,
+      "signals_1x": 1410,
+      "signals_stress13x": 1369,
+      "trades_1x": 1363,
+      "trades_stress13x": 1325
+    },
+    "EURJPY_TA_01_M240_D14_RN": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 1171,
+      "signals_stress13x": 1173,
+      "trades_1x": 1032,
+      "trades_stress13x": 1034
+    }
+  },
+  "symbol_era_spans": [
+    {
+      "symbol": "EURJPY",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2015_2019",
+      "min_ts_ms": 1420408803438,
+      "max_ts_ms": 1577829585198,
+      "holdout_min_ts_ms": 1468789235220,
+      "holdout_max_ts_ms": 1529096374047,
+      "target_weeks_count": 261,
+      "holdout_weeks_count": 100,
+      "total_ticks": 168292761
+    },
+    {
+      "symbol": "EURJPY",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2026",
+      "min_ts_ms": 1609711200546,
+      "max_ts_ms": 1790812797796,
+      "holdout_min_ts_ms": 1670191443329,
+      "holdout_max_ts_ms": 1730494795935,
+      "target_weeks_count": 300,
+      "holdout_weeks_count": 100,
+      "total_ticks": 276536292
+    }
+  ],
+  "elapsed_sec": 4962.76
+}

@@ -1,0 +1,19 @@
+{
+  "id": "devchaudharyyyy/trd-k1-w12-tpu-idx-dji-spx",
+  "title": "TRD K1 W12 TPU IDX DJI SPX",
+  "code_file": "run_w12_idx_sl.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "devchaudharyyy2/trd-10yr-macro-dji30",
+    "devchaudharyyy2/trd-10yr-macro-spxusd",
+    "devchaudharyyyy/trd-10yr-code-sync"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "TpuV5E8"
+}

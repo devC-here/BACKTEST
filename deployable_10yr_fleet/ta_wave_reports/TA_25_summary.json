@@ -1,0 +1,1654 @@
+{
+  "ta_id": "TA_25",
+  "family_name": "TA_25",
+  "symbols": [
+    {
+      "symbol": "EURUSD",
+      "tested": 631,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 48,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 73.2
+    },
+    {
+      "symbol": "GBPJPY",
+      "tested": 823,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 668,
+      "finalists": 3,
+      "certified": 0,
+      "elapsed_s": 170.7
+    },
+    {
+      "symbol": "GBPUSD",
+      "tested": 96,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 19,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 65.7
+    },
+    {
+      "symbol": "EURGBP",
+      "tested": 96,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 16.7
+    },
+    {
+      "symbol": "AUDUSD",
+      "tested": 616,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 205,
+      "finalists": 2,
+      "certified": 0,
+      "elapsed_s": 86.9
+    },
+    {
+      "symbol": "USDCAD",
+      "tested": 680,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 186,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 76.7
+    },
+    {
+      "symbol": "USDCHF",
+      "tested": 96,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 10,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 44.9
+    },
+    {
+      "symbol": "EURJPY",
+      "tested": 745,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 194,
+      "finalists": 2,
+      "certified": 0,
+      "elapsed_s": 178.3
+    },
+    {
+      "symbol": "AUDJPY",
+      "tested": 949,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 587,
+      "finalists": 4,
+      "certified": 0,
+      "elapsed_s": 173.6
+    },
+    {
+      "symbol": "GBPCHF",
+      "tested": 24,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 26.8
+    }
+  ],
+  "new_certified_count": 0,
+  "new_certified": [],
+  "top_diagnostics": [
+    {
+      "candidate_id": "EURUSD_C2_3X_TA_12M180_TA_14M120_TA_12M120",
+      "symbol": "EURUSD",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        1,
+        2,
+        3
+      ],
+      "comp_meta": {},
+      "components": [
+        {
+          "candidate_id": "EURUSD_TA_12_M180_REF160",
+          "family": "TA_12",
+          "tf": 180,
+          "params": {
+            "mode": "kumo_break",
+            "sess": "all_clean",
+            "h4_mode": "none",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.4,
+            "tp_m": 5.0,
+            "max_hold": 36,
+            "atr_max": 1.65,
+            "entry_ref": "no_runaway_adx",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "EURUSD_TA_14_M120_REF136",
+          "family": "TA_14",
+          "tf": 120,
+          "params": {
+            "trip": [
+              8,
+              21,
+              55
+            ],
+            "osc": "ibs",
+            "er_min": 0.35,
+            "sess": "london_ny",
+            "atr_max": 1.7,
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.4,
+            "tp_m": 5.0,
+            "max_hold": 36,
+            "entry_ref": "h4_strict",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "EURUSD_TA_12_M120_REF189",
+          "family": "TA_12",
+          "tf": 120,
+          "params": {
+            "mode": "kumo_break",
+            "sess": "all_clean",
+            "h4_mode": "none",
+            "exit_mode": "tp_time",
+            "sl_m": 1.5,
+            "tp_m": 3.8,
+            "max_hold": 30,
+            "atr_max": 1.65,
+            "entry_ref": "tight_spread_er_trend",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        }
+      ],
+      "max_spread": 1.8,
+      "disc_tier": "STRICT_DISC",
+      "disc_score": 25.77,
+      "diag_score": 14.36,
+      "disc_viability": {
+        "comb_ann_return_pct": 9.1,
+        "worst_dd_pct": 5.77,
+        "worst_calmar": 1.58,
+        "min_trades_per_yr": 43.3,
+        "avg_trades_per_yr": 52.3,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 134,
+        "trades_per_yr": 43.3,
+        "wr": 45.5,
+        "pf": 1.71,
+        "net": 1409.7,
+        "ann_pips": 455.3,
+        "max_dd": 243.6,
+        "t": 2.32,
+        "ex3": 954.9,
+        "ann_return_pct": 9.11,
+        "total_return_pct": 28.19,
+        "max_dd_pct": 4.87,
+        "calmar": 1.87
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 236,
+        "trades_per_yr": 61.4,
+        "wr": 44.1,
+        "pf": 1.48,
+        "net": 1748.7,
+        "ann_pips": 454.7,
+        "max_dd": 288.4,
+        "t": 2.27,
+        "ex3": 1293.9,
+        "ann_return_pct": 9.09,
+        "total_return_pct": 34.97,
+        "max_dd_pct": 5.77,
+        "calmar": 1.58
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 370,
+        "trades_per_yr": 53.3,
+        "wr": 44.6,
+        "pf": 1.56,
+        "net": 3158.4,
+        "ann_pips": 454.9,
+        "max_dd": 288.4,
+        "t": 3.22,
+        "ex3": 2703.6,
+        "ann_return_pct": 9.1,
+        "total_return_pct": 63.17,
+        "max_dd_pct": 5.77,
+        "calmar": 1.58
+      }
+    },
+    {
+      "candidate_id": "GBPJPY_C2_5X_TA_03M240_TA_19M60_TA_14M120_S16",
+      "symbol": "GBPJPY",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        4,
+        5,
+        6,
+        8
+      ],
+      "comp_meta": {
+        "loss_cd": 8,
+        "adv_cut": 0.0,
+        "prog_lock": 0,
+        "fri_cut": 0
+      },
+      "components": [
+        {
+          "candidate_id": "GBPJPY_TA_03_M240_REF198",
+          "family": "TA_03",
+          "tf": 240,
+          "params": {
+            "don_p": 10,
+            "er_min": 0.15,
+            "body_ratio": 0.4,
+            "atr_max": 1.8,
+            "h4_mode": "h4_guard",
+            "sess": "all_clean",
+            "exit_mode": "fast_cut_ratchet",
+            "sl_m": 1.3,
+            "tp_m": 3.0,
+            "max_hold": 20,
+            "entry_ref": "tight_spread_er_mr",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "GBPJPY_TA_19_M60_REF092",
+          "family": "TA_19",
+          "tf": 60,
+          "params": {
+            "z_th": 1.8,
+            "ibs_th": 0.32,
+            "sess": "london_ny",
+            "exit_mode": "tp_time",
+            "sl_m": 1.3,
+            "tp_m": 3.2,
+            "max_hold": 24,
+            "atr_max": 1.55,
+            "entry_ref": "prime_lon_ny",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "GBPJPY_TA_14_M120_REF176",
+          "family": "TA_14",
+          "tf": 120,
+          "params": {
+            "trip": [
+              8,
+              21,
+              55
+            ],
+            "osc": "rsi3",
+            "er_min": 0.15,
+            "sess": "all_clean",
+            "atr_max": 1.7,
+            "exit_mode": "ratchet_stale",
+            "sl_m": 1.2,
+            "tp_m": 2.6,
+            "max_hold": 18,
+            "entry_ref": "tight_spread_er_trend",
+            "risk_usd": 90.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "GBPJPY_TA_02_M240_REF182",
+          "family": "TA_02",
+          "tf": 240,
+          "params": {
+            "pa_mode": "fvg_bos_retest",
+            "sw": 20,
+            "br": 0.45,
+            "wk": 0.5,
+            "sess": "all_clean",
+            "h4_mode": "h4_align",
+            "atr_max": 1.35,
+            "exit_mode": "fast_cut_ratchet",
+            "sl_m": 1.0,
+            "tp_m": 2.2,
+            "max_hold": 12,
+            "entry_ref": "no_runaway_adx",
+            "risk_usd": 65.0,
+            "roll_flat": 1
+          }
+        },
+        {
+          "candidate_id": "GBPJPY_TA_23_M120_S13_091",
+          "family": "TA_23",
+          "tf": 120,
+          "params": {
+            "win": [
+              10,
+              13
+            ],
+            "dth": 1.6,
+            "rth": 30.0,
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.1,
+            "tp_m": 2.4,
+            "max_hold": 16,
+            "atr_max": 1.65,
+            "entry_ref": "d1_mr_guard",
+            "risk_usd": 75.0,
+            "roll_flat": 0,
+            "loss_cd": 0,
+            "adv_cut": 0.0,
+            "prog_lock": 0
+          }
+        }
+      ],
+      "max_spread": 3.5,
+      "disc_tier": "STRICT_DISC",
+      "disc_score": 126.4,
+      "diag_score": 55.54,
+      "disc_viability": {
+        "comb_ann_return_pct": 15.96,
+        "worst_dd_pct": 4.63,
+        "worst_calmar": 3.45,
+        "min_trades_per_yr": 87.2,
+        "avg_trades_per_yr": 93.9,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 270,
+        "trades_per_yr": 87.2,
+        "wr": 50.0,
+        "pf": 1.76,
+        "net": 4186.1,
+        "ann_pips": 1352.0,
+        "max_dd": 364.8,
+        "t": 3.62,
+        "ex3": 3469.0,
+        "ann_return_pct": 17.14,
+        "total_return_pct": 53.08,
+        "max_dd_pct": 4.63,
+        "calmar": 3.7
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 387,
+        "trades_per_yr": 100.6,
+        "wr": 49.1,
+        "pf": 1.63,
+        "net": 4553.6,
+        "ann_pips": 1183.9,
+        "max_dd": 316.8,
+        "t": 3.7,
+        "ex3": 3885.8,
+        "ann_return_pct": 15.01,
+        "total_return_pct": 57.74,
+        "max_dd_pct": 4.02,
+        "calmar": 3.73
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 657,
+        "trades_per_yr": 94.6,
+        "wr": 49.5,
+        "pf": 1.69,
+        "net": 8739.7,
+        "ann_pips": 1258.9,
+        "max_dd": 364.8,
+        "t": 5.18,
+        "ex3": 8022.6,
+        "ann_return_pct": 15.96,
+        "total_return_pct": 110.82,
+        "max_dd_pct": 4.63,
+        "calmar": 3.45
+      }
+    },
+    {
+      "candidate_id": "GBPUSD_C2_3X_TA_08M180_TA_03M180_TA_17M240_S05",
+      "symbol": "GBPUSD",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        1,
+        2
+      ],
+      "comp_meta": {
+        "loss_cd": 0,
+        "adv_cut": 0.65,
+        "prog_lock": 0,
+        "fri_cut": 1
+      },
+      "components": [
+        {
+          "candidate_id": "GBPUSD_TA_08_M180_REF039",
+          "family": "TA_08",
+          "tf": 180,
+          "params": {
+            "don_p": 20,
+            "er_max": 0.35,
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.2,
+            "tp_m": 4.2,
+            "max_hold": 28,
+            "atr_max": 1.55,
+            "entry_ref": "candle_confirm",
+            "risk_usd": 80.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "GBPUSD_TA_03_M180_0927",
+          "family": "TA_03",
+          "tf": 180,
+          "params": {
+            "don_p": 18,
+            "er_min": 0.25,
+            "body_ratio": 0.58,
+            "atr_max": 1.8,
+            "h4_mode": "h4_guard",
+            "sess": "all_clean",
+            "exit_mode": "tp_time",
+            "sl_m": 1.3,
+            "tp_m": 2.1,
+            "max_hold": 12
+          }
+        },
+        {
+          "candidate_id": "GBPUSD_TA_17_M240_S06_018",
+          "family": "TA_17",
+          "tf": 240,
+          "params": {
+            "z_len": 20,
+            "z_th": 1.3,
+            "rsi_len": 3,
+            "rsi_th": 35.0,
+            "atr_max": 1.25,
+            "sess": "london_ny",
+            "exit_mode": "tp_stale",
+            "sl_m": 1.2,
+            "tp_m": 2.6,
+            "max_hold": 18,
+            "entry_ref": "base",
+            "risk_usd": 85.0,
+            "roll_flat": 0,
+            "loss_cd": 4,
+            "adv_cut": 0.65,
+            "prog_lock": 0
+          }
+        }
+      ],
+      "max_spread": 1.8,
+      "disc_tier": "STRICT_DISC",
+      "disc_score": 51.25,
+      "diag_score": 25.69,
+      "disc_viability": {
+        "comb_ann_return_pct": 14.84,
+        "worst_dd_pct": 8.36,
+        "worst_calmar": 1.78,
+        "min_trades_per_yr": 81.4,
+        "avg_trades_per_yr": 91.0,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 252,
+        "trades_per_yr": 81.4,
+        "wr": 35.3,
+        "pf": 1.45,
+        "net": 2093.5,
+        "ann_pips": 676.2,
+        "max_dd": 355.8,
+        "t": 2.43,
+        "ex3": 1702.7,
+        "ann_return_pct": 13.52,
+        "total_return_pct": 41.87,
+        "max_dd_pct": 7.12,
+        "calmar": 1.9
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 387,
+        "trades_per_yr": 100.6,
+        "wr": 36.2,
+        "pf": 1.5,
+        "net": 3058.2,
+        "ann_pips": 795.1,
+        "max_dd": 418.2,
+        "t": 3.16,
+        "ex3": 2665.3,
+        "ann_return_pct": 15.9,
+        "total_return_pct": 61.16,
+        "max_dd_pct": 8.36,
+        "calmar": 1.9
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 639,
+        "trades_per_yr": 92.0,
+        "wr": 35.8,
+        "pf": 1.48,
+        "net": 5151.7,
+        "ann_pips": 742.1,
+        "max_dd": 418.2,
+        "t": 3.98,
+        "ex3": 4750.8,
+        "ann_return_pct": 14.84,
+        "total_return_pct": 103.03,
+        "max_dd_pct": 8.36,
+        "calmar": 1.78
+      }
+    },
+    {
+      "candidate_id": "EURGBP_C2_2X_TA_15M180_TA_01M240_S01",
+      "symbol": "EURGBP",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        1
+      ],
+      "comp_meta": {
+        "loss_cd": 0,
+        "adv_cut": 0.0,
+        "prog_lock": 0,
+        "fri_cut": 1
+      },
+      "components": [
+        {
+          "candidate_id": "EURGBP_TA_15_M180_REF034",
+          "family": "TA_15",
+          "tf": 180,
+          "params": {
+            "sp_p": 10,
+            "mult": 3.0,
+            "adx_min": 14.0,
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.1,
+            "tp_m": 2.4,
+            "max_hold": 16,
+            "atr_max": 1.65,
+            "entry_ref": "candle_confirm",
+            "risk_usd": 75.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "EURGBP_TA_01_M240_REF152",
+          "family": "TA_01",
+          "tf": 240,
+          "params": {
+            "mode": "weekly_s1_r1",
+            "sess": "london_ny",
+            "h4_mode": "none",
+            "exit_mode": "ratchet_stale",
+            "sl_m": 1.2,
+            "tp_m": 2.6,
+            "max_hold": 18,
+            "atr_max": 1.65,
+            "entry_ref": "no_runaway_adx",
+            "risk_usd": 90.0,
+            "roll_flat": 0
+          }
+        }
+      ],
+      "max_spread": 1.8,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 7.14,
+      "disc_viability": {
+        "comb_ann_return_pct": 5.14,
+        "worst_dd_pct": 3.56,
+        "worst_calmar": 1.44,
+        "min_trades_per_yr": 30.7,
+        "avg_trades_per_yr": 32.5,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "subs=3/4(min=0.75)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 95,
+        "trades_per_yr": 30.7,
+        "wr": 45.3,
+        "pf": 1.56,
+        "net": 649.0,
+        "ann_pips": 209.6,
+        "max_dd": 147.3,
+        "t": 1.79,
+        "ex3": 389.7,
+        "ann_return_pct": 5.03,
+        "total_return_pct": 15.56,
+        "max_dd_pct": 3.53,
+        "calmar": 1.42
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 132,
+        "trades_per_yr": 34.3,
+        "wr": 49.2,
+        "pf": 1.8,
+        "net": 840.1,
+        "ann_pips": 218.4,
+        "max_dd": 148.5,
+        "t": 2.59,
+        "ex3": 557.9,
+        "ann_return_pct": 5.24,
+        "total_return_pct": 20.15,
+        "max_dd_pct": 3.56,
+        "calmar": 1.47
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 227,
+        "trades_per_yr": 32.7,
+        "wr": 47.6,
+        "pf": 1.68,
+        "net": 1489.2,
+        "ann_pips": 214.5,
+        "max_dd": 148.5,
+        "t": 3.07,
+        "ex3": 1186.2,
+        "ann_return_pct": 5.14,
+        "total_return_pct": 35.71,
+        "max_dd_pct": 3.56,
+        "calmar": 1.44
+      }
+    },
+    {
+      "candidate_id": "AUDUSD_C2_4X_TA_11M180_TA_14M180_TA_23M60_S08",
+      "symbol": "AUDUSD",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "comp_meta": {
+        "loss_cd": 4,
+        "adv_cut": 0.0,
+        "prog_lock": 0,
+        "fri_cut": 0
+      },
+      "components": [
+        {
+          "candidate_id": "AUDUSD_TA_11_M180_REF168",
+          "family": "TA_11",
+          "tf": 180,
+          "params": {
+            "mode": "zero_cross",
+            "fp": 8,
+            "sess": "london_ny",
+            "exit_mode": "tp_stale",
+            "sl_m": 1.4,
+            "tp_m": 3.2,
+            "max_hold": 24,
+            "atr_max": 1.65,
+            "entry_ref": "no_runaway_adx",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "AUDUSD_TA_14_M180_REF035",
+          "family": "TA_14",
+          "tf": 180,
+          "params": {
+            "trip": [
+              13,
+              34,
+              89
+            ],
+            "osc": "ibs",
+            "er_min": 0.15,
+            "sess": "london_ny",
+            "atr_max": 1.7,
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.3,
+            "tp_m": 3.0,
+            "max_hold": 22,
+            "entry_ref": "candle_confirm",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "AUDUSD_TA_23_M60_REF144",
+          "family": "TA_23",
+          "tf": 60,
+          "params": {
+            "win": [
+              12,
+              15
+            ],
+            "dth": 1.6,
+            "rth": 30.0,
+            "exit_mode": "tp_stale",
+            "sl_m": 1.4,
+            "tp_m": 3.2,
+            "max_hold": 24,
+            "atr_max": 1.65,
+            "entry_ref": "h4_strict",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "AUDUSD_TA_15_M120_S06_122",
+          "family": "TA_15",
+          "tf": 120,
+          "params": {
+            "sp_p": 14,
+            "mult": 2.4,
+            "adx_min": 22.0,
+            "exit_mode": "tp_time",
+            "sl_m": 1.1,
+            "tp_m": 2.0,
+            "max_hold": 12,
+            "atr_max": 1.65,
+            "entry_ref": "pa_confirm_prime",
+            "risk_usd": 80.0,
+            "roll_flat": 1,
+            "loss_cd": 4,
+            "adv_cut": 0.65,
+            "prog_lock": 1
+          }
+        }
+      ],
+      "max_spread": 1.8,
+      "disc_tier": "STRICT_DISC",
+      "disc_score": 33.35,
+      "diag_score": 15.95,
+      "disc_viability": {
+        "comb_ann_return_pct": 7.63,
+        "worst_dd_pct": 3.52,
+        "worst_calmar": 2.17,
+        "min_trades_per_yr": 47.8,
+        "avg_trades_per_yr": 52.0,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 148,
+        "trades_per_yr": 47.8,
+        "wr": 52.7,
+        "pf": 1.97,
+        "net": 1209.1,
+        "ann_pips": 390.5,
+        "max_dd": 113.0,
+        "t": 3.07,
+        "ex3": 888.6,
+        "ann_return_pct": 7.81,
+        "total_return_pct": 24.18,
+        "max_dd_pct": 2.26,
+        "calmar": 3.46
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 216,
+        "trades_per_yr": 56.2,
+        "wr": 49.1,
+        "pf": 1.74,
+        "net": 1441.0,
+        "ann_pips": 374.7,
+        "max_dd": 176.1,
+        "t": 3.12,
+        "ex3": 1118.9,
+        "ann_return_pct": 7.49,
+        "total_return_pct": 28.82,
+        "max_dd_pct": 3.52,
+        "calmar": 2.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 364,
+        "trades_per_yr": 52.4,
+        "wr": 50.5,
+        "pf": 1.83,
+        "net": 2650.1,
+        "ann_pips": 381.7,
+        "max_dd": 176.1,
+        "t": 4.37,
+        "ex3": 2292.5,
+        "ann_return_pct": 7.63,
+        "total_return_pct": 53.0,
+        "max_dd_pct": 3.52,
+        "calmar": 2.17
+      }
+    },
+    {
+      "candidate_id": "USDCAD_C2_5X_TA_07M180_TA_17M120_TA_20M180_S01",
+      "symbol": "USDCAD",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "comp_meta": {
+        "loss_cd": 0,
+        "adv_cut": 0.0,
+        "prog_lock": 0,
+        "fri_cut": 1
+      },
+      "components": [
+        {
+          "candidate_id": "USDCAD_TA_07_M180_REF088",
+          "family": "TA_07",
+          "tf": 180,
+          "params": {
+            "sw": 28,
+            "wick": 0.58,
+            "vr": 1.1,
+            "sess": "all_clean",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.4,
+            "tp_m": 5.0,
+            "max_hold": 36,
+            "atr_max": 1.65,
+            "entry_ref": "prime_lon_ny",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "USDCAD_TA_17_M120_REF095",
+          "family": "TA_17",
+          "tf": 120,
+          "params": {
+            "z_len": 20,
+            "z_th": 2.35,
+            "rsi_len": 7,
+            "rsi_th": 35.0,
+            "atr_max": 1.55,
+            "sess": "all_clean",
+            "exit_mode": "tp_stale",
+            "sl_m": 1.2,
+            "tp_m": 2.6,
+            "max_hold": 18,
+            "entry_ref": "prime_lon_ny",
+            "risk_usd": 85.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "USDCAD_TA_20_M180_S10_104",
+          "family": "TA_20",
+          "tf": 180,
+          "params": {
+            "mode": "willr_fade",
+            "cp": 14,
+            "exit_mode": "tp_time",
+            "sl_m": 1.1,
+            "tp_m": 2.0,
+            "max_hold": 12,
+            "atr_max": 1.65,
+            "entry_ref": "d1_mr_guard",
+            "risk_usd": 80.0,
+            "roll_flat": 1,
+            "loss_cd": 4,
+            "adv_cut": 0.65,
+            "prog_lock": 1
+          }
+        },
+        {
+          "candidate_id": "USDCAD_TA_07_M240_REF207",
+          "family": "TA_07",
+          "tf": 240,
+          "params": {
+            "sw": 16,
+            "wick": 0.45,
+            "vr": 1.1,
+            "sess": "london_ny",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.2,
+            "tp_m": 4.2,
+            "max_hold": 28,
+            "atr_max": 1.65,
+            "entry_ref": "tight_spread_er_mr",
+            "risk_usd": 80.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "USDCAD_TA_15_M120_REF107",
+          "family": "TA_15",
+          "tf": 120,
+          "params": {
+            "sp_p": 7,
+            "mult": 1.8,
+            "adx_min": 14.0,
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.3,
+            "tp_m": 3.0,
+            "max_hold": 22,
+            "atr_max": 1.65,
+            "entry_ref": "london_focus",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        }
+      ],
+      "max_spread": 1.8,
+      "disc_tier": "STRICT_DISC",
+      "disc_score": 44.7,
+      "diag_score": 20.8,
+      "disc_viability": {
+        "comb_ann_return_pct": 9.01,
+        "worst_dd_pct": 3.83,
+        "worst_calmar": 2.35,
+        "min_trades_per_yr": 65.2,
+        "avg_trades_per_yr": 66.8,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 202,
+        "trades_per_yr": 65.2,
+        "wr": 48.0,
+        "pf": 1.77,
+        "net": 2171.1,
+        "ann_pips": 701.2,
+        "max_dd": 268.9,
+        "t": 3.25,
+        "ex3": 1709.6,
+        "ann_return_pct": 9.99,
+        "total_return_pct": 30.92,
+        "max_dd_pct": 3.83,
+        "calmar": 2.61
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 263,
+        "trades_per_yr": 68.4,
+        "wr": 49.0,
+        "pf": 1.71,
+        "net": 2219.7,
+        "ann_pips": 577.1,
+        "max_dd": 228.1,
+        "t": 3.28,
+        "ex3": 1822.6,
+        "ann_return_pct": 8.22,
+        "total_return_pct": 31.61,
+        "max_dd_pct": 3.25,
+        "calmar": 2.53
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 465,
+        "trades_per_yr": 67.0,
+        "wr": 48.6,
+        "pf": 1.74,
+        "net": 4390.8,
+        "ann_pips": 632.5,
+        "max_dd": 268.9,
+        "t": 4.62,
+        "ex3": 3925.7,
+        "ann_return_pct": 9.01,
+        "total_return_pct": 62.53,
+        "max_dd_pct": 3.83,
+        "calmar": 2.35
+      }
+    },
+    {
+      "candidate_id": "USDCHF_C2_3X_TA_12M240_TA_17M120_TA_01M180_S08",
+      "symbol": "USDCHF",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        1,
+        2
+      ],
+      "comp_meta": {
+        "loss_cd": 4,
+        "adv_cut": 0.0,
+        "prog_lock": 0,
+        "fri_cut": 0
+      },
+      "components": [
+        {
+          "candidate_id": "USDCHF_TA_12_M240_REF189",
+          "family": "TA_12",
+          "tf": 240,
+          "params": {
+            "mode": "kumo_break",
+            "sess": "london_ny",
+            "h4_mode": "h4_guard",
+            "exit_mode": "tp_time",
+            "sl_m": 1.5,
+            "tp_m": 3.8,
+            "max_hold": 30,
+            "atr_max": 1.65,
+            "entry_ref": "tight_spread_er_trend",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "USDCHF_TA_17_M120_REF036",
+          "family": "TA_17",
+          "tf": 120,
+          "params": {
+            "z_len": 12,
+            "z_th": 2.0,
+            "rsi_len": 3,
+            "rsi_th": 35.0,
+            "atr_max": 1.25,
+            "sess": "all_clean",
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.2,
+            "tp_m": 2.2,
+            "max_hold": 14,
+            "entry_ref": "candle_confirm",
+            "risk_usd": 85.0,
+            "roll_flat": 1
+          }
+        },
+        {
+          "candidate_id": "USDCHF_TA_01_M180_REF169",
+          "family": "TA_01",
+          "tf": 180,
+          "params": {
+            "mode": "weekly_s1_r1",
+            "sess": "all_clean",
+            "h4_mode": "h4_guard",
+            "exit_mode": "ind_exit",
+            "sl_m": 1.1,
+            "tp_m": 2.6,
+            "max_hold": 16,
+            "atr_max": 1.65,
+            "entry_ref": "tight_spread_er_trend",
+            "risk_usd": 75.0,
+            "roll_flat": 0
+          }
+        }
+      ],
+      "max_spread": 1.8,
+      "disc_tier": "STRICT_DISC",
+      "disc_score": 26.73,
+      "diag_score": 13.54,
+      "disc_viability": {
+        "comb_ann_return_pct": 7.62,
+        "worst_dd_pct": 4.33,
+        "worst_calmar": 1.76,
+        "min_trades_per_yr": 37.8,
+        "avg_trades_per_yr": 40.6,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 117,
+        "trades_per_yr": 37.8,
+        "wr": 49.6,
+        "pf": 1.89,
+        "net": 1030.7,
+        "ann_pips": 332.9,
+        "max_dd": 176.7,
+        "t": 2.55,
+        "ex3": 671.2,
+        "ann_return_pct": 8.16,
+        "total_return_pct": 25.25,
+        "max_dd_pct": 4.33,
+        "calmar": 1.88
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 167,
+        "trades_per_yr": 43.4,
+        "wr": 50.9,
+        "pf": 1.91,
+        "net": 1129.9,
+        "ann_pips": 293.8,
+        "max_dd": 149.7,
+        "t": 2.98,
+        "ex3": 818.0,
+        "ann_return_pct": 7.2,
+        "total_return_pct": 27.68,
+        "max_dd_pct": 3.67,
+        "calmar": 1.96
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 284,
+        "trades_per_yr": 40.9,
+        "wr": 50.4,
+        "pf": 1.9,
+        "net": 2160.5,
+        "ann_pips": 311.2,
+        "max_dd": 176.7,
+        "t": 3.9,
+        "ex3": 1801.1,
+        "ann_return_pct": 7.62,
+        "total_return_pct": 52.93,
+        "max_dd_pct": 4.33,
+        "calmar": 1.76
+      }
+    },
+    {
+      "candidate_id": "EURJPY_C2_5X_TA_01M180_TA_03M240_TA_02M60_S08",
+      "symbol": "EURJPY",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "comp_meta": {
+        "loss_cd": 4,
+        "adv_cut": 0.0,
+        "prog_lock": 0,
+        "fri_cut": 0
+      },
+      "components": [
+        {
+          "candidate_id": "EURJPY_TA_01_M180_REF016",
+          "family": "TA_01",
+          "tf": 180,
+          "params": {
+            "mode": "fade_l3_h3",
+            "sess": "all_clean",
+            "h4_mode": "h4_guard",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.4,
+            "tp_m": 5.0,
+            "max_hold": 36,
+            "atr_max": 1.65,
+            "entry_ref": "base",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "EURJPY_TA_03_M240_REF210",
+          "family": "TA_03",
+          "tf": 240,
+          "params": {
+            "don_p": 30,
+            "er_min": 0.25,
+            "body_ratio": 0.4,
+            "atr_max": 1.8,
+            "h4_mode": "h4_guard",
+            "sess": "all_clean",
+            "exit_mode": "trail_fast_cut",
+            "sl_m": 1.3,
+            "tp_m": 4.4,
+            "max_hold": 30,
+            "entry_ref": "tight_spread_er_mr",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "EURJPY_TA_02_M60_REF108",
+          "family": "TA_02",
+          "tf": 60,
+          "params": {
+            "pa_mode": "engulf_pullback",
+            "sw": 20,
+            "br": 0.58,
+            "wk": 0.6,
+            "sess": "london_ny",
+            "h4_mode": "h4_align",
+            "atr_max": 1.7,
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.3,
+            "tp_m": 4.2,
+            "max_hold": 32,
+            "entry_ref": "prime_lon_ny",
+            "risk_usd": 65.0,
+            "roll_flat": 1
+          }
+        },
+        {
+          "candidate_id": "EURJPY_TA_02_M240_REF217",
+          "family": "TA_02",
+          "tf": 240,
+          "params": {
+            "pa_mode": "fvg_bos_retest",
+            "sw": 20,
+            "br": 0.45,
+            "wk": 0.5,
+            "sess": "london_ny",
+            "h4_mode": "h4_guard",
+            "atr_max": 1.7,
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.1,
+            "tp_m": 3.4,
+            "max_hold": 24,
+            "entry_ref": "tight_spread_er_trend",
+            "risk_usd": 65.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "EURJPY_TA_14_M120_REF156",
+          "family": "TA_14",
+          "tf": 120,
+          "params": {
+            "trip": [
+              8,
+              21,
+              55
+            ],
+            "osc": "rsi3",
+            "er_min": 0.15,
+            "sess": "all_clean",
+            "atr_max": 1.35,
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.2,
+            "tp_m": 2.2,
+            "max_hold": 14,
+            "entry_ref": "no_runaway_adx",
+            "risk_usd": 85.0,
+            "roll_flat": 1
+          }
+        }
+      ],
+      "max_spread": 2.5,
+      "disc_tier": "STRICT_DISC",
+      "disc_score": 34.12,
+      "diag_score": 18.24,
+      "disc_viability": {
+        "comb_ann_return_pct": 12.25,
+        "worst_dd_pct": 7.92,
+        "worst_calmar": 1.55,
+        "min_trades_per_yr": 103.0,
+        "avg_trades_per_yr": 118.3,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 319,
+        "trades_per_yr": 103.0,
+        "wr": 45.8,
+        "pf": 1.5,
+        "net": 3067.4,
+        "ann_pips": 990.7,
+        "max_dd": 510.5,
+        "t": 2.62,
+        "ex3": 2350.2,
+        "ann_return_pct": 12.56,
+        "total_return_pct": 38.89,
+        "max_dd_pct": 6.47,
+        "calmar": 1.94
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 514,
+        "trades_per_yr": 133.6,
+        "wr": 44.6,
+        "pf": 1.34,
+        "net": 3640.5,
+        "ann_pips": 946.5,
+        "max_dd": 624.5,
+        "t": 2.4,
+        "ex3": 2923.4,
+        "ann_return_pct": 12.0,
+        "total_return_pct": 46.16,
+        "max_dd_pct": 7.92,
+        "calmar": 1.52
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 833,
+        "trades_per_yr": 120.0,
+        "wr": 45.0,
+        "pf": 1.4,
+        "net": 6707.9,
+        "ann_pips": 966.2,
+        "max_dd": 624.5,
+        "t": 3.5,
+        "ex3": 5990.8,
+        "ann_return_pct": 12.25,
+        "total_return_pct": 85.06,
+        "max_dd_pct": 7.92,
+        "calmar": 1.55
+      }
+    },
+    {
+      "candidate_id": "AUDJPY_C2_5X_TA_11M180_TA_14M180_TA_15M60_S08",
+      "symbol": "AUDJPY",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        6,
+        7,
+        9,
+        10
+      ],
+      "comp_meta": {
+        "loss_cd": 4,
+        "adv_cut": 0.0,
+        "prog_lock": 0,
+        "fri_cut": 0
+      },
+      "components": [
+        {
+          "candidate_id": "AUDJPY_TA_11_M180_REF063",
+          "family": "TA_11",
+          "tf": 180,
+          "params": {
+            "mode": "hist_hook",
+            "fp": 8,
+            "sess": "london_ny",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.2,
+            "tp_m": 4.2,
+            "max_hold": 28,
+            "atr_max": 1.65,
+            "entry_ref": "wick_or_body",
+            "risk_usd": 80.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "AUDJPY_TA_14_M180_S04_021",
+          "family": "TA_14",
+          "tf": 180,
+          "params": {
+            "trip": [
+              8,
+              21,
+              55
+            ],
+            "osc": "ibs",
+            "er_min": 0.25,
+            "sess": "all_clean",
+            "atr_max": 1.7,
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.3,
+            "tp_m": 3.2,
+            "max_hold": 24,
+            "entry_ref": "candle_confirm",
+            "risk_usd": 95.0,
+            "roll_flat": 0,
+            "loss_cd": 6,
+            "adv_cut": 0.65,
+            "prog_lock": 1
+          }
+        },
+        {
+          "candidate_id": "AUDJPY_TA_15_M60_REF096",
+          "family": "TA_15",
+          "tf": 60,
+          "params": {
+            "sp_p": 7,
+            "mult": 3.0,
+            "adx_min": 14.0,
+            "exit_mode": "tp_stale",
+            "sl_m": 1.4,
+            "tp_m": 3.2,
+            "max_hold": 24,
+            "atr_max": 1.65,
+            "entry_ref": "prime_lon_ny",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "AUDJPY_TA_22_M120_REF188",
+          "family": "TA_22",
+          "tf": 120,
+          "params": {
+            "mode": "weekly_s1_r1_fade",
+            "z_th": 1.3,
+            "ibs_th": 0.4,
+            "exit_mode": "tp_time",
+            "sl_m": 1.3,
+            "tp_m": 3.2,
+            "max_hold": 24,
+            "atr_max": 1.55,
+            "entry_ref": "tight_spread_er_trend",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "AUDJPY_TA_12_M120_REF184",
+          "family": "TA_12",
+          "tf": 120,
+          "params": {
+            "mode": "kijun_bounce",
+            "sess": "london_ny",
+            "h4_mode": "none",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.4,
+            "tp_m": 5.0,
+            "max_hold": 36,
+            "atr_max": 1.65,
+            "entry_ref": "tight_spread_er_trend",
+            "risk_usd": 95.0,
+            "roll_flat": 0
+          }
+        }
+      ],
+      "max_spread": 2.5,
+      "disc_tier": "STRICT_DISC",
+      "disc_score": 73.04,
+      "diag_score": 33.13,
+      "disc_viability": {
+        "comb_ann_return_pct": 11.12,
+        "worst_dd_pct": 3.62,
+        "worst_calmar": 3.07,
+        "min_trades_per_yr": 83.0,
+        "avg_trades_per_yr": 89.1,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 257,
+        "trades_per_yr": 83.0,
+        "wr": 45.1,
+        "pf": 1.69,
+        "net": 2429.0,
+        "ann_pips": 784.5,
+        "max_dd": 195.9,
+        "t": 3.06,
+        "ex3": 1887.0,
+        "ann_return_pct": 9.95,
+        "total_return_pct": 30.8,
+        "max_dd_pct": 2.48,
+        "calmar": 4.01
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 366,
+        "trades_per_yr": 95.2,
+        "wr": 44.3,
+        "pf": 1.69,
+        "net": 3661.4,
+        "ann_pips": 952.0,
+        "max_dd": 285.4,
+        "t": 3.77,
+        "ex3": 3039.3,
+        "ann_return_pct": 12.07,
+        "total_return_pct": 46.43,
+        "max_dd_pct": 3.62,
+        "calmar": 3.33
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 623,
+        "trades_per_yr": 89.7,
+        "wr": 44.6,
+        "pf": 1.69,
+        "net": 6090.4,
+        "ann_pips": 877.3,
+        "max_dd": 285.4,
+        "t": 4.86,
+        "ex3": 5448.8,
+        "ann_return_pct": 11.12,
+        "total_return_pct": 77.23,
+        "max_dd_pct": 3.62,
+        "calmar": 3.07
+      }
+    },
+    {
+      "candidate_id": "GBPCHF_C2_2X_TA_22M240_TA_10M180",
+      "symbol": "GBPCHF",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        1
+      ],
+      "comp_meta": {},
+      "components": [
+        {
+          "candidate_id": "GBPCHF_TA_22_M240_S01_073",
+          "family": "TA_22",
+          "tf": 240,
+          "params": {
+            "mode": "weekly_s1_r1_fade",
+            "z_th": 1.3,
+            "ibs_th": 0.4,
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.1,
+            "tp_m": 2.4,
+            "max_hold": 16,
+            "atr_max": 1.55,
+            "entry_ref": "d1_trend_align",
+            "risk_usd": 75.0,
+            "roll_flat": 0,
+            "loss_cd": 0,
+            "adv_cut": 0.0,
+            "prog_lock": 0
+          }
+        },
+        {
+          "candidate_id": "GBPCHF_TA_10_M180_S02_144",
+          "family": "TA_10",
+          "tf": 180,
+          "params": {
+            "osc": "macd",
+            "k": 8,
+            "sess": "london_ny",
+            "exit_mode": "tp_stale",
+            "sl_m": 1.2,
+            "tp_m": 2.6,
+            "max_hold": 18,
+            "atr_max": 1.65,
+            "entry_ref": "low_vol_mr_clean",
+            "risk_usd": 85.0,
+            "roll_flat": 0,
+            "loss_cd": 4,
+            "adv_cut": 0.65,
+            "prog_lock": 0
+          }
+        }
+      ],
+      "max_spread": 3.5,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 0.25,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.92,
+        "worst_dd_pct": 9.56,
+        "worst_calmar": 0.31,
+        "min_trades_per_yr": 15.8,
+        "avg_trades_per_yr": 22.9,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.92%<4.75%",
+          "min_era_ann=1.54%<3.40%",
+          "min_cal=0.16<1.15",
+          "min_tpy=15.8<21.0",
+          "subs=3/4(min=0.73)",
+          "t=1.56(15:1.65,21:0.61)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 49,
+        "trades_per_yr": 15.8,
+        "wr": 42.9,
+        "pf": 1.76,
+        "net": 587.3,
+        "ann_pips": 189.7,
+        "max_dd": 135.3,
+        "t": 1.65,
+        "ex3": 268.0,
+        "ann_return_pct": 4.65,
+        "total_return_pct": 14.39,
+        "max_dd_pct": 3.32,
+        "calmar": 1.4
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 115,
+        "trades_per_yr": 29.9,
+        "wr": 31.3,
+        "pf": 1.15,
+        "net": 241.3,
+        "ann_pips": 62.7,
+        "max_dd": 390.3,
+        "t": 0.61,
+        "ex3": -22.8,
+        "ann_return_pct": 1.54,
+        "total_return_pct": 5.91,
+        "max_dd_pct": 9.56,
+        "calmar": 0.16
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 164,
+        "trades_per_yr": 23.6,
+        "wr": 34.8,
+        "pf": 1.35,
+        "net": 828.6,
+        "ann_pips": 119.4,
+        "max_dd": 390.3,
+        "t": 1.56,
+        "ex3": 509.3,
+        "ann_return_pct": 2.92,
+        "total_return_pct": 20.3,
+        "max_dd_pct": 9.56,
+        "calmar": 0.31
+      }
+    }
+  ]
+}

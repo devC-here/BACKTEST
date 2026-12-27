@@ -1,0 +1,154 @@
+{
+  "instance": 1,
+  "username": "devchaudharyyyy",
+  "mode": "pushed",
+  "compression": "zstd",
+  "expected_symbols": [
+    "DJI30",
+    "FRXEUR",
+    "GER40",
+    "HKXHKD",
+    "SPXUSD",
+    "UKXGBP"
+  ],
+  "expected_strategy_count": 19,
+  "sl_variants": [
+    {
+      "variant_id": "IDX_SL_100_BASE",
+      "sl_mult": 1.0,
+      "max_lot_mult": 1.0
+    },
+    {
+      "variant_id": "IDX_SL_050_TRUE1R",
+      "sl_mult": 0.5,
+      "max_lot_mult": 2.0
+    },
+    {
+      "variant_id": "IDX_SL_050_CAP2",
+      "sl_mult": 0.5,
+      "max_lot_mult": 1.0
+    },
+    {
+      "variant_id": "IDX_SL_060_TRUE1R",
+      "sl_mult": 0.6,
+      "max_lot_mult": 1.666667
+    },
+    {
+      "variant_id": "IDX_SL_070_TRUE1R",
+      "sl_mult": 0.7,
+      "max_lot_mult": 1.428571
+    }
+  ],
+  "strategy_sha256": {
+    "DJI30_CM_01_M120_0205": "f47a1b2b2c4f84f4b7d6860a96d5a23f69530b3cc275d2f50db0b3cec8330b41",
+    "DJI30_IXRC2_NT_3X_IX_01M180_IX_17M240_IX_08M60_002433": "79febc44f5b41ecb0aea49692eedf4e5294a409cc83c8105a48f2b0bf2904b34",
+    "DJI30_TA_15_M180_REF031": "f75ab4b3d9cece46085cbd8f2161fc49d7539818d166db547116c6a6342f290e",
+    "FRXEUR_CX_03_M240_REF055": "7259f83f621b404623a7c49aa75653f18d7ea3bb505018c021b1c2b8ad2d9d3b",
+    "GER40_C2_4X_WX_01M180_PX_02M60_SE_07M180": "a76cf9eb0912ef46c8fa96f225921dea5a8edc5d5627705e1291d0fb6d9877a6",
+    "GER40_C2_5X_DX_03M240_WX_01M180_LX_03M120_S09": "f02078df5d153b0ff364ea48c0d72c7aba297f15a4a774d7df70826982d6a826",
+    "GER40_COMP_2X_WX_01M180_SW_03M60": "26a137498f372fd0d64c92cb6264a6e9bcbac992973c1e392a7fd50467260670",
+    "GER40_P3C_NT_3X_CM_02M120_MR_01M120_TA_01M180": "e3816171ab812e48fa99995070aebcc1ebf378a990efba1d271ebfda087f5cd1",
+    "GER40_WX_01_M180_REF060": "958e449c6b5a09db3caa1c06ffbc9d513cc92539098877f5b3e8413c73b62901",
+    "HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222": "b0ad15d93902f2202252a18682998bd133af4d113cb851d53638774d59f0bf8a",
+    "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016": "287e1806a2e6730f36883a395ad90ef2d387fbd885efeefbc37d8352bcc4e930",
+    "HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213": "6365cbb906dcca314be3c9e51d65b8a55e96ec8145a7402064f66e7bee35d818",
+    "HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824": "a8d7a94afacb707756e27ffaee60426b15ea8b859bd3730db393018412800ff0",
+    "SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819": "a8bc3e26e0405a81279d710f6b8450f19e63c315c035fb603c7df90b4fbef9ad",
+    "SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521": "bb5d22f64e70539b28e0dbae60a48f42f10e0df04fecb3d285a7566dbe7c4a3b",
+    "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031": "9bd99d2c5d0b9957f31f4916ea5bf38ddaa813c4aeafdf2dda81b93714bdca02",
+    "UKXGBP_IXRC_NT_2X_SE_11M240_IX_12M60_1127": "b16f2accb1c06c66084cb8a5c37f26b8eefd7d1acfabecacbbe111f6d36b5369",
+    "UKXGBP_IXSC_NT_4X_TA_17M120_IX_15M60_CM_05M60_IX_12M60_03252627": "ecf6291d3776442951400ed750f619967c25fae13267b764aea4047f967c1e3d",
+    "UKXGBP_QX_02_M120_REF061": "0872c9dd13106734e2e91ff7956548b37d596c915229e736e65128d8adafd025"
+  },
+  "updated_at_utc": "2026-12-26T09:05:37.743472+00:00",
+  "slots": [
+    {
+      "slot": "w12_cpu_ger40",
+      "accel": "cpu",
+      "machine_shape": null,
+      "iid": 1,
+      "username": "devchaudharyyyy",
+      "slug": "devchaudharyyyy/trd-k1-w12-cpu-idx-ger40",
+      "title": "TRD K1 W12 CPU IDX GER40",
+      "symbols": [
+        "GER40"
+      ],
+      "strategy_count": 5,
+      "datasets": [
+        "devchaudharyyy2/trd-10yr-macro-ger40",
+        "devchaudharyyyy/trd-10yr-code-sync"
+      ],
+      "kdir": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\kaggle_runs\\wave12_indices_half_sl\\w12_cpu_ger40",
+      "push_rc": 0,
+      "push_out": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/devchaudharyyyy/trd-k1-w12-cpu-idx-ger40",
+      "pushed_at_utc": "2026-12-26T09:04:50.995402+00:00"
+    },
+    {
+      "slot": "w12_tpu_us_idx",
+      "accel": "tpu",
+      "machine_shape": "TpuV5E8",
+      "iid": 1,
+      "username": "devchaudharyyyy",
+      "slug": "devchaudharyyyy/trd-k1-w12-tpu-idx-dji-spx",
+      "title": "TRD K1 W12 TPU IDX DJI SPX",
+      "symbols": [
+        "DJI30",
+        "SPXUSD"
+      ],
+      "strategy_count": 6,
+      "datasets": [
+        "devchaudharyyy2/trd-10yr-macro-dji30",
+        "devchaudharyyy2/trd-10yr-macro-spxusd",
+        "devchaudharyyyy/trd-10yr-code-sync"
+      ],
+      "kdir": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\kaggle_runs\\wave12_indices_half_sl\\w12_tpu_us_idx",
+      "push_rc": 0,
+      "push_out": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/devchaudharyyyy/trd-k1-w12-tpu-idx-dji-spx",
+      "pushed_at_utc": "2026-12-26T09:05:08.371376+00:00"
+    },
+    {
+      "slot": "w12_gpu1_hkx",
+      "accel": "gpu",
+      "machine_shape": "NvidiaTeslaT4",
+      "iid": 1,
+      "username": "devchaudharyyyy",
+      "slug": "devchaudharyyyy/trd-k1-w12-gpu1-idx-hkx",
+      "title": "TRD K1 W12 GPU1 IDX HKX",
+      "symbols": [
+        "HKXHKD"
+      ],
+      "strategy_count": 4,
+      "datasets": [
+        "devchaudharyyy2/trd-10yr-macro-hkxhkd",
+        "devchaudharyyyy/trd-10yr-code-sync"
+      ],
+      "kdir": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\kaggle_runs\\wave12_indices_half_sl\\w12_gpu1_hkx",
+      "push_rc": 0,
+      "push_out": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/devchaudharyyyy/trd-k1-w12-gpu1-idx-hkx",
+      "pushed_at_utc": "2026-12-26T09:05:22.862933+00:00"
+    },
+    {
+      "slot": "w12_gpu2_ukx_frx",
+      "accel": "gpu",
+      "machine_shape": "NvidiaTeslaT4",
+      "iid": 1,
+      "username": "devchaudharyyyy",
+      "slug": "devchaudharyyyy/trd-k1-w12-gpu2-idx-ukx-frx",
+      "title": "TRD K1 W12 GPU2 IDX UKX FRX",
+      "symbols": [
+        "UKXGBP",
+        "FRXEUR"
+      ],
+      "strategy_count": 4,
+      "datasets": [
+        "devchaudharyyy2/trd-10yr-macro-ukxgbp",
+        "devchaudharyyy2/trd-10yr-macro-frxeur",
+        "devchaudharyyyy/trd-10yr-code-sync"
+      ],
+      "kdir": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\kaggle_runs\\wave12_indices_half_sl\\w12_gpu2_ukx_frx",
+      "push_rc": 0,
+      "push_out": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/devchaudharyyyy/trd-k1-w12-gpu2-idx-ukx-frx",
+      "pushed_at_utc": "2026-12-26T09:05:37.738853+00:00"
+    }
+  ]
+}

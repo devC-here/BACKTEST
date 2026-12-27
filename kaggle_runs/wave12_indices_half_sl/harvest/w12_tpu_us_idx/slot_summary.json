@@ -1,0 +1,346 @@
+{
+  "slot": "w12_tpu_us_idx",
+  "accel": "tpu",
+  "status": "OK",
+  "fail": "",
+  "errors": [],
+  "parquet_file": "w12_idx_sl_w12_tpu_us_idx_trades.parquet",
+  "compression": "zstd",
+  "symbols": [
+    "DJI30",
+    "SPXUSD"
+  ],
+  "strategy_count": 6,
+  "expected_strategy_count": 6,
+  "fleet_total_strategies": 19,
+  "variants": [
+    "IDX_SL_100_BASE",
+    "IDX_SL_050_TRUE1R",
+    "IDX_SL_050_CAP2",
+    "IDX_SL_060_TRUE1R",
+    "IDX_SL_070_TRUE1R"
+  ],
+  "feature_columns": [
+    "spread_to_atr_ratio",
+    "sl_to_atr_ratio",
+    "tp_to_sl_ratio",
+    "vol_regime_ratio",
+    "gk_vol_zscore",
+    "h1_er20",
+    "h4_er20",
+    "dir_htf_align",
+    "dir_d1_mom",
+    "dir_ofi_align",
+    "micro_jump_share",
+    "is_thin_hour",
+    "is_peak_session",
+    "fri_close_prox"
+  ],
+  "parquet_column_count": 41,
+  "ctx_build_count": 116,
+  "nonfinite_feature_counts": {
+    "spread_to_atr_ratio": 0,
+    "sl_to_atr_ratio": 0,
+    "tp_to_sl_ratio": 0,
+    "vol_regime_ratio": 0,
+    "gk_vol_zscore": 0,
+    "h1_er20": 0,
+    "h4_er20": 0,
+    "dir_htf_align": 0,
+    "dir_d1_mom": 0,
+    "dir_ofi_align": 0,
+    "micro_jump_share": 0,
+    "is_thin_hour": 0,
+    "is_peak_session": 0,
+    "fri_close_prox": 0
+  },
+  "min_scaled_sl_by_variant": {
+    "IDX_SL_050_CAP2": 14.6308,
+    "IDX_SL_050_TRUE1R": 14.6308,
+    "IDX_SL_060_TRUE1R": 17.557,
+    "IDX_SL_070_TRUE1R": 20.4832,
+    "IDX_SL_100_BASE": 29.2617
+  },
+  "min_scaled_sl_by_symbol_variant": {
+    "DJI30__IDX_SL_050_CAP2": 15.5071,
+    "DJI30__IDX_SL_050_TRUE1R": 15.5071,
+    "DJI30__IDX_SL_060_TRUE1R": 18.6085,
+    "DJI30__IDX_SL_070_TRUE1R": 21.7099,
+    "DJI30__IDX_SL_100_BASE": 31.0142,
+    "SPXUSD__IDX_SL_050_CAP2": 14.6308,
+    "SPXUSD__IDX_SL_050_TRUE1R": 14.6308,
+    "SPXUSD__IDX_SL_060_TRUE1R": 17.557,
+    "SPXUSD__IDX_SL_070_TRUE1R": 20.4832,
+    "SPXUSD__IDX_SL_100_BASE": 29.2617
+  },
+  "floor5_sl_hits_by_variant": {
+    "IDX_SL_100_BASE": 0,
+    "IDX_SL_050_TRUE1R": 0,
+    "IDX_SL_050_CAP2": 0,
+    "IDX_SL_060_TRUE1R": 0,
+    "IDX_SL_070_TRUE1R": 0
+  },
+  "trades_1x_count": 12285,
+  "trades_stress13x_count": 12315,
+  "total_rows": 24600,
+  "variant_counts": {
+    "IDX_SL_100_BASE": 4920,
+    "IDX_SL_050_TRUE1R": 4920,
+    "IDX_SL_050_CAP2": 4920,
+    "IDX_SL_060_TRUE1R": 4920,
+    "IDX_SL_070_TRUE1R": 4920
+  },
+  "per_strategy_counts": {
+    "DJI30_CM_01_M120_0205": {
+      "symbol": "DJI30",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "f47a1b2b2c4f84f4b7d6860a96d5a23f69530b3cc275d2f50db0b3cec8330b41",
+      "signals_1x": 425,
+      "signals_stress13x": 424,
+      "trades_1x": 1915,
+      "trades_stress13x": 1910
+    },
+    "DJI30_IXRC2_NT_3X_IX_01M180_IX_17M240_IX_08M60_002433": {
+      "symbol": "DJI30",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "79febc44f5b41ecb0aea49692eedf4e5294a409cc83c8105a48f2b0bf2904b34",
+      "signals_1x": 694,
+      "signals_stress13x": 693,
+      "trades_1x": 3165,
+      "trades_stress13x": 3160
+    },
+    "DJI30_TA_15_M180_REF031": {
+      "symbol": "DJI30",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "f75ab4b3d9cece46085cbd8f2161fc49d7539818d166db547116c6a6342f290e",
+      "signals_1x": 169,
+      "signals_stress13x": 169,
+      "trades_1x": 770,
+      "trades_stress13x": 770
+    },
+    "SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819": {
+      "symbol": "SPXUSD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "a8bc3e26e0405a81279d710f6b8450f19e63c315c035fb603c7df90b4fbef9ad",
+      "signals_1x": 601,
+      "signals_stress13x": 605,
+      "trades_1x": 2780,
+      "trades_stress13x": 2800
+    },
+    "SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521": {
+      "symbol": "SPXUSD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "bb5d22f64e70539b28e0dbae60a48f42f10e0df04fecb3d285a7566dbe7c4a3b",
+      "signals_1x": 362,
+      "signals_stress13x": 364,
+      "trades_1x": 1670,
+      "trades_stress13x": 1680
+    },
+    "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031": {
+      "symbol": "SPXUSD",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "9bd99d2c5d0b9957f31f4916ea5bf38ddaa813c4aeafdf2dda81b93714bdca02",
+      "signals_1x": 423,
+      "signals_stress13x": 425,
+      "trades_1x": 1985,
+      "trades_stress13x": 1995
+    }
+  },
+  "per_strategy_variant_counts": {
+    "DJI30_CM_01_M120_0205": {
+      "IDX_SL_100_BASE": {
+        "1x": 383,
+        "stress13x": 382
+      },
+      "IDX_SL_050_TRUE1R": {
+        "1x": 383,
+        "stress13x": 382
+      },
+      "IDX_SL_050_CAP2": {
+        "1x": 383,
+        "stress13x": 382
+      },
+      "IDX_SL_060_TRUE1R": {
+        "1x": 383,
+        "stress13x": 382
+      },
+      "IDX_SL_070_TRUE1R": {
+        "1x": 383,
+        "stress13x": 382
+      }
+    },
+    "DJI30_IXRC2_NT_3X_IX_01M180_IX_17M240_IX_08M60_002433": {
+      "IDX_SL_100_BASE": {
+        "1x": 633,
+        "stress13x": 632
+      },
+      "IDX_SL_050_TRUE1R": {
+        "1x": 633,
+        "stress13x": 632
+      },
+      "IDX_SL_050_CAP2": {
+        "1x": 633,
+        "stress13x": 632
+      },
+      "IDX_SL_060_TRUE1R": {
+        "1x": 633,
+        "stress13x": 632
+      },
+      "IDX_SL_070_TRUE1R": {
+        "1x": 633,
+        "stress13x": 632
+      }
+    },
+    "DJI30_TA_15_M180_REF031": {
+      "IDX_SL_100_BASE": {
+        "1x": 154,
+        "stress13x": 154
+      },
+      "IDX_SL_050_TRUE1R": {
+        "1x": 154,
+        "stress13x": 154
+      },
+      "IDX_SL_050_CAP2": {
+        "1x": 154,
+        "stress13x": 154
+      },
+      "IDX_SL_060_TRUE1R": {
+        "1x": 154,
+        "stress13x": 154
+      },
+      "IDX_SL_070_TRUE1R": {
+        "1x": 154,
+        "stress13x": 154
+      }
+    },
+    "SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819": {
+      "IDX_SL_100_BASE": {
+        "1x": 556,
+        "stress13x": 560
+      },
+      "IDX_SL_050_TRUE1R": {
+        "1x": 556,
+        "stress13x": 560
+      },
+      "IDX_SL_050_CAP2": {
+        "1x": 556,
+        "stress13x": 560
+      },
+      "IDX_SL_060_TRUE1R": {
+        "1x": 556,
+        "stress13x": 560
+      },
+      "IDX_SL_070_TRUE1R": {
+        "1x": 556,
+        "stress13x": 560
+      }
+    },
+    "SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521": {
+      "IDX_SL_100_BASE": {
+        "1x": 334,
+        "stress13x": 336
+      },
+      "IDX_SL_050_TRUE1R": {
+        "1x": 334,
+        "stress13x": 336
+      },
+      "IDX_SL_050_CAP2": {
+        "1x": 334,
+        "stress13x": 336
+      },
+      "IDX_SL_060_TRUE1R": {
+        "1x": 334,
+        "stress13x": 336
+      },
+      "IDX_SL_070_TRUE1R": {
+        "1x": 334,
+        "stress13x": 336
+      }
+    },
+    "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031": {
+      "IDX_SL_100_BASE": {
+        "1x": 397,
+        "stress13x": 399
+      },
+      "IDX_SL_050_TRUE1R": {
+        "1x": 397,
+        "stress13x": 399
+      },
+      "IDX_SL_050_CAP2": {
+        "1x": 397,
+        "stress13x": 399
+      },
+      "IDX_SL_060_TRUE1R": {
+        "1x": 397,
+        "stress13x": 399
+      },
+      "IDX_SL_070_TRUE1R": {
+        "1x": 397,
+        "stress13x": 399
+      }
+    }
+  },
+  "symbol_era_spans": [
+    {
+      "symbol": "DJI30",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357569001001,
+      "max_ts_ms": 1578086099889,
+      "holdout_min_ts_ms": 1428274800173,
+      "holdout_max_ts_ms": 1507319999839,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 127024692
+    },
+    {
+      "symbol": "DJI30",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609714800379,
+      "max_ts_ms": 1728072898121,
+      "holdout_min_ts_ms": 1647208810738,
+      "holdout_max_ts_ms": 1689970497863,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 179144401
+    },
+    {
+      "symbol": "SPXUSD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357570206096,
+      "max_ts_ms": 1578086095329,
+      "holdout_min_ts_ms": 1428274800215,
+      "holdout_max_ts_ms": 1507319999703,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 58206260
+    },
+    {
+      "symbol": "SPXUSD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609714801137,
+      "max_ts_ms": 1728072894801,
+      "holdout_min_ts_ms": 1647208810071,
+      "holdout_max_ts_ms": 1689970494031,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 66657684
+    }
+  ],
+  "elapsed_sec": 1469.65
+}

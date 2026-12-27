@@ -1,0 +1,4669 @@
+{
+  "symbol": "AAPL",
+  "mode": "micro12",
+  "accelerator": "CPU:CPU (4 vCPUs)",
+  "eras": [
+    "era_2017_2019",
+    "era_2021_2026"
+  ],
+  "timeframes": [
+    15,
+    30,
+    60,
+    120,
+    180,
+    240
+  ],
+  "tested_configs": 5230,
+  "disc_survivors_count": 3,
+  "comp_survivors_count": 3,
+  "holdout_finalists_count": 4,
+  "certified_count": 2,
+  "elapsed_s": 306.7,
+  "top_disc_diagnostic": [
+    {
+      "candidate_id": "AAPL_MS_09_M60_0014",
+      "symbol": "AAPL",
+      "family": "MS_09",
+      "family_name": "TICK_JUMP_ASYMMETRY_PULLBACK",
+      "tf": 60,
+      "params": {
+        "sm_p": 4,
+        "ja_z": 0.35,
+        "r_th": 44.0,
+        "exit_mode": "tp_time",
+        "sl_m": 1.9,
+        "tp_m": 4.6,
+        "max_hold": 48,
+        "roll_flat": -1,
+        "atr_max": 1.8,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 5.07,
+      "diag_score": 3.36,
+      "disc_viability": {
+        "comb_ann_return_pct": 6.21,
+        "worst_dd_pct": 10.27,
+        "worst_calmar": 0.6,
+        "min_trades_per_yr": 17.2,
+        "avg_trades_per_yr": 20.1,
+        "stress_both_pos": true
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 32,
+        "trades_per_yr": 17.2,
+        "wr": 46.9,
+        "pf": 1.85,
+        "net": 6412.0,
+        "ann_pips": 3437.4,
+        "max_dd": 1599.0,
+        "t": 1.53,
+        "ex3": 2826.7,
+        "ann_return_pct": 6.87,
+        "total_return_pct": 12.82,
+        "max_dd_pct": 3.2,
+        "calmar": 2.15,
+        "avg_lot": 0.428,
+        "max_lot_used": 1.03
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 89,
+        "trades_per_yr": 23.1,
+        "wr": 37.1,
+        "pf": 1.52,
+        "net": 11325.4,
+        "ann_pips": 2944.6,
+        "max_dd": 5133.5,
+        "t": 1.72,
+        "ex3": 7740.1,
+        "ann_return_pct": 5.89,
+        "total_return_pct": 22.65,
+        "max_dd_pct": 10.27,
+        "calmar": 0.57,
+        "avg_lot": 0.362,
+        "max_lot_used": 0.68
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 121,
+        "trades_per_yr": 21.2,
+        "wr": 39.7,
+        "pf": 1.6,
+        "net": 17737.4,
+        "ann_pips": 3105.5,
+        "max_dd": 5133.5,
+        "t": 2.28,
+        "ex3": 14152.1,
+        "ann_return_pct": 6.21,
+        "total_return_pct": 35.47,
+        "max_dd_pct": 10.27,
+        "calmar": 0.6,
+        "avg_lot": 0.38,
+        "max_lot_used": 1.03
+      }
+    },
+    {
+      "candidate_id": "AAPL_MS_09_M120_0000",
+      "symbol": "AAPL",
+      "family": "MS_09",
+      "family_name": "TICK_JUMP_ASYMMETRY_PULLBACK",
+      "tf": 120,
+      "params": {
+        "sm_p": 4,
+        "ja_z": -0.15,
+        "r_th": 44.0,
+        "exit_mode": "chandelier_22",
+        "sl_m": 1.6,
+        "tp_m": 4.0,
+        "max_hold": 36,
+        "roll_flat": -1,
+        "atr_max": 1.8,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 3.06,
+      "diag_score": 2.32,
+      "disc_viability": {
+        "comb_ann_return_pct": 4.01,
+        "worst_dd_pct": 6.2,
+        "worst_calmar": 0.65,
+        "min_trades_per_yr": 14.6,
+        "avg_trades_per_yr": 17.8,
+        "stress_both_pos": true
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 39,
+        "trades_per_yr": 20.9,
+        "wr": 41.0,
+        "pf": 1.46,
+        "net": 4118.8,
+        "ann_pips": 2208.0,
+        "max_dd": 2373.3,
+        "t": 0.99,
+        "ex3": 533.5,
+        "ann_return_pct": 4.42,
+        "total_return_pct": 8.24,
+        "max_dd_pct": 4.75,
+        "calmar": 0.93,
+        "avg_lot": 0.429,
+        "max_lot_used": 0.96
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 56,
+        "trades_per_yr": 14.6,
+        "wr": 39.3,
+        "pf": 1.58,
+        "net": 7323.8,
+        "ann_pips": 1904.2,
+        "max_dd": 3101.2,
+        "t": 1.41,
+        "ex3": 3738.5,
+        "ann_return_pct": 3.81,
+        "total_return_pct": 14.65,
+        "max_dd_pct": 6.2,
+        "calmar": 0.61,
+        "avg_lot": 0.349,
+        "max_lot_used": 0.46
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 95,
+        "trades_per_yr": 16.6,
+        "wr": 40.0,
+        "pf": 1.53,
+        "net": 11442.6,
+        "ann_pips": 2003.4,
+        "max_dd": 3101.2,
+        "t": 1.73,
+        "ex3": 7857.3,
+        "ann_return_pct": 4.01,
+        "total_return_pct": 22.89,
+        "max_dd_pct": 6.2,
+        "calmar": 0.65,
+        "avg_lot": 0.382,
+        "max_lot_used": 0.96
+      }
+    },
+    {
+      "candidate_id": "AAPL_MS_09_M120_0020",
+      "symbol": "AAPL",
+      "family": "MS_09",
+      "family_name": "TICK_JUMP_ASYMMETRY_PULLBACK",
+      "tf": 120,
+      "params": {
+        "sm_p": 8,
+        "ja_z": -0.15,
+        "r_th": 44.0,
+        "exit_mode": "chandelier_22",
+        "sl_m": 1.6,
+        "tp_m": 4.0,
+        "max_hold": 36,
+        "roll_flat": -1,
+        "atr_max": 1.8,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 2.47,
+      "diag_score": 1.8,
+      "disc_viability": {
+        "comb_ann_return_pct": 3.73,
+        "worst_dd_pct": 5.52,
+        "worst_calmar": 0.68,
+        "min_trades_per_yr": 9.9,
+        "avg_trades_per_yr": 12.4,
+        "stress_both_pos": true
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 28,
+        "trades_per_yr": 15.0,
+        "wr": 42.9,
+        "pf": 1.48,
+        "net": 2937.0,
+        "ann_pips": 1574.5,
+        "max_dd": 2760.1,
+        "t": 0.85,
+        "ex3": -604.6,
+        "ann_return_pct": 3.15,
+        "total_return_pct": 5.87,
+        "max_dd_pct": 5.52,
+        "calmar": 0.57,
+        "avg_lot": 0.44,
+        "max_lot_used": 0.96
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 38,
+        "trades_per_yr": 9.9,
+        "wr": 44.7,
+        "pf": 1.97,
+        "net": 7730.2,
+        "ann_pips": 2009.9,
+        "max_dd": 2496.5,
+        "t": 1.72,
+        "ex3": 4144.9,
+        "ann_return_pct": 4.02,
+        "total_return_pct": 15.46,
+        "max_dd_pct": 4.99,
+        "calmar": 0.81,
+        "avg_lot": 0.352,
+        "max_lot_used": 0.51
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 66,
+        "trades_per_yr": 11.6,
+        "wr": 43.9,
+        "pf": 1.75,
+        "net": 10667.2,
+        "ann_pips": 1867.7,
+        "max_dd": 2760.1,
+        "t": 1.89,
+        "ex3": 7081.9,
+        "ann_return_pct": 3.74,
+        "total_return_pct": 21.33,
+        "max_dd_pct": 5.52,
+        "calmar": 0.68,
+        "avg_lot": 0.389,
+        "max_lot_used": 0.96
+      }
+    },
+    {
+      "candidate_id": "AAPL_MS_09_M60_0012",
+      "symbol": "AAPL",
+      "family": "MS_09",
+      "family_name": "TICK_JUMP_ASYMMETRY_PULLBACK",
+      "tf": 60,
+      "params": {
+        "sm_p": 4,
+        "ja_z": 0.35,
+        "r_th": 44.0,
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.7,
+        "tp_m": 3.8,
+        "max_hold": 34,
+        "roll_flat": -1,
+        "atr_max": 1.8,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 2.52,
+      "disc_viability": {
+        "comb_ann_return_pct": 5.91,
+        "worst_dd_pct": 13.07,
+        "worst_calmar": 0.45,
+        "min_trades_per_yr": 20.4,
+        "avg_trades_per_yr": 25.0,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "min_cal=0.44<0.70"
+        ]
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 38,
+        "trades_per_yr": 20.4,
+        "wr": 60.5,
+        "pf": 1.86,
+        "net": 5858.6,
+        "ann_pips": 3140.7,
+        "max_dd": 1478.7,
+        "t": 1.56,
+        "ex3": 2916.1,
+        "ann_return_pct": 6.28,
+        "total_return_pct": 11.72,
+        "max_dd_pct": 2.96,
+        "calmar": 2.12,
+        "avg_lot": 0.478,
+        "max_lot_used": 1.16
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 114,
+        "trades_per_yr": 29.6,
+        "wr": 49.1,
+        "pf": 1.5,
+        "net": 11003.4,
+        "ann_pips": 2860.9,
+        "max_dd": 6532.7,
+        "t": 1.72,
+        "ex3": 7418.1,
+        "ann_return_pct": 5.72,
+        "total_return_pct": 22.01,
+        "max_dd_pct": 13.07,
+        "calmar": 0.44,
+        "avg_lot": 0.379,
+        "max_lot_used": 0.76
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 152,
+        "trades_per_yr": 26.6,
+        "wr": 52.0,
+        "pf": 1.59,
+        "net": 16862.0,
+        "ann_pips": 2952.3,
+        "max_dd": 6532.7,
+        "t": 2.28,
+        "ex3": 13276.7,
+        "ann_return_pct": 5.9,
+        "total_return_pct": 33.72,
+        "max_dd_pct": 13.07,
+        "calmar": 0.45,
+        "avg_lot": 0.404,
+        "max_lot_used": 1.16
+      }
+    },
+    {
+      "candidate_id": "AAPL_MS_09_M60_0010",
+      "symbol": "AAPL",
+      "family": "MS_09",
+      "family_name": "TICK_JUMP_ASYMMETRY_PULLBACK",
+      "tf": 60,
+      "params": {
+        "sm_p": 4,
+        "ja_z": 0.35,
+        "r_th": 44.0,
+        "exit_mode": "chandelier_22",
+        "sl_m": 1.6,
+        "tp_m": 4.0,
+        "max_hold": 36,
+        "roll_flat": -1,
+        "atr_max": 1.8,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 2.47,
+      "disc_viability": {
+        "comb_ann_return_pct": 7.4,
+        "worst_dd_pct": 17.16,
+        "worst_calmar": 0.43,
+        "min_trades_per_yr": 19.8,
+        "avg_trades_per_yr": 24.4,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "min_cal=0.38<0.70"
+        ]
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 37,
+        "trades_per_yr": 19.8,
+        "wr": 54.1,
+        "pf": 2.11,
+        "net": 8603.5,
+        "ann_pips": 4612.2,
+        "max_dd": 1657.1,
+        "t": 1.96,
+        "ex3": 5102.8,
+        "ann_return_pct": 9.22,
+        "total_return_pct": 17.21,
+        "max_dd_pct": 3.31,
+        "calmar": 2.79,
+        "avg_lot": 0.505,
+        "max_lot_used": 1.23
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 111,
+        "trades_per_yr": 28.9,
+        "wr": 41.4,
+        "pf": 1.49,
+        "net": 12515.8,
+        "ann_pips": 3254.1,
+        "max_dd": 8581.6,
+        "t": 1.72,
+        "ex3": 8930.5,
+        "ann_return_pct": 6.51,
+        "total_return_pct": 25.03,
+        "max_dd_pct": 17.16,
+        "calmar": 0.38,
+        "avg_lot": 0.382,
+        "max_lot_used": 0.74
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 148,
+        "trades_per_yr": 25.9,
+        "wr": 44.6,
+        "pf": 1.64,
+        "net": 21119.2,
+        "ann_pips": 3697.6,
+        "max_dd": 8581.6,
+        "t": 2.49,
+        "ex3": 17533.9,
+        "ann_return_pct": 7.4,
+        "total_return_pct": 42.24,
+        "max_dd_pct": 17.16,
+        "calmar": 0.43,
+        "avg_lot": 0.413,
+        "max_lot_used": 1.23
+      }
+    },
+    {
+      "candidate_id": "AAPL_MS_09_M60_0007",
+      "symbol": "AAPL",
+      "family": "MS_09",
+      "family_name": "TICK_JUMP_ASYMMETRY_PULLBACK",
+      "tf": 60,
+      "params": {
+        "sm_p": 4,
+        "ja_z": -0.15,
+        "r_th": 54.0,
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.7,
+        "tp_m": 3.8,
+        "max_hold": 34,
+        "roll_flat": -1,
+        "atr_max": 1.8,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 2.36,
+      "disc_viability": {
+        "comb_ann_return_pct": 6.72,
+        "worst_dd_pct": 17.31,
+        "worst_calmar": 0.39,
+        "min_trades_per_yr": 49.9,
+        "avg_trades_per_yr": 54.2,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "min_cal=0.37<0.70"
+        ]
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 93,
+        "trades_per_yr": 49.9,
+        "wr": 49.5,
+        "pf": 1.37,
+        "net": 6945.7,
+        "ann_pips": 3723.5,
+        "max_dd": 3956.1,
+        "t": 1.2,
+        "ex3": 3419.1,
+        "ann_return_pct": 7.45,
+        "total_return_pct": 13.89,
+        "max_dd_pct": 7.91,
+        "calmar": 0.94,
+        "avg_lot": 0.5,
+        "max_lot_used": 1.26
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 225,
+        "trades_per_yr": 58.5,
+        "wr": 42.7,
+        "pf": 1.27,
+        "net": 12250.3,
+        "ann_pips": 3185.1,
+        "max_dd": 8652.8,
+        "t": 1.43,
+        "ex3": 8665.0,
+        "ann_return_pct": 6.37,
+        "total_return_pct": 24.5,
+        "max_dd_pct": 17.31,
+        "calmar": 0.37,
+        "avg_lot": 0.378,
+        "max_lot_used": 0.76
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 318,
+        "trades_per_yr": 55.7,
+        "wr": 44.7,
+        "pf": 1.3,
+        "net": 19196.0,
+        "ann_pips": 3360.9,
+        "max_dd": 8652.8,
+        "t": 1.86,
+        "ex3": 15610.7,
+        "ann_return_pct": 6.72,
+        "total_return_pct": 38.39,
+        "max_dd_pct": 17.31,
+        "calmar": 0.39,
+        "avg_lot": 0.413,
+        "max_lot_used": 1.26
+      }
+    },
+    {
+      "candidate_id": "AAPL_MS_09_M180_0037",
+      "symbol": "AAPL",
+      "family": "MS_09",
+      "family_name": "TICK_JUMP_ASYMMETRY_PULLBACK",
+      "tf": 180,
+      "params": {
+        "sm_p": 8,
+        "ja_z": 0.35,
+        "r_th": 54.0,
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.7,
+        "tp_m": 3.8,
+        "max_hold": 34,
+        "roll_flat": -1,
+        "atr_max": 1.8,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.87,
+      "disc_viability": {
+        "comb_ann_return_pct": 3.11,
+        "worst_dd_pct": 4.46,
+        "worst_calmar": 0.7,
+        "min_trades_per_yr": 7.0,
+        "avg_trades_per_yr": 10.4,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "subs=2/4(min=0.28)"
+        ]
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 26,
+        "trades_per_yr": 13.9,
+        "wr": 61.5,
+        "pf": 2.26,
+        "net": 4313.6,
+        "ann_pips": 2312.5,
+        "max_dd": 2231.0,
+        "t": 1.58,
+        "ex3": 830.3,
+        "ann_return_pct": 4.62,
+        "total_return_pct": 8.63,
+        "max_dd_pct": 4.46,
+        "calmar": 1.04,
+        "avg_lot": 0.401,
+        "max_lot_used": 0.75
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 27,
+        "trades_per_yr": 7.0,
+        "wr": 55.6,
+        "pf": 2.11,
+        "net": 4563.3,
+        "ann_pips": 1186.5,
+        "max_dd": 1498.2,
+        "t": 1.52,
+        "ex3": 978.0,
+        "ann_return_pct": 2.37,
+        "total_return_pct": 9.13,
+        "max_dd_pct": 3.0,
+        "calmar": 0.79,
+        "avg_lot": 0.341,
+        "max_lot_used": 0.37
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 53,
+        "trades_per_yr": 9.3,
+        "wr": 58.5,
+        "pf": 2.18,
+        "net": 8877.0,
+        "ann_pips": 1554.2,
+        "max_dd": 2231.0,
+        "t": 2.2,
+        "ex3": 5291.7,
+        "ann_return_pct": 3.11,
+        "total_return_pct": 17.75,
+        "max_dd_pct": 4.46,
+        "calmar": 0.7,
+        "avg_lot": 0.371,
+        "max_lot_used": 0.75
+      }
+    },
+    {
+      "candidate_id": "AAPL_MS_09_M60_0000",
+      "symbol": "AAPL",
+      "family": "MS_09",
+      "family_name": "TICK_JUMP_ASYMMETRY_PULLBACK",
+      "tf": 60,
+      "params": {
+        "sm_p": 4,
+        "ja_z": -0.15,
+        "r_th": 44.0,
+        "exit_mode": "chandelier_22",
+        "sl_m": 1.6,
+        "tp_m": 4.0,
+        "max_hold": 36,
+        "roll_flat": -1,
+        "atr_max": 1.8,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.77,
+      "disc_viability": {
+        "comb_ann_return_pct": 6.58,
+        "worst_dd_pct": 22.3,
+        "worst_calmar": 0.3,
+        "min_trades_per_yr": 35.4,
+        "avg_trades_per_yr": 38.1,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "min_cal=0.28<0.70"
+        ]
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 66,
+        "trades_per_yr": 35.4,
+        "wr": 43.9,
+        "pf": 1.41,
+        "net": 6622.9,
+        "ann_pips": 3550.4,
+        "max_dd": 3464.1,
+        "t": 1.18,
+        "ex3": 3037.6,
+        "ann_return_pct": 7.1,
+        "total_return_pct": 13.25,
+        "max_dd_pct": 6.93,
+        "calmar": 1.02,
+        "avg_lot": 0.547,
+        "max_lot_used": 1.34
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 157,
+        "trades_per_yr": 40.8,
+        "wr": 36.9,
+        "pf": 1.34,
+        "net": 12176.9,
+        "ann_pips": 3166.0,
+        "max_dd": 11152.0,
+        "t": 1.47,
+        "ex3": 8591.6,
+        "ann_return_pct": 6.33,
+        "total_return_pct": 24.35,
+        "max_dd_pct": 22.3,
+        "calmar": 0.28,
+        "avg_lot": 0.378,
+        "max_lot_used": 0.74
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 223,
+        "trades_per_yr": 39.0,
+        "wr": 39.0,
+        "pf": 1.36,
+        "net": 18799.8,
+        "ann_pips": 3291.5,
+        "max_dd": 11152.0,
+        "t": 1.88,
+        "ex3": 15214.5,
+        "ann_return_pct": 6.58,
+        "total_return_pct": 37.6,
+        "max_dd_pct": 22.3,
+        "calmar": 0.3,
+        "avg_lot": 0.428,
+        "max_lot_used": 1.34
+      }
+    },
+    {
+      "candidate_id": "AAPL_MS_09_M60_0011",
+      "symbol": "AAPL",
+      "family": "MS_09",
+      "family_name": "TICK_JUMP_ASYMMETRY_PULLBACK",
+      "tf": 60,
+      "params": {
+        "sm_p": 4,
+        "ja_z": 0.35,
+        "r_th": 44.0,
+        "exit_mode": "chandelier_22",
+        "sl_m": 2.0,
+        "tp_m": 5.2,
+        "max_hold": 52,
+        "roll_flat": -1,
+        "atr_max": 1.8,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.71,
+      "disc_viability": {
+        "comb_ann_return_pct": 5.84,
+        "worst_dd_pct": 8.41,
+        "worst_calmar": 0.69,
+        "min_trades_per_yr": 18.8,
+        "avg_trades_per_yr": 19.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "min_cal=0.45<0.70"
+        ]
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 35,
+        "trades_per_yr": 18.8,
+        "wr": 57.1,
+        "pf": 2.41,
+        "net": 9355.1,
+        "ann_pips": 5015.1,
+        "max_dd": 1599.0,
+        "t": 2.2,
+        "ex3": 5769.8,
+        "ann_return_pct": 10.03,
+        "total_return_pct": 18.71,
+        "max_dd_pct": 3.2,
+        "calmar": 3.13,
+        "avg_lot": 0.417,
+        "max_lot_used": 0.98
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 80,
+        "trades_per_yr": 20.8,
+        "wr": 40.0,
+        "pf": 1.47,
+        "net": 7324.9,
+        "ann_pips": 1904.5,
+        "max_dd": 4206.6,
+        "t": 1.38,
+        "ex3": 3739.6,
+        "ann_return_pct": 3.81,
+        "total_return_pct": 14.65,
+        "max_dd_pct": 8.41,
+        "calmar": 0.45,
+        "avg_lot": 0.362,
+        "max_lot_used": 0.64
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 115,
+        "trades_per_yr": 20.1,
+        "wr": 45.2,
+        "pf": 1.75,
+        "net": 16680.1,
+        "ann_pips": 2920.4,
+        "max_dd": 4206.6,
+        "t": 2.45,
+        "ex3": 13094.8,
+        "ann_return_pct": 5.84,
+        "total_return_pct": 33.36,
+        "max_dd_pct": 8.41,
+        "calmar": 0.69,
+        "avg_lot": 0.379,
+        "max_lot_used": 0.98
+      }
+    },
+    {
+      "candidate_id": "AAPL_MS_02_M120_0004",
+      "symbol": "AAPL",
+      "family": "MS_02",
+      "family_name": "SPREAD_SHOCK_HEAL_SWEEP",
+      "tf": 120,
+      "params": {
+        "mode": "sweep_reclaim",
+        "shock_th": 1.35,
+        "heal_max": 1.1,
+        "exit_mode": "tp_time",
+        "sl_m": 1.8,
+        "tp_m": 3.8,
+        "max_hold": 34,
+        "roll_flat": -1,
+        "atr_max": 1.8,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.65,
+      "disc_viability": {
+        "comb_ann_return_pct": 3.85,
+        "worst_dd_pct": 7.51,
+        "worst_calmar": 0.51,
+        "min_trades_per_yr": 9.1,
+        "avg_trades_per_yr": 9.5,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "min_cal=0.47<0.70",
+          "min_tpy=9.1<9.5",
+          "subs=3/4(min=0.30)"
+        ]
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 17,
+        "trades_per_yr": 9.1,
+        "wr": 52.9,
+        "pf": 2.12,
+        "net": 4222.9,
+        "ann_pips": 2263.8,
+        "max_dd": 1110.5,
+        "t": 1.4,
+        "ex3": 896.3,
+        "ann_return_pct": 4.53,
+        "total_return_pct": 8.45,
+        "max_dd_pct": 2.22,
+        "calmar": 2.04,
+        "avg_lot": 0.438,
+        "max_lot_used": 0.84
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 38,
+        "trades_per_yr": 9.9,
+        "wr": 42.1,
+        "pf": 1.83,
+        "net": 6778.7,
+        "ann_pips": 1762.5,
+        "max_dd": 3757.0,
+        "t": 1.6,
+        "ex3": 3193.4,
+        "ann_return_pct": 3.52,
+        "total_return_pct": 13.56,
+        "max_dd_pct": 7.51,
+        "calmar": 0.47,
+        "avg_lot": 0.349,
+        "max_lot_used": 0.46
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 55,
+        "trades_per_yr": 9.6,
+        "wr": 45.5,
+        "pf": 1.92,
+        "net": 11001.6,
+        "ann_pips": 1926.2,
+        "max_dd": 3757.0,
+        "t": 2.13,
+        "ex3": 7416.3,
+        "ann_return_pct": 3.85,
+        "total_return_pct": 22.0,
+        "max_dd_pct": 7.51,
+        "calmar": 0.51,
+        "avg_lot": 0.377,
+        "max_lot_used": 0.84
+      }
+    }
+  ],
+  "finalists": [
+    {
+      "candidate_id": "AAPL_MS_09_M60_0014",
+      "symbol": "AAPL",
+      "family": "MS_09",
+      "family_name": "TICK_JUMP_ASYMMETRY_PULLBACK",
+      "tf": 60,
+      "params": {
+        "sm_p": 4,
+        "ja_z": 0.35,
+        "r_th": 44.0,
+        "exit_mode": "tp_time",
+        "sl_m": 1.9,
+        "tp_m": 4.6,
+        "max_hold": 48,
+        "roll_flat": -1,
+        "atr_max": 1.8,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 5.07,
+      "diag_score": 3.36,
+      "disc_viability": {
+        "comb_ann_return_pct": 6.21,
+        "worst_dd_pct": 10.27,
+        "worst_calmar": 0.6,
+        "min_trades_per_yr": 17.2,
+        "avg_trades_per_yr": 20.1,
+        "stress_both_pos": true
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 32,
+        "trades_per_yr": 17.2,
+        "wr": 46.9,
+        "pf": 1.85,
+        "net": 6412.0,
+        "ann_pips": 3437.4,
+        "max_dd": 1599.0,
+        "t": 1.53,
+        "ex3": 2826.7,
+        "ann_return_pct": 6.87,
+        "total_return_pct": 12.82,
+        "max_dd_pct": 3.2,
+        "calmar": 2.15,
+        "avg_lot": 0.428,
+        "max_lot_used": 1.03
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 89,
+        "trades_per_yr": 23.1,
+        "wr": 37.1,
+        "pf": 1.52,
+        "net": 11325.4,
+        "ann_pips": 2944.6,
+        "max_dd": 5133.5,
+        "t": 1.72,
+        "ex3": 7740.1,
+        "ann_return_pct": 5.89,
+        "total_return_pct": 22.65,
+        "max_dd_pct": 10.27,
+        "calmar": 0.57,
+        "avg_lot": 0.362,
+        "max_lot_used": 0.68
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 121,
+        "trades_per_yr": 21.2,
+        "wr": 39.7,
+        "pf": 1.6,
+        "net": 17737.4,
+        "ann_pips": 3105.5,
+        "max_dd": 5133.5,
+        "t": 2.28,
+        "ex3": 14152.1,
+        "ann_return_pct": 6.21,
+        "total_return_pct": 35.47,
+        "max_dd_pct": 10.27,
+        "calmar": 0.6,
+        "avg_lot": 0.38,
+        "max_lot_used": 1.03
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 8,
+        "tested_signals": 3,
+        "violations": 0
+      },
+      "holdout_era_a": {
+        "years": 1.0577,
+        "trades": 23,
+        "trades_per_yr": 21.7,
+        "wr": 39.1,
+        "pf": 1.64,
+        "net": 3648.7,
+        "ann_pips": 3449.7,
+        "max_dd": 2867.2,
+        "t": 1.03,
+        "ex3": -199.9,
+        "ann_return_pct": 6.9,
+        "total_return_pct": 7.3,
+        "max_dd_pct": 5.73,
+        "calmar": 1.2,
+        "avg_lot": 0.403,
+        "max_lot_used": 0.6
+      },
+      "holdout_era_a_stress": {
+        "years": 1.0577,
+        "trades": 23,
+        "trades_per_yr": 21.7,
+        "wr": 39.1,
+        "pf": 1.63,
+        "net": 3630.5,
+        "ann_pips": 3432.5,
+        "max_dd": 2882.3,
+        "t": 1.02,
+        "ex3": -214.8,
+        "ann_return_pct": 6.86,
+        "total_return_pct": 7.26,
+        "max_dd_pct": 5.76,
+        "calmar": 1.19,
+        "avg_lot": 0.403,
+        "max_lot_used": 0.6
+      },
+      "holdout_era_a_ts": [
+        1515517201305,
+        1515610802229,
+        1516212000147,
+        1516384800637,
+        1517511600212,
+        1521126000666,
+        1522173600378,
+        1524758400482,
+        1525114800250,
+        1526569200153,
+        1526911200144,
+        1527012000199,
+        1528398001145,
+        1528477201051,
+        1530118800372,
+        1531839601331,
+        1533740400760,
+        1534867200202,
+        1535032800553,
+        1541692800465,
+        1543503600678,
+        1544724000331,
+        1546873200172
+      ],
+      "holdout_era_b": {
+        "years": 1.9231,
+        "trades": 50,
+        "trades_per_yr": 26.0,
+        "wr": 30.0,
+        "pf": 0.94,
+        "net": -759.0,
+        "ann_pips": -394.7,
+        "max_dd": 3479.9,
+        "t": -0.18,
+        "ex3": -4208.3,
+        "ann_return_pct": -0.79,
+        "total_return_pct": -1.52,
+        "max_dd_pct": 6.96,
+        "calmar": 0.0,
+        "avg_lot": 0.372,
+        "max_lot_used": 0.48
+      },
+      "holdout_era_b_stress": {
+        "years": 1.9231,
+        "trades": 50,
+        "trades_per_yr": 26.0,
+        "wr": 30.0,
+        "pf": 0.94,
+        "net": -828.3,
+        "ann_pips": -430.7,
+        "max_dd": 3536.5,
+        "t": -0.19,
+        "ex3": -4273.5,
+        "ann_return_pct": -0.86,
+        "total_return_pct": -1.66,
+        "max_dd_pct": 7.07,
+        "calmar": 0.0,
+        "avg_lot": 0.372,
+        "max_lot_used": 0.48
+      },
+      "holdout_era_b_ts": [
+        1671721200104,
+        1672412400214,
+        1672758000206,
+        1674154800203,
+        1675782000485,
+        1676401200533,
+        1678802400117,
+        1678903200116,
+        1679943600155,
+        1680793200099,
+        1682006400151,
+        1683122400133,
+        1683745200177,
+        1684166547186,
+        1686078000247,
+        1687280401082,
+        1687366800409,
+        1688659201016,
+        1689962400143,
+        1690912800290,
+        1691589600124,
+        1692630000212,
+        1693926000179,
+        1694199600059,
+        1695405600111,
+        1696006800163,
+        1696345200258,
+        1697468400317,
+        1698760800091,
+        1701104400248,
+        1702321207952,
+        1702922401101,
+        1704906000296,
+        1705417200287,
+        1706281200216,
+        1708538400937,
+        1709132400254,
+        1710169200093,
+        1712757600137,
+        1715367600763,
+        1716480000363,
+        1716991200160,
+        1717772400245,
+        1718114400050,
+        1720792800234,
+        1724086800769,
+        1725044400219,
+        1726675200244,
+        1728673200388,
+        1729098000204
+      ],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": 1.94,
+        "worst_dd_pct": 6.96,
+        "worst_calmar": 0.28,
+        "min_trades_per_yr": 21.7,
+        "avg_trades_per_yr": 23.9,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=1.94%<4.00%",
+          "min_era_ann=-0.79%<2.50%",
+          "min_calmar=0.00<0.80",
+          "min_pf=0.94<1.12",
+          "min_tr=23<30",
+          "stress_13x_neg"
+        ]
+      }
+    },
+    {
+      "candidate_id": "AAPL_MS_09_M120_0000",
+      "symbol": "AAPL",
+      "family": "MS_09",
+      "family_name": "TICK_JUMP_ASYMMETRY_PULLBACK",
+      "tf": 120,
+      "params": {
+        "sm_p": 4,
+        "ja_z": -0.15,
+        "r_th": 44.0,
+        "exit_mode": "chandelier_22",
+        "sl_m": 1.6,
+        "tp_m": 4.0,
+        "max_hold": 36,
+        "roll_flat": -1,
+        "atr_max": 1.8,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 3.06,
+      "diag_score": 2.32,
+      "disc_viability": {
+        "comb_ann_return_pct": 4.01,
+        "worst_dd_pct": 6.2,
+        "worst_calmar": 0.65,
+        "min_trades_per_yr": 14.6,
+        "avg_trades_per_yr": 17.8,
+        "stress_both_pos": true
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 39,
+        "trades_per_yr": 20.9,
+        "wr": 41.0,
+        "pf": 1.46,
+        "net": 4118.8,
+        "ann_pips": 2208.0,
+        "max_dd": 2373.3,
+        "t": 0.99,
+        "ex3": 533.5,
+        "ann_return_pct": 4.42,
+        "total_return_pct": 8.24,
+        "max_dd_pct": 4.75,
+        "calmar": 0.93,
+        "avg_lot": 0.429,
+        "max_lot_used": 0.96
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 56,
+        "trades_per_yr": 14.6,
+        "wr": 39.3,
+        "pf": 1.58,
+        "net": 7323.8,
+        "ann_pips": 1904.2,
+        "max_dd": 3101.2,
+        "t": 1.41,
+        "ex3": 3738.5,
+        "ann_return_pct": 3.81,
+        "total_return_pct": 14.65,
+        "max_dd_pct": 6.2,
+        "calmar": 0.61,
+        "avg_lot": 0.349,
+        "max_lot_used": 0.46
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 95,
+        "trades_per_yr": 16.6,
+        "wr": 40.0,
+        "pf": 1.53,
+        "net": 11442.6,
+        "ann_pips": 2003.4,
+        "max_dd": 3101.2,
+        "t": 1.73,
+        "ex3": 7857.3,
+        "ann_return_pct": 4.01,
+        "total_return_pct": 22.89,
+        "max_dd_pct": 6.2,
+        "calmar": 0.65,
+        "avg_lot": 0.382,
+        "max_lot_used": 0.96
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 8,
+        "tested_signals": 3,
+        "violations": 0
+      },
+      "holdout_era_a": {
+        "years": 1.0577,
+        "trades": 19,
+        "trades_per_yr": 18.0,
+        "wr": 52.6,
+        "pf": 2.28,
+        "net": 4438.6,
+        "ann_pips": 4196.5,
+        "max_dd": 1080.4,
+        "t": 1.41,
+        "ex3": 848.2,
+        "ann_return_pct": 8.39,
+        "total_return_pct": 8.88,
+        "max_dd_pct": 2.16,
+        "calmar": 3.88,
+        "avg_lot": 0.374,
+        "max_lot_used": 0.51
+      },
+      "holdout_era_a_stress": {
+        "years": 1.0577,
+        "trades": 19,
+        "trades_per_yr": 18.0,
+        "wr": 52.6,
+        "pf": 2.29,
+        "net": 4456.3,
+        "ann_pips": 4213.2,
+        "max_dd": 1085.1,
+        "t": 1.42,
+        "ex3": 868.3,
+        "ann_return_pct": 8.43,
+        "total_return_pct": 8.91,
+        "max_dd_pct": 2.17,
+        "calmar": 3.88,
+        "avg_lot": 0.374,
+        "max_lot_used": 0.51
+      },
+      "holdout_era_a_ts": [
+        1515520801181,
+        1516644001021,
+        1520013600357,
+        1521129600115,
+        1522173600378,
+        1526479200331,
+        1527098402049,
+        1527703200161,
+        1528480801157,
+        1530122400531,
+        1530288000132,
+        1531843202063,
+        1532368800962,
+        1534356000474,
+        1534953600884,
+        1536328800383,
+        1538056801044,
+        1543593600052,
+        1544724000331
+      ],
+      "holdout_era_b": {
+        "years": 1.9231,
+        "trades": 48,
+        "trades_per_yr": 25.0,
+        "wr": 47.9,
+        "pf": 2.48,
+        "net": 13651.0,
+        "ann_pips": 7098.5,
+        "max_dd": 1234.8,
+        "t": 2.73,
+        "ex3": 10048.9,
+        "ann_return_pct": 14.2,
+        "total_return_pct": 27.3,
+        "max_dd_pct": 2.47,
+        "calmar": 5.75,
+        "avg_lot": 0.35,
+        "max_lot_used": 0.42
+      },
+      "holdout_era_b_stress": {
+        "years": 1.9231,
+        "trades": 48,
+        "trades_per_yr": 25.0,
+        "wr": 47.9,
+        "pf": 2.46,
+        "net": 13552.6,
+        "ann_pips": 7047.4,
+        "max_dd": 1251.1,
+        "t": 2.71,
+        "ex3": 9955.7,
+        "ann_return_pct": 14.09,
+        "total_return_pct": 27.11,
+        "max_dd_pct": 2.5,
+        "calmar": 5.64,
+        "avg_lot": 0.35,
+        "max_lot_used": 0.42
+      },
+      "holdout_era_b_ts": [
+        1670954400183,
+        1671724800136,
+        1674669600163,
+        1678716000185,
+        1679580000174,
+        1680796800104,
+        1681236000477,
+        1682359200313,
+        1683223200066,
+        1683295200050,
+        1684339200203,
+        1684771202205,
+        1684936800097,
+        1686146400251,
+        1686240000108,
+        1687370400068,
+        1688659201016,
+        1690293600269,
+        1690552800100,
+        1692108000056,
+        1692633600181,
+        1695218400111,
+        1697558400354,
+        1698760800091,
+        1701108000183,
+        1701712800169,
+        1704909600193,
+        1704988800183,
+        1705600800171,
+        1707328800461,
+        1708704000129,
+        1710172800116,
+        1712253600446,
+        1714060800062,
+        1716566402157,
+        1717178400497,
+        1717776000106,
+        1718114400050,
+        1718985600193,
+        1719237600075,
+        1719842400491,
+        1720792800234,
+        1724421600163,
+        1724695201422,
+        1726236000262,
+        1727884800531,
+        1728914400105,
+        1729612801528
+      ],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": 12.14,
+        "worst_dd_pct": 2.47,
+        "worst_calmar": 4.91,
+        "min_trades_per_yr": 18.0,
+        "avg_trades_per_yr": 21.5,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "min_tr=19<30"
+        ]
+      }
+    },
+    {
+      "candidate_id": "AAPL_MS_HYB_NT_3X_MS_09M60_MS_09M120_TA_03M120",
+      "symbol": "AAPL",
+      "family": "MS_HYB_NT",
+      "family_name": "HYBRID_MICRO_CLASSIC_COMPOSITE",
+      "tf": 15,
+      "enable_trail": false,
+      "components": [
+        {
+          "candidate_id": "AAPL_MS_09_M60_0014",
+          "family": "MS_09",
+          "tf": 60,
+          "params": {
+            "sm_p": 4,
+            "ja_z": 0.35,
+            "r_th": 44.0,
+            "exit_mode": "tp_time",
+            "sl_m": 1.9,
+            "tp_m": 4.6,
+            "max_hold": 48,
+            "roll_flat": -1,
+            "atr_max": 1.8,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 75.0
+          }
+        },
+        {
+          "candidate_id": "AAPL_MS_09_M120_0000",
+          "family": "MS_09",
+          "tf": 120,
+          "params": {
+            "sm_p": 4,
+            "ja_z": -0.15,
+            "r_th": 44.0,
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.6,
+            "tp_m": 4.0,
+            "max_hold": 36,
+            "roll_flat": -1,
+            "atr_max": 1.8,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 75.0
+          }
+        },
+        {
+          "candidate_id": "AAPL_TA_03_M120_0588",
+          "family": "TA_03",
+          "tf": 120,
+          "params": {
+            "don_p": 18,
+            "er_min": 0.15,
+            "body_ratio": 0.4,
+            "atr_max": 1.4,
+            "h4_mode": "h4_guard",
+            "sess": "all_clean",
+            "exit_mode": "tp_time",
+            "sl_m": 1.2,
+            "tp_m": 2.4,
+            "max_hold": 14,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 75.0
+          }
+        }
+      ],
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "STRICT_DISC",
+      "disc_score": 11.62,
+      "diag_score": 6.83,
+      "disc_viability": {
+        "comb_ann_return_pct": 10.48,
+        "worst_dd_pct": 13.23,
+        "worst_calmar": 0.79,
+        "min_trades_per_yr": 60.1,
+        "avg_trades_per_yr": 61.2,
+        "stress_both_pos": true
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 116,
+        "trades_per_yr": 62.2,
+        "wr": 53.4,
+        "pf": 1.59,
+        "net": 11694.6,
+        "ann_pips": 6269.3,
+        "max_dd": 3108.7,
+        "t": 1.95,
+        "ex3": 8109.3,
+        "ann_return_pct": 12.54,
+        "total_return_pct": 23.39,
+        "max_dd_pct": 6.22,
+        "calmar": 2.02,
+        "avg_lot": 0.5,
+        "max_lot_used": 1.33
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 231,
+        "trades_per_yr": 60.1,
+        "wr": 44.2,
+        "pf": 1.41,
+        "net": 18246.7,
+        "ann_pips": 4744.1,
+        "max_dd": 6614.1,
+        "t": 2.15,
+        "ex3": 14661.4,
+        "ann_return_pct": 9.49,
+        "total_return_pct": 36.49,
+        "max_dd_pct": 13.23,
+        "calmar": 0.72,
+        "avg_lot": 0.372,
+        "max_lot_used": 0.72
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 347,
+        "trades_per_yr": 60.8,
+        "wr": 47.3,
+        "pf": 1.47,
+        "net": 29941.3,
+        "ann_pips": 5242.2,
+        "max_dd": 6614.1,
+        "t": 2.89,
+        "ex3": 26356.0,
+        "ann_return_pct": 10.48,
+        "total_return_pct": 59.88,
+        "max_dd_pct": 13.23,
+        "calmar": 0.79,
+        "avg_lot": 0.415,
+        "max_lot_used": 1.33
+      },
+      "code_str": "#!/usr/bin/env python3\n\"\"\"Standalone Causal Microstructure Composite Strategy: AAPL_MS_HYB_NT_3X_MS_09M60_MS_09M120_TA_03M120 (AAPL)\"\"\"\nfrom __future__ import annotations\n\nfrom ta_edge_sop.four_frontiers.dukascopy_macro_miner import register_macro_miner_specs\nregister_macro_miner_specs()\n\nfrom typing import Any, Dict, List, Optional, Tuple\nimport numpy as np\n\nfrom tick_engine.core.config import PIP_SIZES, PIP_VALUES_USD\nfrom ta_edge_sop.four_frontiers.plan2_tick_microstructure import (\n    _map_bar_signals_to_ticks,\n    build_live_micro_context,\n    compute_ms_composite_m15_signals,\n)\n\nCOMPONENTS: List[Dict[str, Any]] = [{'family': 'MS_09', 'tf': 60, 'params': {'sm_p': 4, 'ja_z': 0.35, 'r_th': 44.0, 'exit_mode': 'tp_time', 'sl_m': 1.9, 'tp_m': 4.6, 'max_hold': 48, 'roll_flat': -1, 'atr_max': 1.8, 'sizing_mode': 'atr_norm', 'target_risk_usd': 75.0}}, {'family': 'MS_09', 'tf': 120, 'params': {'sm_p': 4, 'ja_z': -0.15, 'r_th': 44.0, 'exit_mode': 'chandelier_22', 'sl_m': 1.6, 'tp_m': 4.0, 'max_hold': 36, 'roll_flat': -1, 'atr_max': 1.8, 'sizing_mode': 'atr_norm', 'target_risk_usd': 75.0}}, {'family': 'TA_03', 'tf': 120, 'params': {'don_p': 18, 'er_min': 0.15, 'body_ratio': 0.4, 'atr_max': 1.4, 'h4_mode': 'h4_guard', 'sess': 'all_clean', 'exit_mode': 'tp_time', 'sl_m': 1.2, 'tp_m': 2.4, 'max_hold': 14, 'sizing_mode': 'atr_norm', 'target_risk_usd': 75.0}}]\n\n\nclass CompositeMicrostructure10YrStrategy:\n    name = \"AAPL_MS_HYB_NT_3X_MS_09M60_MS_09M120_TA_03M120\"\n    tf_min = 15\n    max_spread = 15.0\n    sizing_mode = \"atr_norm\"\n    target_risk_usd = 75.0\n    min_lot = 0.04\n    max_lot = 2.0\n\n    def __init__(self, symbol: str = \"AAPL\", asset: Optional[str] = None, pip_size: Optional[float] = None, **kwargs):\n        self.symbol = (asset or symbol or \"AAPL\").upper()\n        self.pip_size = float(pip_size if pip_size is not None else PIP_SIZES.get(self.symbol, 0.0001))\n\n    def compute_lots(self, sl_pips: float) -> float:\n        pv = float(PIP_VALUES_USD.get(self.symbol, 10.0))\n        return float(np.round(np.clip(self.target_risk_usd / (max(float(sl_pips), 5.0) * pv), self.min_lot, self.max_lot), 2))\n\n    def generate_signals(self, ticks: np.ndarray) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:\n        n_ticks = len(ticks)\n        if n_ticks == 0:\n            return (\n                np.zeros(0, dtype=np.int8),\n                np.zeros(0, dtype=np.float64),\n                np.zeros(0, dtype=np.float64),\n            )\n        m15_ctx = build_live_micro_context(ticks, symbol=self.symbol, tf_min=15, pip_size=self.pip_size)\n        if m15_ctx is None or m15_ctx[\"n\"] == 0:\n            return (\n                np.zeros(n_ticks, dtype=np.int8),\n                np.zeros(n_ticks, dtype=np.float64),\n                np.zeros(n_ticks, dtype=np.float64),\n            )\n        bar_sigs, bar_sl, bar_tp = compute_ms_composite_m15_signals(\n            m15_ctx, COMPONENTS, self.max_spread, enable_trail=False\n        )\n        return _map_bar_signals_to_ticks(\n            ticks, m15_ctx[\"cm\"], bar_sigs, bar_sl, bar_tp, self.pip_size, self.max_spread\n        )\n\n\nStrategy = CompositeMicrostructure10YrStrategy\n",
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 37,
+        "tested_signals": 3,
+        "violations": 0
+      },
+      "holdout_era_a": {
+        "years": 1.0577,
+        "trades": 63,
+        "trades_per_yr": 59.6,
+        "wr": 44.4,
+        "pf": 1.45,
+        "net": 5389.1,
+        "ann_pips": 5095.1,
+        "max_dd": 2861.3,
+        "t": 1.18,
+        "ex3": 1538.8,
+        "ann_return_pct": 10.19,
+        "total_return_pct": 10.78,
+        "max_dd_pct": 5.72,
+        "calmar": 1.78,
+        "avg_lot": 0.397,
+        "max_lot_used": 0.71
+      },
+      "holdout_era_a_stress": {
+        "years": 1.0577,
+        "trades": 63,
+        "trades_per_yr": 59.6,
+        "wr": 44.4,
+        "pf": 1.43,
+        "net": 5268.0,
+        "ann_pips": 4980.7,
+        "max_dd": 2909.5,
+        "t": 1.15,
+        "ex3": 1422.3,
+        "ann_return_pct": 9.96,
+        "total_return_pct": 10.54,
+        "max_dd_pct": 5.82,
+        "calmar": 1.71,
+        "avg_lot": 0.397,
+        "max_lot_used": 0.71
+      },
+      "holdout_era_a_ts": [
+        1515517201305,
+        1515610802229,
+        1515772800341,
+        1516212000147,
+        1516384800637,
+        1516644001021,
+        1516896000590,
+        1516989600960,
+        1517241601089,
+        1517511600212,
+        1517594400154,
+        1518199200296,
+        1518796800230,
+        1519660800480,
+        1520013600357,
+        1520949600459,
+        1521126000666,
+        1521655201418,
+        1521820800444,
+        1522173600378,
+        1522944001532,
+        1523901600413,
+        1523973600884,
+        1524232800650,
+        1524506400709,
+        1524585600244,
+        1524758400482,
+        1525114800250,
+        1525284000810,
+        1525442400367,
+        1525701601066,
+        1525968000269,
+        1526479200331,
+        1527868800620,
+        1528398001145,
+        1528477201051,
+        1529942401013,
+        1530118800372,
+        1531238400758,
+        1531749600132,
+        1531839601331,
+        1533740400760,
+        1534435200614,
+        1534514400450,
+        1534867200202,
+        1534953600884,
+        1535652000497,
+        1536328800383,
+        1536854401010,
+        1537891200395,
+        1537970400957,
+        1538056801044,
+        1538575200305,
+        1541692800465,
+        1542038400317,
+        1542211200190,
+        1543242601158,
+        1543503600678,
+        1544724000331,
+        1545328800812,
+        1545415201055,
+        1545834600805,
+        1546873200172
+      ],
+      "holdout_era_a_tr": [
+        [
+          1515594600849,
+          -0.885
+        ],
+        [
+          1515771872993,
+          1.8125
+        ],
+        [
+          1515787200433,
+          0.125
+        ],
+        [
+          1516285936867,
+          1.8253
+        ],
+        [
+          1516631432485,
+          -0.7757
+        ],
+        [
+          1516805185647,
+          -0.7542
+        ],
+        [
+          1516977900271,
+          0.6733
+        ],
+        [
+          1516996800136,
+          -0.4109
+        ],
+        [
+          1517409900061,
+          -0.0437
+        ],
+        [
+          1517593702075,
+          1.7927
+        ],
+        [
+          1517601600024,
+          0.3763
+        ],
+        [
+          1518206400498,
+          -0.3148
+        ],
+        [
+          1518811200163,
+          -0.236
+        ],
+        [
+          1519742700116,
+          0.7085
+        ],
+        [
+          1520948236310,
+          2.3922
+        ],
+        [
+          1520955244043,
+          -0.7603
+        ],
+        [
+          1521466200273,
+          -0.7788
+        ],
+        [
+          1521725400398,
+          1.6102
+        ],
+        [
+          1521827556333,
+          -0.7665
+        ],
+        [
+          1522692192060,
+          2.3919
+        ],
+        [
+          1523021403618,
+          -1.1302
+        ],
+        [
+          1523972700069,
+          0.4588
+        ],
+        [
+          1524059100128,
+          0.4457
+        ],
+        [
+          1524490200606,
+          0.1746
+        ],
+        [
+          1524577500438,
+          -0.4127
+        ],
+        [
+          1524663900047,
+          -0.0099
+        ],
+        [
+          1525096050718,
+          -0.7562
+        ],
+        [
+          1525181483790,
+          -0.7531
+        ],
+        [
+          1525354837682,
+          -0.7599
+        ],
+        [
+          1525699800236,
+          1.3379
+        ],
+        [
+          1525786581158,
+          -0.7596
+        ],
+        [
+          1526046300767,
+          -0.3681
+        ],
+        [
+          1527863400104,
+          0.5797
+        ],
+        [
+          1528119001114,
+          0.9537
+        ],
+        [
+          1528464600889,
+          -1.1022
+        ],
+        [
+          1529070144040,
+          -0.7624
+        ],
+        [
+          1530020505780,
+          -0.757
+        ],
+        [
+          1530302399751,
+          -0.0799
+        ],
+        [
+          1531315800195,
+          -1.2552
+        ],
+        [
+          1531755306752,
+          -0.7666
+        ],
+        [
+          1532548135234,
+          1.7975
+        ],
+        [
+          1534429868343,
+          1.8615
+        ],
+        [
+          1534513500101,
+          0.7146
+        ],
+        [
+          1534771800036,
+          1.4958
+        ],
+        [
+          1534944600026,
+          -0.814
+        ],
+        [
+          1535570396013,
+          2.3236
+        ],
+        [
+          1535653596860,
+          -0.766
+        ],
+        [
+          1536348976587,
+          -0.7565
+        ],
+        [
+          1536862860174,
+          -0.7599
+        ],
+        [
+          1537969500014,
+          -0.0935
+        ],
+        [
+          1537991155845,
+          -0.7531
+        ],
+        [
+          1538574840252,
+          2.3953
+        ],
+        [
+          1538660640691,
+          -0.7531
+        ],
+        [
+          1542033000472,
+          2.9121
+        ],
+        [
+          1542120300371,
+          0.4947
+        ],
+        [
+          1542293100620,
+          0.1989
+        ],
+        [
+          1543415401481,
+          -0.8792
+        ],
+        [
+          1543847400174,
+          -1.5762
+        ],
+        [
+          1545078833455,
+          2.3933
+        ],
+        [
+          1545403500133,
+          0.2166
+        ],
+        [
+          1545422400023,
+          0.4542
+        ],
+        [
+          1545843550497,
+          -0.7534
+        ],
+        [
+          1546957800199,
+          -0.8344
+        ]
+      ],
+      "holdout_era_a_stress_tr": [
+        [
+          1515594600849,
+          -0.8999
+        ],
+        [
+          1515771880941,
+          1.8102
+        ],
+        [
+          1515787200433,
+          0.1129
+        ],
+        [
+          1516285944838,
+          1.8627
+        ],
+        [
+          1516631432264,
+          -0.753
+        ],
+        [
+          1516805183211,
+          -0.7523
+        ],
+        [
+          1516977900271,
+          0.6648
+        ],
+        [
+          1516996800136,
+          -0.4186
+        ],
+        [
+          1517409900061,
+          -0.0515
+        ],
+        [
+          1517593834614,
+          1.7908
+        ],
+        [
+          1517601600024,
+          0.3666
+        ],
+        [
+          1518206400498,
+          -0.3244
+        ],
+        [
+          1518811200163,
+          -0.2419
+        ],
+        [
+          1519742700116,
+          0.7023
+        ],
+        [
+          1520948242081,
+          2.3927
+        ],
+        [
+          1520955240954,
+          -0.7585
+        ],
+        [
+          1521466200273,
+          -0.7886
+        ],
+        [
+          1521725400398,
+          1.5965
+        ],
+        [
+          1521827556282,
+          -0.761
+        ],
+        [
+          1522692193213,
+          2.3976
+        ],
+        [
+          1523021403618,
+          -1.137
+        ],
+        [
+          1523972700069,
+          0.4527
+        ],
+        [
+          1524059100128,
+          0.4386
+        ],
+        [
+          1524490200606,
+          0.1651
+        ],
+        [
+          1524577500438,
+          -0.4189
+        ],
+        [
+          1524663900047,
+          -0.0178
+        ],
+        [
+          1525096038597,
+          -0.7562
+        ],
+        [
+          1525181482521,
+          -0.7558
+        ],
+        [
+          1525354837104,
+          -0.7543
+        ],
+        [
+          1525699800236,
+          1.3284
+        ],
+        [
+          1525786569030,
+          -0.7554
+        ],
+        [
+          1526046300767,
+          -0.3785
+        ],
+        [
+          1527863400104,
+          0.5702
+        ],
+        [
+          1528119001114,
+          0.939
+        ],
+        [
+          1528464600889,
+          -1.1116
+        ],
+        [
+          1529070136852,
+          -0.76
+        ],
+        [
+          1530020502532,
+          -0.7545
+        ],
+        [
+          1530302399751,
+          -0.0868
+        ],
+        [
+          1531315800195,
+          -1.2643
+        ],
+        [
+          1531755083366,
+          -0.7621
+        ],
+        [
+          1532548138770,
+          1.7972
+        ],
+        [
+          1534429877781,
+          1.8607
+        ],
+        [
+          1534513500101,
+          0.7048
+        ],
+        [
+          1534771800036,
+          1.4831
+        ],
+        [
+          1534944600026,
+          -0.8229
+        ],
+        [
+          1535570408753,
+          2.3242
+        ],
+        [
+          1535653585431,
+          -0.7667
+        ],
+        [
+          1536348822299,
+          -0.7535
+        ],
+        [
+          1536862858669,
+          -0.7543
+        ],
+        [
+          1537969500014,
+          -0.102
+        ],
+        [
+          1537991155743,
+          -0.753
+        ],
+        [
+          1538574840998,
+          2.3913
+        ],
+        [
+          1538660640640,
+          -0.7519
+        ],
+        [
+          1542033000472,
+          2.901
+        ],
+        [
+          1542120300371,
+          0.4847
+        ],
+        [
+          1542293100620,
+          0.1899
+        ],
+        [
+          1543415401481,
+          -0.8899
+        ],
+        [
+          1543847400174,
+          -1.5858
+        ],
+        [
+          1545078834145,
+          2.392
+        ],
+        [
+          1545403500133,
+          0.2092
+        ],
+        [
+          1545422400023,
+          0.4464
+        ],
+        [
+          1545843541819,
+          -0.752
+        ],
+        [
+          1546957800199,
+          -0.8448
+        ]
+      ],
+      "holdout_era_b": {
+        "years": 1.9231,
+        "trades": 131,
+        "trades_per_yr": 68.1,
+        "wr": 46.6,
+        "pf": 1.43,
+        "net": 10120.3,
+        "ann_pips": 5262.6,
+        "max_dd": 3972.9,
+        "t": 1.65,
+        "ex3": 6521.8,
+        "ann_return_pct": 10.53,
+        "total_return_pct": 20.24,
+        "max_dd_pct": 7.95,
+        "calmar": 1.32,
+        "avg_lot": 0.383,
+        "max_lot_used": 0.58
+      },
+      "holdout_era_b_stress": {
+        "years": 1.9231,
+        "trades": 130,
+        "trades_per_yr": 67.6,
+        "wr": 45.4,
+        "pf": 1.37,
+        "net": 8864.7,
+        "ann_pips": 4609.6,
+        "max_dd": 4094.5,
+        "t": 1.44,
+        "ex3": 5275.4,
+        "ann_return_pct": 9.22,
+        "total_return_pct": 17.73,
+        "max_dd_pct": 8.19,
+        "calmar": 1.13,
+        "avg_lot": 0.383,
+        "max_lot_used": 0.58
+      },
+      "holdout_era_b_ts": [
+        1670947200089,
+        1670954400183,
+        1671127200224,
+        1671206400178,
+        1671465600163,
+        1671721200104,
+        1672336800594,
+        1674154800203,
+        1674489600141,
+        1674669600163,
+        1675353600158,
+        1675440000142,
+        1675782000485,
+        1676401200533,
+        1677254400106,
+        1677859200580,
+        1678118400220,
+        1678716000185,
+        1679335200170,
+        1679421600179,
+        1679493600308,
+        1679580000174,
+        1680184800104,
+        1680278400515,
+        1680530400119,
+        1680793200099,
+        1681236000477,
+        1681826402457,
+        1681920000156,
+        1682006400151,
+        1682359200313,
+        1683122400133,
+        1683223200066,
+        1683295200050,
+        1684339200203,
+        1684504800373,
+        1684771202205,
+        1684936800097,
+        1686078000247,
+        1687280401082,
+        1687366800409,
+        1687968000147,
+        1688133600100,
+        1688659201016,
+        1689602400054,
+        1689962400143,
+        1691416800277,
+        1691589600124,
+        1692630000212,
+        1693926000179,
+        1694199600059,
+        1695225600167,
+        1695830400208,
+        1696006800163,
+        1696345200258,
+        1696874400196,
+        1696953601411,
+        1697119200127,
+        1697468400317,
+        1697551200269,
+        1697558400354,
+        1697817600298,
+        1698336000254,
+        1698760800091,
+        1699286400244,
+        1699372800532,
+        1699552800168,
+        1699639200160,
+        1699977600490,
+        1700064000616,
+        1700496000149,
+        1701104400248,
+        1701712800169,
+        1701792000217,
+        1701964800132,
+        1702321207952,
+        1702569600203,
+        1702922401101,
+        1703692800335,
+        1704211200594,
+        1704906000296,
+        1704988800183,
+        1705600800171,
+        1705687200793,
+        1706281200216,
+        1706716800463,
+        1707321600197,
+        1707408000218,
+        1708012800299,
+        1708444800188,
+        1708538400937,
+        1708704000129,
+        1709308800056,
+        1709568000077,
+        1709740800251,
+        1710169200093,
+        1712253600446,
+        1713463200283,
+        1713535200189,
+        1714060800062,
+        1714399200502,
+        1715367600763,
+        1716300000119,
+        1716480000363,
+        1716566402157,
+        1717772400245,
+        1718114400050,
+        1718985600193,
+        1719237600075,
+        1719842400491,
+        1719936000164,
+        1720015200050,
+        1720188000190,
+        1720620001079,
+        1720792800234,
+        1723471200118,
+        1723557600280,
+        1723651200168,
+        1723824000172,
+        1724086800769,
+        1724940000126,
+        1725044400219,
+        1726236000262,
+        1726675200244,
+        1726754400181,
+        1727884800531,
+        1728673200388,
+        1729000800147,
+        1729098000204,
+        1730390400280,
+        1730469600218
+      ],
+      "holdout_era_b_tr": [
+        [
+          1670950606900,
+          -0.7538
+        ],
+        [
+          1671120873541,
+          2.3946
+        ],
+        [
+          1671201900039,
+          0.3614
+        ],
+        [
+          1671220800331,
+          0.2564
+        ],
+        [
+          1671547500102,
+          0.4498
+        ],
+        [
+          1672245161782,
+          2.1842
+        ],
+        [
+          1673276370533,
+          -0.7538
+        ],
+        [
+          1674487506436,
+          1.8281
+        ],
+        [
+          1674571500038,
+          0.2317
+        ],
+        [
+          1674850268874,
+          2.2583
+        ],
+        [
+          1675434600253,
+          -0.7708
+        ],
+        [
+          1675454400096,
+          -0.393
+        ],
+        [
+          1676039400415,
+          -0.985
+        ],
+        [
+          1676658504870,
+          -0.7538
+        ],
+        [
+          1677268800078,
+          -0.1621
+        ],
+        [
+          1677873600038,
+          0.4604
+        ],
+        [
+          1678199521160,
+          -0.7554
+        ],
+        [
+          1679332512914,
+          2.177
+        ],
+        [
+          1679406300060,
+          0.0571
+        ],
+        [
+          1679492700036,
+          0.4451
+        ],
+        [
+          1679515196094,
+          -0.7672
+        ],
+        [
+          1680010568398,
+          -0.7568
+        ],
+        [
+          1680270300019,
+          0.3066
+        ],
+        [
+          1680528600048,
+          0.4862
+        ],
+        [
+          1680615900038,
+          0.0897
+        ],
+        [
+          1681133400050,
+          -0.7897
+        ],
+        [
+          1681825794071,
+          1.8806
+        ],
+        [
+          1681911900247,
+          -0.3501
+        ],
+        [
+          1681997400007,
+          -0.8141
+        ],
+        [
+          1682018887382,
+          -0.7559
+        ],
+        [
+          1682515800007,
+          -0.8416
+        ],
+        [
+          1683141095151,
+          -0.7515
+        ],
+        [
+          1683293807544,
+          2.2277
+        ],
+        [
+          1684331436799,
+          -0.7538
+        ],
+        [
+          1684503000016,
+          2.0097
+        ],
+        [
+          1684762200049,
+          -1.103
+        ],
+        [
+          1684859684047,
+          -0.7632
+        ],
+        [
+          1685131139908,
+          1.4157
+        ],
+        [
+          1686855042718,
+          2.279
+        ],
+        [
+          1687355840361,
+          -0.7491
+        ],
+        [
+          1687962977528,
+          1.8008
+        ],
+        [
+          1688046300086,
+          -0.0326
+        ],
+        [
+          1688391000384,
+          0.5518
+        ],
+        [
+          1688996706947,
+          -0.7547
+        ],
+        [
+          1689687900154,
+          0.2452
+        ],
+        [
+          1690984800009,
+          0.2832
+        ],
+        [
+          1691502300027,
+          -0.0836
+        ],
+        [
+          1692365401117,
+          2.228
+        ],
+        [
+          1692711000478,
+          -1.09
+        ],
+        [
+          1694007712665,
+          -0.763
+        ],
+        [
+          1695222000082,
+          0.2496
+        ],
+        [
+          1695823326184,
+          2.1604
+        ],
+        [
+          1695908700070,
+          0.7928
+        ],
+        [
+          1696255241183,
+          -0.7538
+        ],
+        [
+          1696447076835,
+          -0.7541
+        ],
+        [
+          1696945500104,
+          -0.2038
+        ],
+        [
+          1697031900039,
+          -0.5139
+        ],
+        [
+          1697134312275,
+          -0.76
+        ],
+        [
+          1697549400497,
+          -0.7844
+        ],
+        [
+          1697556662174,
+          -0.7541
+        ],
+        [
+          1697635800544,
+          -0.7776
+        ],
+        [
+          1698067800650,
+          0.9439
+        ],
+        [
+          1698414300402,
+          -0.3839
+        ],
+        [
+          1698774170508,
+          -0.7538
+        ],
+        [
+          1699368300558,
+          0.3269
+        ],
+        [
+          1699454700040,
+          0.5977
+        ],
+        [
+          1699557502763,
+          -0.7548
+        ],
+        [
+          1699646401161,
+          0.1251
+        ],
+        [
+          1700059500048,
+          0.5607
+        ],
+        [
+          1700145900022,
+          0.6547
+        ],
+        [
+          1700577900093,
+          -0.203
+        ],
+        [
+          1701358785592,
+          -0.7681
+        ],
+        [
+          1701788545269,
+          1.8704
+        ],
+        [
+          1701873900076,
+          -0.4158
+        ],
+        [
+          1702046700177,
+          -0.2055
+        ],
+        [
+          1702495327043,
+          1.8261
+        ],
+        [
+          1702576817776,
+          -0.7661
+        ],
+        [
+          1703182746358,
+          -0.755
+        ],
+        [
+          1703700399642,
+          -0.7581
+        ],
+        [
+          1704293100063,
+          0.4227
+        ],
+        [
+          1704917043913,
+          -0.7628
+        ],
+        [
+          1705588468623,
+          -0.7534
+        ],
+        [
+          1705679295497,
+          -0.7636
+        ],
+        [
+          1705694400040,
+          0.3822
+        ],
+        [
+          1706291291729,
+          -0.7584
+        ],
+        [
+          1706798700071,
+          0.0092
+        ],
+        [
+          1707403500239,
+          -0.2542
+        ],
+        [
+          1708009205413,
+          2.1294
+        ],
+        [
+          1708030472443,
+          -0.7687
+        ],
+        [
+          1708525913958,
+          -0.7463
+        ],
+        [
+          1708612200186,
+          -0.8806
+        ],
+        [
+          1709307243297,
+          1.9016
+        ],
+        [
+          1709320623826,
+          -0.7688
+        ],
+        [
+          1709649001169,
+          1.5059
+        ],
+        [
+          1709822700045,
+          0.3008
+        ],
+        [
+          1710768600593,
+          -1.0802
+        ],
+        [
+          1712857072739,
+          -0.7618
+        ],
+        [
+          1713534300204,
+          0.2675
+        ],
+        [
+          1713792600730,
+          -0.0901
+        ],
+        [
+          1714140616549,
+          -0.7541
+        ],
+        [
+          1714420463061,
+          -0.7615
+        ],
+        [
+          1715371199975,
+          0.0189
+        ],
+        [
+          1716385500075,
+          -0.0484
+        ],
+        [
+          1716485880830,
+          -0.7709
+        ],
+        [
+          1717594200667,
+          1.8626
+        ],
+        [
+          1718041123081,
+          -0.7706
+        ],
+        [
+          1718134995099,
+          2.3912
+        ],
+        [
+          1718999681509,
+          -0.7606
+        ],
+        [
+          1719581400798,
+          2.4014
+        ],
+        [
+          1719932993425,
+          2.3912
+        ],
+        [
+          1720014300084,
+          0.3818
+        ],
+        [
+          1720187100049,
+          0.7283
+        ],
+        [
+          1720445400639,
+          1.0078
+        ],
+        [
+          1720705500048,
+          0.2866
+        ],
+        [
+          1721223748716,
+          -0.7541
+        ],
+        [
+          1723556700349,
+          1.1366
+        ],
+        [
+          1723643100096,
+          0.069
+        ],
+        [
+          1723653854548,
+          -0.7538
+        ],
+        [
+          1724074200652,
+          -0.1078
+        ],
+        [
+          1724873400064,
+          1.0207
+        ],
+        [
+          1724961292007,
+          -0.7643
+        ],
+        [
+          1725371041032,
+          -0.7572
+        ],
+        [
+          1726493532372,
+          2.4011
+        ],
+        [
+          1726682408287,
+          -0.7602
+        ],
+        [
+          1726839900087,
+          0.7759
+        ],
+        [
+          1727965817210,
+          -0.7538
+        ],
+        [
+          1728999286891,
+          1.8281
+        ],
+        [
+          1729011413950,
+          -0.7609
+        ],
+        [
+          1729705856715,
+          -0.7538
+        ],
+        [
+          1730467800413,
+          2.0682
+        ],
+        [
+          1730491199892,
+          0.27
+        ]
+      ],
+      "holdout_era_b_stress_tr": [
+        [
+          1670950346173,
+          -0.7571
+        ],
+        [
+          1671120963618,
+          2.3928
+        ],
+        [
+          1671201900039,
+          0.3532
+        ],
+        [
+          1671220800331,
+          0.2513
+        ],
+        [
+          1671547500102,
+          0.4437
+        ],
+        [
+          1672245161782,
+          2.1791
+        ],
+        [
+          1673276359696,
+          -0.756
+        ],
+        [
+          1674487512894,
+          1.8257
+        ],
+        [
+          1674571500038,
+          0.2241
+        ],
+        [
+          1674850272876,
+          2.2588
+        ],
+        [
+          1675434600253,
+          -0.781
+        ],
+        [
+          1675454400096,
+          -0.3991
+        ],
+        [
+          1676039400415,
+          -0.9927
+        ],
+        [
+          1676658476812,
+          -0.7531
+        ],
+        [
+          1677268800078,
+          -0.1683
+        ],
+        [
+          1677873600038,
+          0.453
+        ],
+        [
+          1678199521160,
+          -0.7619
+        ],
+        [
+          1679332513065,
+          2.1772
+        ],
+        [
+          1679406300060,
+          0.0512
+        ],
+        [
+          1679492700036,
+          0.4384
+        ],
+        [
+          1679515195943,
+          -0.7632
+        ],
+        [
+          1680010549796,
+          -0.7532
+        ],
+        [
+          1680270300019,
+          0.2982
+        ],
+        [
+          1680528600048,
+          0.474
+        ],
+        [
+          1680615900038,
+          0.0771
+        ],
+        [
+          1681133400050,
+          -0.7982
+        ],
+        [
+          1681825795158,
+          1.8813
+        ],
+        [
+          1681911900247,
+          -0.3577
+        ],
+        [
+          1681997400007,
+          -0.8248
+        ],
+        [
+          1682018803425,
+          -0.754
+        ],
+        [
+          1682515800007,
+          -0.8587
+        ],
+        [
+          1683141086400,
+          -0.7542
+        ],
+        [
+          1683293812565,
+          2.2292
+        ],
+        [
+          1684331436799,
+          -0.7604
+        ],
+        [
+          1684503000016,
+          1.9962
+        ],
+        [
+          1684762200049,
+          -1.1277
+        ],
+        [
+          1684859683839,
+          -0.7658
+        ],
+        [
+          1685131139908,
+          1.4089
+        ],
+        [
+          1686855049778,
+          2.2802
+        ],
+        [
+          1687355838139,
+          -0.7488
+        ],
+        [
+          1687963047962,
+          1.7986
+        ],
+        [
+          1688046300086,
+          -0.0408
+        ],
+        [
+          1688391000384,
+          0.5371
+        ],
+        [
+          1688996672997,
+          -0.7533
+        ],
+        [
+          1689687900154,
+          0.2369
+        ],
+        [
+          1690984800009,
+          0.2771
+        ],
+        [
+          1691502300027,
+          -0.0897
+        ],
+        [
+          1692365401117,
+          2.2208
+        ],
+        [
+          1692711000478,
+          -1.1022
+        ],
+        [
+          1694007712564,
+          -0.7624
+        ],
+        [
+          1695222000082,
+          0.2445
+        ],
+        [
+          1695823338282,
+          2.1587
+        ],
+        [
+          1695908700070,
+          0.786
+        ],
+        [
+          1696255241183,
+          -0.7615
+        ],
+        [
+          1696447075463,
+          -0.7565
+        ],
+        [
+          1696945500104,
+          -0.21
+        ],
+        [
+          1697031900039,
+          -0.522
+        ],
+        [
+          1697134307098,
+          -0.7597
+        ],
+        [
+          1697549400497,
+          -0.7982
+        ],
+        [
+          1697556660732,
+          -0.7529
+        ],
+        [
+          1697635800544,
+          -0.7878
+        ],
+        [
+          1698067800650,
+          0.9303
+        ],
+        [
+          1698414300402,
+          -0.3898
+        ],
+        [
+          1698774169205,
+          -0.7531
+        ],
+        [
+          1699368300558,
+          0.3212
+        ],
+        [
+          1699454700040,
+          0.5914
+        ],
+        [
+          1699557410807,
+          -0.7538
+        ],
+        [
+          1699646401161,
+          0.1173
+        ],
+        [
+          1700059500048,
+          0.5529
+        ],
+        [
+          1700145900022,
+          0.6469
+        ],
+        [
+          1700577900093,
+          -0.2108
+        ],
+        [
+          1701358322918,
+          -0.7621
+        ],
+        [
+          1701788550818,
+          1.871
+        ],
+        [
+          1701873900076,
+          -0.4229
+        ],
+        [
+          1702046700177,
+          -0.2128
+        ],
+        [
+          1702495339418,
+          1.8277
+        ],
+        [
+          1702573451863,
+          -0.7608
+        ],
+        [
+          1703182745554,
+          -0.7502
+        ],
+        [
+          1703700387353,
+          -0.757
+        ],
+        [
+          1704293100063,
+          0.4156
+        ],
+        [
+          1704917025123,
+          -0.7647
+        ],
+        [
+          1705588440851,
+          -0.7527
+        ],
+        [
+          1705679295497,
+          -0.7692
+        ],
+        [
+          1705694400040,
+          0.3761
+        ],
+        [
+          1706291251148,
+          -0.7569
+        ],
+        [
+          1706798700071,
+          0.0003
+        ],
+        [
+          1707403500239,
+          -0.2595
+        ],
+        [
+          1708009206116,
+          2.1301
+        ],
+        [
+          1708030472443,
+          -0.7832
+        ],
+        [
+          1708525913758,
+          -0.7504
+        ],
+        [
+          1708612200186,
+          -0.8963
+        ],
+        [
+          1709307290594,
+          1.8992
+        ],
+        [
+          1709320623826,
+          -0.7755
+        ],
+        [
+          1709649001169,
+          1.4934
+        ],
+        [
+          1709822700045,
+          0.2947
+        ],
+        [
+          1710768600593,
+          -1.0868
+        ],
+        [
+          1712857072739,
+          -0.7693
+        ],
+        [
+          1713534300204,
+          0.2603
+        ],
+        [
+          1713792600730,
+          -0.1055
+        ],
+        [
+          1714138863137,
+          -0.7565
+        ],
+        [
+          1714420456448,
+          -0.7535
+        ],
+        [
+          1715371199975,
+          0.0106
+        ],
+        [
+          1716385500075,
+          -0.0602
+        ],
+        [
+          1716485880474,
+          -0.7656
+        ],
+        [
+          1717594200825,
+          1.8552
+        ],
+        [
+          1718041122279,
+          -0.7632
+        ],
+        [
+          1718135060235,
+          2.3903
+        ],
+        [
+          1718999655017,
+          -0.7557
+        ],
+        [
+          1719581400798,
+          2.3937
+        ],
+        [
+          1720013411231,
+          2.3917
+        ],
+        [
+          1720016731717,
+          -0.7532
+        ],
+        [
+          1720445400639,
+          0.9884
+        ],
+        [
+          1720705500048,
+          0.2779
+        ],
+        [
+          1721223000248,
+          -0.759
+        ],
+        [
+          1723556700349,
+          1.1279
+        ],
+        [
+          1723643100096,
+          0.0573
+        ],
+        [
+          1723653847062,
+          -0.7518
+        ],
+        [
+          1724074200652,
+          -0.1201
+        ],
+        [
+          1724873400064,
+          1.0134
+        ],
+        [
+          1724961291099,
+          -0.7522
+        ],
+        [
+          1725370987748,
+          -0.7518
+        ],
+        [
+          1726493533075,
+          2.3921
+        ],
+        [
+          1726682407573,
+          -0.7524
+        ],
+        [
+          1726839900087,
+          0.7686
+        ],
+        [
+          1727965804124,
+          -0.7546
+        ],
+        [
+          1728999286891,
+          1.8201
+        ],
+        [
+          1729011413950,
+          -0.7682
+        ],
+        [
+          1729705856715,
+          -0.7599
+        ],
+        [
+          1730467800413,
+          2.0605
+        ],
+        [
+          1730491199892,
+          0.2542
+        ]
+      ],
+      "holdout_tier": "STRICT_DEPLOYABLE",
+      "holdout_viability": {
+        "comb_ann_return_pct": 10.41,
+        "worst_dd_pct": 7.95,
+        "worst_calmar": 1.31,
+        "min_trades_per_yr": 59.6,
+        "avg_trades_per_yr": 63.8,
+        "stress_both_pos": true
+      }
+    },
+    {
+      "candidate_id": "AAPL_MS_HYB_NT_2X_MS_09M120_QX_01M60",
+      "symbol": "AAPL",
+      "family": "MS_HYB_NT",
+      "family_name": "HYBRID_MICRO_CLASSIC_COMPOSITE",
+      "tf": 15,
+      "enable_trail": false,
+      "components": [
+        {
+          "candidate_id": "AAPL_MS_09_M120_0000",
+          "family": "MS_09",
+          "tf": 120,
+          "params": {
+            "sm_p": 4,
+            "ja_z": -0.15,
+            "r_th": 44.0,
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.6,
+            "tp_m": 4.0,
+            "max_hold": 36,
+            "roll_flat": -1,
+            "atr_max": 1.8,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 75.0
+          }
+        },
+        {
+          "candidate_id": "AAPL_QX_01_M60_0005",
+          "family": "QX_01",
+          "tf": 60,
+          "params": {
+            "lb": 12,
+            "drift_th": 1.6,
+            "sess": "lon_ny",
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.6,
+            "tp_m": 3.4,
+            "max_hold": 32,
+            "atr_max": 1.8,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 75.0
+          }
+        }
+      ],
+      "max_spread": 15.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 4.14,
+      "diag_score": 2.73,
+      "disc_viability": {
+        "comb_ann_return_pct": 6.57,
+        "worst_dd_pct": 7.84,
+        "worst_calmar": 0.84,
+        "min_trades_per_yr": 29.1,
+        "avg_trades_per_yr": 29.6,
+        "stress_both_pos": true
+      },
+      "disc_era_a": {
+        "years": 1.8654,
+        "trades": 56,
+        "trades_per_yr": 30.0,
+        "wr": 50.0,
+        "pf": 1.81,
+        "net": 9877.3,
+        "ann_pips": 5295.1,
+        "max_dd": 2097.7,
+        "t": 1.9,
+        "ex3": 6292.0,
+        "ann_return_pct": 10.59,
+        "total_return_pct": 19.75,
+        "max_dd_pct": 4.2,
+        "calmar": 2.52,
+        "avg_lot": 0.501,
+        "max_lot_used": 1.23
+      },
+      "disc_era_b": {
+        "years": 3.8462,
+        "trades": 112,
+        "trades_per_yr": 29.1,
+        "wr": 44.6,
+        "pf": 1.39,
+        "net": 8878.6,
+        "ann_pips": 2308.4,
+        "max_dd": 3920.6,
+        "t": 1.42,
+        "ex3": 5293.3,
+        "ann_return_pct": 4.62,
+        "total_return_pct": 17.76,
+        "max_dd_pct": 7.84,
+        "calmar": 0.59,
+        "avg_lot": 0.352,
+        "max_lot_used": 0.62
+      },
+      "disc_combined": {
+        "years": 5.7115,
+        "trades": 168,
+        "trades_per_yr": 29.4,
+        "wr": 46.4,
+        "pf": 1.54,
+        "net": 18755.9,
+        "ann_pips": 3283.9,
+        "max_dd": 3920.6,
+        "t": 2.31,
+        "ex3": 15170.6,
+        "ann_return_pct": 6.57,
+        "total_return_pct": 37.51,
+        "max_dd_pct": 7.84,
+        "calmar": 0.84,
+        "avg_lot": 0.402,
+        "max_lot_used": 1.23
+      },
+      "code_str": "#!/usr/bin/env python3\n\"\"\"Standalone Causal Microstructure Composite Strategy: AAPL_MS_HYB_NT_2X_MS_09M120_QX_01M60 (AAPL)\"\"\"\nfrom __future__ import annotations\n\nfrom ta_edge_sop.four_frontiers.dukascopy_macro_miner import register_macro_miner_specs\nregister_macro_miner_specs()\n\nfrom typing import Any, Dict, List, Optional, Tuple\nimport numpy as np\n\nfrom tick_engine.core.config import PIP_SIZES, PIP_VALUES_USD\nfrom ta_edge_sop.four_frontiers.plan2_tick_microstructure import (\n    _map_bar_signals_to_ticks,\n    build_live_micro_context,\n    compute_ms_composite_m15_signals,\n)\n\nCOMPONENTS: List[Dict[str, Any]] = [{'family': 'MS_09', 'tf': 120, 'params': {'sm_p': 4, 'ja_z': -0.15, 'r_th': 44.0, 'exit_mode': 'chandelier_22', 'sl_m': 1.6, 'tp_m': 4.0, 'max_hold': 36, 'roll_flat': -1, 'atr_max': 1.8, 'sizing_mode': 'atr_norm', 'target_risk_usd': 75.0}}, {'family': 'QX_01', 'tf': 60, 'params': {'lb': 12, 'drift_th': 1.6, 'sess': 'lon_ny', 'exit_mode': 'be_ratchet', 'sl_m': 1.6, 'tp_m': 3.4, 'max_hold': 32, 'atr_max': 1.8, 'roll_flat': -1, 'sizing_mode': 'atr_norm', 'target_risk_usd': 75.0}}]\n\n\nclass CompositeMicrostructure10YrStrategy:\n    name = \"AAPL_MS_HYB_NT_2X_MS_09M120_QX_01M60\"\n    tf_min = 15\n    max_spread = 15.0\n    sizing_mode = \"atr_norm\"\n    target_risk_usd = 75.0\n    min_lot = 0.04\n    max_lot = 2.0\n\n    def __init__(self, symbol: str = \"AAPL\", asset: Optional[str] = None, pip_size: Optional[float] = None, **kwargs):\n        self.symbol = (asset or symbol or \"AAPL\").upper()\n        self.pip_size = float(pip_size if pip_size is not None else PIP_SIZES.get(self.symbol, 0.0001))\n\n    def compute_lots(self, sl_pips: float) -> float:\n        pv = float(PIP_VALUES_USD.get(self.symbol, 10.0))\n        return float(np.round(np.clip(self.target_risk_usd / (max(float(sl_pips), 5.0) * pv), self.min_lot, self.max_lot), 2))\n\n    def generate_signals(self, ticks: np.ndarray) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:\n        n_ticks = len(ticks)\n        if n_ticks == 0:\n            return (\n                np.zeros(0, dtype=np.int8),\n                np.zeros(0, dtype=np.float64),\n                np.zeros(0, dtype=np.float64),\n            )\n        m15_ctx = build_live_micro_context(ticks, symbol=self.symbol, tf_min=15, pip_size=self.pip_size)\n        if m15_ctx is None or m15_ctx[\"n\"] == 0:\n            return (\n                np.zeros(n_ticks, dtype=np.int8),\n                np.zeros(n_ticks, dtype=np.float64),\n                np.zeros(n_ticks, dtype=np.float64),\n            )\n        bar_sigs, bar_sl, bar_tp = compute_ms_composite_m15_signals(\n            m15_ctx, COMPONENTS, self.max_spread, enable_trail=False\n        )\n        return _map_bar_signals_to_ticks(\n            ticks, m15_ctx[\"cm\"], bar_sigs, bar_sl, bar_tp, self.pip_size, self.max_spread\n        )\n\n\nStrategy = CompositeMicrostructure10YrStrategy\n",
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 18,
+        "tested_signals": 3,
+        "violations": 0
+      },
+      "holdout_era_a": {
+        "years": 1.0577,
+        "trades": 34,
+        "trades_per_yr": 32.1,
+        "wr": 47.1,
+        "pf": 1.74,
+        "net": 5524.5,
+        "ann_pips": 5223.2,
+        "max_dd": 1921.1,
+        "t": 1.28,
+        "ex3": 631.0,
+        "ann_return_pct": 10.45,
+        "total_return_pct": 11.05,
+        "max_dd_pct": 3.84,
+        "calmar": 2.72,
+        "avg_lot": 0.366,
+        "max_lot_used": 0.51
+      },
+      "holdout_era_a_stress": {
+        "years": 1.0577,
+        "trades": 33,
+        "trades_per_yr": 31.2,
+        "wr": 45.5,
+        "pf": 1.71,
+        "net": 5225.9,
+        "ann_pips": 4940.8,
+        "max_dd": 1928.0,
+        "t": 1.22,
+        "ex3": 342.9,
+        "ann_return_pct": 9.88,
+        "total_return_pct": 10.45,
+        "max_dd_pct": 3.86,
+        "calmar": 2.56,
+        "avg_lot": 0.367,
+        "max_lot_used": 0.51
+      },
+      "holdout_era_a_ts": [
+        1515520801181,
+        1516644001021,
+        1516899600094,
+        1517245200693,
+        1517500800909,
+        1520002800234,
+        1520532000263,
+        1521129600115,
+        1522072801151,
+        1522083600578,
+        1522335600611,
+        1524664801348,
+        1524758400482,
+        1525359600621,
+        1525449600662,
+        1526479200331,
+        1528480801157,
+        1530021600217,
+        1530118800372,
+        1530288000132,
+        1531843202063,
+        1532966400866,
+        1533139200553,
+        1534356000474,
+        1534953600884,
+        1536328800383,
+        1537894802869,
+        1538056801044,
+        1541080800815,
+        1541091600395,
+        1543503600678,
+        1543942800832,
+        1544724000331,
+        1546272001848
+      ],
+      "holdout_era_a_tr": [
+        [
+          1515594600849,
+          -0.8746
+        ],
+        [
+          1516805185647,
+          -0.7542
+        ],
+        [
+          1516907410462,
+          -0.7713
+        ],
+        [
+          1517322600596,
+          -1.4421
+        ],
+        [
+          1517583095762,
+          1.5932
+        ],
+        [
+          1520364600014,
+          0.8724
+        ],
+        [
+          1520947801898,
+          1.9805
+        ],
+        [
+          1521466200273,
+          -0.8585
+        ],
+        [
+          1522077341519,
+          -0.7517
+        ],
+        [
+          1522173600154,
+          1.0016
+        ],
+        [
+          1522675800106,
+          -0.8993
+        ],
+        [
+          1524685500198,
+          -0.0052
+        ],
+        [
+          1524842100057,
+          0.751
+        ],
+        [
+          1525367744520,
+          -0.7568
+        ],
+        [
+          1525699800236,
+          -0.8891
+        ],
+        [
+          1527863400104,
+          0.5797
+        ],
+        [
+          1529070255237,
+          -0.7641
+        ],
+        [
+          1530106200029,
+          0.3016
+        ],
+        [
+          1530279153453,
+          -0.7667
+        ],
+        [
+          1530302399751,
+          0.206
+        ],
+        [
+          1532613686530,
+          1.8512
+        ],
+        [
+          1533059100523,
+          0.4392
+        ],
+        [
+          1533217394450,
+          -0.7599
+        ],
+        [
+          1534513313328,
+          1.8698
+        ],
+        [
+          1535570396013,
+          2.3236
+        ],
+        [
+          1536348976587,
+          -0.7565
+        ],
+        [
+          1538055033282,
+          -0.7646
+        ],
+        [
+          1538574840252,
+          2.3953
+        ],
+        [
+          1541088564017,
+          -0.7565
+        ],
+        [
+          1541100697039,
+          -0.7534
+        ],
+        [
+          1543847400174,
+          -1.5762
+        ],
+        [
+          1544106600423,
+          2.9532
+        ],
+        [
+          1545078833455,
+          2.3933
+        ],
+        [
+          1546525800075,
+          4.4384
+        ]
+      ],
+      "holdout_era_a_stress_tr": [
+        [
+          1515594600849,
+          -0.8874
+        ],
+        [
+          1516805183211,
+          -0.7523
+        ],
+        [
+          1516907409943,
+          -0.7653
+        ],
+        [
+          1517322600596,
+          -1.4511
+        ],
+        [
+          1517583095762,
+          1.587
+        ],
+        [
+          1520364600014,
+          0.8646
+        ],
+        [
+          1520947812678,
+          1.978
+        ],
+        [
+          1521215987506,
+          -0.7518
+        ],
+        [
+          1522077338563,
+          -0.7517
+        ],
+        [
+          1522173600154,
+          0.9948
+        ],
+        [
+          1522353599628,
+          -0.7518
+        ],
+        [
+          1524759300066,
+          -0.004
+        ],
+        [
+          1525367743520,
+          -0.7586
+        ],
+        [
+          1525699800236,
+          -0.8997
+        ],
+        [
+          1527863400104,
+          0.5702
+        ],
+        [
+          1529070205511,
+          -0.7605
+        ],
+        [
+          1530106200029,
+          0.2909
+        ],
+        [
+          1530279153048,
+          -0.7671
+        ],
+        [
+          1530302399751,
+          0.1992
+        ],
+        [
+          1532613686833,
+          1.8511
+        ],
+        [
+          1533059100523,
+          0.4296
+        ],
+        [
+          1533217393322,
+          -0.7537
+        ],
+        [
+          1534513313429,
+          1.8696
+        ],
+        [
+          1535570408753,
+          2.3242
+        ],
+        [
+          1536348822299,
+          -0.7535
+        ],
+        [
+          1538055032536,
+          -0.7622
+        ],
+        [
+          1538574840998,
+          2.3913
+        ],
+        [
+          1541088531744,
+          -0.7562
+        ],
+        [
+          1541100696602,
+          -0.7523
+        ],
+        [
+          1543847400174,
+          -1.5858
+        ],
+        [
+          1544106600423,
+          2.9433
+        ],
+        [
+          1545078834145,
+          2.392
+        ],
+        [
+          1546525800075,
+          4.4308
+        ]
+      ],
+      "holdout_era_b": {
+        "years": 1.9231,
+        "trades": 79,
+        "trades_per_yr": 41.1,
+        "wr": 45.6,
+        "pf": 1.49,
+        "net": 9071.9,
+        "ann_pips": 4717.4,
+        "max_dd": 4540.6,
+        "t": 1.5,
+        "ex3": 5469.8,
+        "ann_return_pct": 9.43,
+        "total_return_pct": 18.14,
+        "max_dd_pct": 9.08,
+        "calmar": 1.04,
+        "avg_lot": 0.38,
+        "max_lot_used": 0.67
+      },
+      "holdout_era_b_stress": {
+        "years": 1.9231,
+        "trades": 79,
+        "trades_per_yr": 41.1,
+        "wr": 45.6,
+        "pf": 1.48,
+        "net": 8925.4,
+        "ann_pips": 4641.2,
+        "max_dd": 4627.4,
+        "t": 1.47,
+        "ex3": 5328.5,
+        "ann_return_pct": 9.28,
+        "total_return_pct": 17.85,
+        "max_dd_pct": 9.25,
+        "calmar": 1.0,
+        "avg_lot": 0.38,
+        "max_lot_used": 0.67
+      },
+      "holdout_era_b_ts": [
+        1670954400183,
+        1671724800136,
+        1672934400201,
+        1674666000190,
+        1675180800154,
+        1677772800470,
+        1678716000185,
+        1679580000174,
+        1680019200156,
+        1680796800104,
+        1681236000477,
+        1682359200313,
+        1683212400145,
+        1683295200050,
+        1684339200203,
+        1684771202205,
+        1684936800097,
+        1686146400251,
+        1686240000108,
+        1687370400068,
+        1688659201016,
+        1690293600269,
+        1691074800181,
+        1691161200163,
+        1692108000056,
+        1692633600181,
+        1693497600479,
+        1695218400111,
+        1695999600274,
+        1697558400354,
+        1698246000605,
+        1698678000326,
+        1698940800160,
+        1701104400248,
+        1701712800169,
+        1703696400937,
+        1703862000215,
+        1704214800436,
+        1704909600193,
+        1704988800183,
+        1705600800171,
+        1706281200216,
+        1706547600248,
+        1706634000215,
+        1706720400489,
+        1706799600422,
+        1706889600494,
+        1707328800461,
+        1708704000129,
+        1710172800116,
+        1712250000311,
+        1712757600137,
+        1714053600142,
+        1714147200246,
+        1714402800499,
+        1714489200309,
+        1714572000216,
+        1716566402157,
+        1717776000106,
+        1718114400050,
+        1718985600193,
+        1719237600075,
+        1719842400491,
+        1720792800234,
+        1721919601926,
+        1722441600198,
+        1722607200514,
+        1724421600163,
+        1724695201422,
+        1725469200946,
+        1726236000262,
+        1727449201220,
+        1727715602686,
+        1727881200161,
+        1728914400105,
+        1730304000129,
+        1730394000096,
+        1730469600218,
+        1730480400956
+      ],
+      "holdout_era_b_tr": [
+        [
+          1671120873541,
+          2.3946
+        ],
+        [
+          1672766654141,
+          2.3912
+        ],
+        [
+          1673030294626,
+          -0.7538
+        ],
+        [
+          1674748800087,
+          0.6635
+        ],
+        [
+          1675280018512,
+          -0.7495
+        ],
+        [
+          1677853800751,
+          1.7715
+        ],
+        [
+          1679332512914,
+          2.177
+        ],
+        [
+          1680010568398,
+          -0.7568
+        ],
+        [
+          1680119204128,
+          1.6016
+        ],
+        [
+          1681133400050,
+          -1.0836
+        ],
+        [
+          1681825794071,
+          1.8806
+        ],
+        [
+          1682515800007,
+          -0.8416
+        ],
+        [
+          1683293400893,
+          1.7399
+        ],
+        [
+          1684331436799,
+          -0.7538
+        ],
+        [
+          1684503000016,
+          2.0097
+        ],
+        [
+          1684859684047,
+          -0.7632
+        ],
+        [
+          1685131139908,
+          1.4157
+        ],
+        [
+          1686155230215,
+          -0.7541
+        ],
+        [
+          1686922200159,
+          2.4018
+        ],
+        [
+          1687968963574,
+          1.895
+        ],
+        [
+          1688996835802,
+          -0.7644
+        ],
+        [
+          1691069400356,
+          -0.8626
+        ],
+        [
+          1691155800497,
+          -3.0461
+        ],
+        [
+          1691173560064,
+          -0.7538
+        ],
+        [
+          1692365400491,
+          2.0754
+        ],
+        [
+          1692711000478,
+          -1.039
+        ],
+        [
+          1693575067084,
+          -0.7714
+        ],
+        [
+          1695755798905,
+          2.1736
+        ],
+        [
+          1696254300077,
+          -0.283
+        ],
+        [
+          1697635800544,
+          -0.7776
+        ],
+        [
+          1698327021062,
+          -0.7648
+        ],
+        [
+          1698848592475,
+          -0.7504
+        ],
+        [
+          1699019100003,
+          0.4989
+        ],
+        [
+          1701270900288,
+          0.3143
+        ],
+        [
+          1701788545269,
+          1.8704
+        ],
+        [
+          1703861100157,
+          0.8395
+        ],
+        [
+          1703880900181,
+          0.6378
+        ],
+        [
+          1704221530586,
+          -0.748
+        ],
+        [
+          1704983400421,
+          -0.8014
+        ],
+        [
+          1705588468623,
+          -0.7534
+        ],
+        [
+          1705679295497,
+          -0.7636
+        ],
+        [
+          1706290727212,
+          -0.7506
+        ],
+        [
+          1706627700214,
+          0.034
+        ],
+        [
+          1706711400540,
+          -0.777
+        ],
+        [
+          1706797800525,
+          -0.7942
+        ],
+        [
+          1706884200330,
+          -2.3239
+        ],
+        [
+          1707229800608,
+          0.3883
+        ],
+        [
+          1708008983077,
+          2.2756
+        ],
+        [
+          1709307243297,
+          1.9016
+        ],
+        [
+          1710768600593,
+          -0.8762
+        ],
+        [
+          1712260650049,
+          1.5775
+        ],
+        [
+          1712846912914,
+          -0.7628
+        ],
+        [
+          1714138862178,
+          -0.7627
+        ],
+        [
+          1714397400670,
+          -1.4674
+        ],
+        [
+          1714488300248,
+          0.0112
+        ],
+        [
+          1714570200454,
+          1.6036
+        ],
+        [
+          1714656600619,
+          0.7116
+        ],
+        [
+          1717594200667,
+          1.8626
+        ],
+        [
+          1718041123081,
+          -0.7504
+        ],
+        [
+          1718134995099,
+          2.3912
+        ],
+        [
+          1718999681509,
+          -0.7606
+        ],
+        [
+          1719581400798,
+          2.4014
+        ],
+        [
+          1719932993425,
+          2.3912
+        ],
+        [
+          1721223748716,
+          -0.7541
+        ],
+        [
+          1722001386097,
+          -0.7572
+        ],
+        [
+          1722606300108,
+          -0.3658
+        ],
+        [
+          1722607631246,
+          -0.7538
+        ],
+        [
+          1724430515815,
+          -0.7541
+        ],
+        [
+          1724943335541,
+          2.398
+        ],
+        [
+          1725550200093,
+          0.732
+        ],
+        [
+          1726493532372,
+          2.4011
+        ],
+        [
+          1727703033777,
+          -0.7473
+        ],
+        [
+          1727789811631,
+          1.6021
+        ],
+        [
+          1727974184717,
+          -0.7541
+        ],
+        [
+          1729706108318,
+          -0.7677
+        ],
+        [
+          1730381400385,
+          -0.8256
+        ],
+        [
+          1730404781939,
+          -0.7623
+        ],
+        [
+          1730472397658,
+          -0.7534
+        ],
+        [
+          1730491199892,
+          0.066
+        ]
+      ],
+      "holdout_era_b_stress_tr": [
+        [
+          1671120963618,
+          2.3928
+        ],
+        [
+          1672766655700,
+          2.3924
+        ],
+        [
+          1673030288949,
+          -0.7531
+        ],
+        [
+          1674748800087,
+          0.6575
+        ],
+        [
+          1675280017126,
+          -0.7503
+        ],
+        [
+          1677853800751,
+          1.7624
+        ],
+        [
+          1679332513065,
+          2.1772
+        ],
+        [
+          1680010549796,
+          -0.7532
+        ],
+        [
+          1680119333760,
+          1.6026
+        ],
+        [
+          1681133400050,
+          -1.0913
+        ],
+        [
+          1681825795158,
+          1.8813
+        ],
+        [
+          1682515800007,
+          -0.8587
+        ],
+        [
+          1683293400893,
+          1.7285
+        ],
+        [
+          1684331436799,
+          -0.7604
+        ],
+        [
+          1684503000016,
+          1.9962
+        ],
+        [
+          1684859683839,
+          -0.7658
+        ],
+        [
+          1685131139908,
+          1.4089
+        ],
+        [
+          1686155225813,
+          -0.7565
+        ],
+        [
+          1686922200278,
+          2.4073
+        ],
+        [
+          1688045671345,
+          1.8964
+        ],
+        [
+          1688996822311,
+          -0.7557
+        ],
+        [
+          1691069400356,
+          -0.8749
+        ],
+        [
+          1691155800497,
+          -3.0625
+        ],
+        [
+          1691173559963,
+          -0.7541
+        ],
+        [
+          1692365400491,
+          2.0657
+        ],
+        [
+          1692711000478,
+          -1.0507
+        ],
+        [
+          1693575066335,
+          -0.7659
+        ],
+        [
+          1695755798905,
+          2.1675
+        ],
+        [
+          1696254300077,
+          -0.2888
+        ],
+        [
+          1697635800544,
+          -0.7878
+        ],
+        [
+          1698327005609,
+          -0.7696
+        ],
+        [
+          1698848591570,
+          -0.7526
+        ],
+        [
+          1699019100003,
+          0.4926
+        ],
+        [
+          1701270900288,
+          0.3063
+        ],
+        [
+          1701788550818,
+          1.871
+        ],
+        [
+          1703861100157,
+          0.8303
+        ],
+        [
+          1703880000076,
+          0.6389
+        ],
+        [
+          1704221530586,
+          -0.754
+        ],
+        [
+          1704983400421,
+          -0.8131
+        ],
+        [
+          1705588440851,
+          -0.7527
+        ],
+        [
+          1705679295497,
+          -0.7692
+        ],
+        [
+          1706290706148,
+          -0.7531
+        ],
+        [
+          1706627700214,
+          0.0265
+        ],
+        [
+          1706711400540,
+          -0.7928
+        ],
+        [
+          1706797800525,
+          -0.813
+        ],
+        [
+          1706884200330,
+          -2.3431
+        ],
+        [
+          1707229800608,
+          0.3749
+        ],
+        [
+          1708008983077,
+          2.27
+        ],
+        [
+          1709307290594,
+          1.8992
+        ],
+        [
+          1710768600593,
+          -0.8834
+        ],
+        [
+          1712260795218,
+          1.5853
+        ],
+        [
+          1712846911630,
+          -0.7666
+        ],
+        [
+          1714138857755,
+          -0.7541
+        ],
+        [
+          1714397400670,
+          -1.4933
+        ],
+        [
+          1714486500021,
+          0.0642
+        ],
+        [
+          1714570200705,
+          1.6333
+        ],
+        [
+          1714656600619,
+          0.7005
+        ],
+        [
+          1717594200825,
+          1.8552
+        ],
+        [
+          1718041123081,
+          -0.7576
+        ],
+        [
+          1718135060235,
+          2.3903
+        ],
+        [
+          1718999655017,
+          -0.7557
+        ],
+        [
+          1719581400798,
+          2.3937
+        ],
+        [
+          1720013411231,
+          2.3917
+        ],
+        [
+          1721223000248,
+          -0.759
+        ],
+        [
+          1722001385896,
+          -0.7524
+        ],
+        [
+          1722606300108,
+          -0.375
+        ],
+        [
+          1722607630138,
+          -0.7554
+        ],
+        [
+          1724430503923,
+          -0.7542
+        ],
+        [
+          1724943335541,
+          2.3908
+        ],
+        [
+          1725550200093,
+          0.7233
+        ],
+        [
+          1726493533075,
+          2.3921
+        ],
+        [
+          1727703033727,
+          -0.7493
+        ],
+        [
+          1727789811631,
+          1.5948
+        ],
+        [
+          1727974184465,
+          -0.7552
+        ],
+        [
+          1729706108268,
+          -0.7565
+        ],
+        [
+          1730381400385,
+          -0.8374
+        ],
+        [
+          1730404781838,
+          -0.7598
+        ],
+        [
+          1730472368033,
+          -0.7547
+        ],
+        [
+          1730491199892,
+          0.0517
+        ]
+      ],
+      "holdout_tier": "STRICT_DEPLOYABLE",
+      "holdout_viability": {
+        "comb_ann_return_pct": 9.79,
+        "worst_dd_pct": 9.08,
+        "worst_calmar": 1.08,
+        "min_trades_per_yr": 32.1,
+        "avg_trades_per_yr": 36.6,
+        "stress_both_pos": true
+      }
+    }
+  ]
+}

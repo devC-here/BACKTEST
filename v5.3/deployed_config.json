@@ -1,0 +1,1279 @@
+{
+  "active_version": "v5.3.0",
+  "version_major": 5,
+  "version_minor": 3,
+  "version_patch": 0,
+  "recommended_profile": "v53_nonov_5idx14_ger40cap1_025pct",
+  "trade_prefix": "V53_",
+  "strategy_engine": "v5.3",
+  "strategies_manifest": "v5.3/DEPLOYED_FLEET_MANIFEST.json",
+  "full_strategies_manifest": "v5.3/FLEET_MANIFEST.json",
+  "meta_filters_manifest": "v5.3/models/V53_META_AND_CROSS_FILTERS.json",
+  "deploy_engine_module": "ta_edge_sop.v53_deploy_engine",
+  "runner_script": "production_deploy/mt5_live_runner.py",
+  "runner_module": "mt5_live_runner",
+  "symbols": [
+    "AUDJPY",
+    "AUDUSD",
+    "DJI30",
+    "EURJPY",
+    "EURUSD",
+    "FRXEUR",
+    "GBPJPY",
+    "GBPUSD",
+    "GER40",
+    "HKXHKD",
+    "SPXUSD",
+    "UKXGBP",
+    "USDCAD",
+    "USDCHF",
+    "XAUUSD"
+  ],
+  "excluded_symbols_lockout": [
+    "USDJPY",
+    "USATECHIDXUSD",
+    "NSXUSD"
+  ],
+  "deployed_at": "2026-12-26T14:12:56Z",
+  "patch_description": "v5.3 Unified 60-Strategy / 15-Symbol Multi-Asset Fleet (45 non-overlapping default active + 15 optional overlapping peers toggleable in dashboard): 5 Equity Indices (DJI30, FRXEUR, GER40, HKXHKD, SPXUSD) upgraded to 0.50x SL CAP2 (1:4 R:R), UKXGBP/FX/Gold retained at 1.00x SL (1:2 R:R; UKXGBP optional 0.50x SL in prop_all6 profile), GER40 per_symbol_cap_override=1, concurrency_cap=24, per_asset_class_caps index=6, frozen Wave 11/12 cross-market meta-filters, and permanent lockout for USDJPY, USATECHIDXUSD, NSXUSD.",
+  "champions_count": 60,
+  "default_enabled_champions_count": 45,
+  "optional_overlapping_champions_count": 15,
+  "asset_class_strategy_counts": {
+    "forex": 38,
+    "metal": 3,
+    "index": 19,
+    "stock": 0
+  },
+  "default_enabled_asset_class_counts": {
+    "forex": 25,
+    "metal": 3,
+    "index": 17,
+    "stock": 0
+  },
+  "lot_divisor": 3.0,
+  "risk_pct_per_r": 0.25,
+  "concurrency_cap": 24,
+  "per_symbol_cap": 2,
+  "per_symbol_cap_overrides": {
+    "GER40": 1
+  },
+  "per_asset_class_caps": {
+    "forex": 20,
+    "stock": 6,
+    "index": 6,
+    "metal": 3
+  },
+  "index_sl_policy": [
+    {
+      "symbol": "DJI30",
+      "default_sl_multiplier": 0.5,
+      "prop_all6_sl_multiplier": 0.5,
+      "rr_label": "1:4 (0.50x SL)",
+      "max_lot_cap2": 2.0,
+      "strategy_count": 3
+    },
+    {
+      "symbol": "FRXEUR",
+      "default_sl_multiplier": 0.5,
+      "prop_all6_sl_multiplier": 0.5,
+      "rr_label": "1:4 (0.50x SL)",
+      "max_lot_cap2": 2.0,
+      "strategy_count": 1
+    },
+    {
+      "symbol": "GER40",
+      "default_sl_multiplier": 0.5,
+      "prop_all6_sl_multiplier": 0.5,
+      "rr_label": "1:4 (0.50x SL)",
+      "max_lot_cap2": 2.0,
+      "strategy_count": 5
+    },
+    {
+      "symbol": "HKXHKD",
+      "default_sl_multiplier": 0.5,
+      "prop_all6_sl_multiplier": 0.5,
+      "rr_label": "1:4 (0.50x SL)",
+      "max_lot_cap2": 2.0,
+      "strategy_count": 4
+    },
+    {
+      "symbol": "SPXUSD",
+      "default_sl_multiplier": 0.5,
+      "prop_all6_sl_multiplier": 0.5,
+      "rr_label": "1:4 (0.50x SL)",
+      "max_lot_cap2": 2.0,
+      "strategy_count": 3
+    },
+    {
+      "symbol": "UKXGBP",
+      "default_sl_multiplier": 1.0,
+      "prop_all6_sl_multiplier": 0.5,
+      "rr_label": "1:2 default (1:4 in prop_all6)",
+      "max_lot_cap2": 2.0,
+      "strategy_count": 3
+    }
+  ],
+  "risk_scaling_tiers": [
+    {
+      "tier_id": "prop_uniform_025pct",
+      "label": "Uniform 0.25% (Prop-Safe)",
+      "profile_id": "v53_nonov_5idx14_ger40cap1_025pct",
+      "index_1to4_risk_pct": 0.25,
+      "fx_metal_ukxgbp_risk_pct": 0.25,
+      "index_1to4_risk_mult": 1.0,
+      "use_case": "Funded/evaluation prop challenges with 5% daily / 10% static drawdown limits."
+    },
+    {
+      "tier_id": "personal_balanced_0375pct",
+      "label": "Balanced Personal (0.375% on 1:4 Indices / 0.25% FX+Gold+UKXGBP)",
+      "profile_id": "v53_personal_idx0375pct_fx025pct",
+      "index_1to4_risk_pct": 0.375,
+      "fx_metal_ukxgbp_risk_pct": 0.25,
+      "index_1to4_risk_mult": 1.5,
+      "use_case": "Personal compounding accounts balancing higher Index CAGR against controlled DD."
+    },
+    {
+      "tier_id": "personal_iso_unit_050pct",
+      "label": "Iso-Unit-Risk Personal (0.50% on 1:4 Indices / 0.25% FX+Gold+UKXGBP)",
+      "profile_id": "v53_personal_idx050pct_fx025pct",
+      "index_1to4_risk_pct": 0.5,
+      "fx_metal_ukxgbp_risk_pct": 0.25,
+      "index_1to4_risk_mult": 2.0,
+      "use_case": "Personal accounts matching full 1.00x-SL unit risk budget on halved-SL 1:4 Indices."
+    }
+  ],
+  "broker_symbol_presets": [
+    {
+      "broker_id": "deriv_mt5",
+      "description": "Deriv MT5 live/demo suffix .0 naming",
+      "mappings": [
+        {
+          "symbol": "AUDJPY",
+          "broker_symbol": "AUDJPY.0"
+        },
+        {
+          "symbol": "AUDUSD",
+          "broker_symbol": "AUDUSD.0"
+        },
+        {
+          "symbol": "DJI30",
+          "broker_symbol": "Wall Street 30.0"
+        },
+        {
+          "symbol": "EURJPY",
+          "broker_symbol": "EURJPY.0"
+        },
+        {
+          "symbol": "EURUSD",
+          "broker_symbol": "EURUSD.0"
+        },
+        {
+          "symbol": "FRXEUR",
+          "broker_symbol": "France 40.0"
+        },
+        {
+          "symbol": "GBPJPY",
+          "broker_symbol": "GBPJPY.0"
+        },
+        {
+          "symbol": "GBPUSD",
+          "broker_symbol": "GBPUSD.0"
+        },
+        {
+          "symbol": "GER40",
+          "broker_symbol": "Germany 40.0"
+        },
+        {
+          "symbol": "HKXHKD",
+          "broker_symbol": "Hong Kong 50.0"
+        },
+        {
+          "symbol": "SPXUSD",
+          "broker_symbol": "US SP 500.0"
+        },
+        {
+          "symbol": "UKXGBP",
+          "broker_symbol": "UK 100.0"
+        },
+        {
+          "symbol": "USDCAD",
+          "broker_symbol": "USDCAD.0"
+        },
+        {
+          "symbol": "USDCHF",
+          "broker_symbol": "USDCHF.0"
+        },
+        {
+          "symbol": "XAUUSD",
+          "broker_symbol": "XAUUSD.0"
+        }
+      ]
+    },
+    {
+      "broker_id": "ftmo_mt5",
+      "description": "FTMO MT5 cash-index naming",
+      "mappings": [
+        {
+          "symbol": "AUDJPY",
+          "broker_symbol": "AUDJPY"
+        },
+        {
+          "symbol": "AUDUSD",
+          "broker_symbol": "AUDUSD"
+        },
+        {
+          "symbol": "DJI30",
+          "broker_symbol": "US30.cash"
+        },
+        {
+          "symbol": "EURJPY",
+          "broker_symbol": "EURJPY"
+        },
+        {
+          "symbol": "EURUSD",
+          "broker_symbol": "EURUSD"
+        },
+        {
+          "symbol": "FRXEUR",
+          "broker_symbol": "FRA40.cash"
+        },
+        {
+          "symbol": "GBPJPY",
+          "broker_symbol": "GBPJPY"
+        },
+        {
+          "symbol": "GBPUSD",
+          "broker_symbol": "GBPUSD"
+        },
+        {
+          "symbol": "GER40",
+          "broker_symbol": "GER40.cash"
+        },
+        {
+          "symbol": "HKXHKD",
+          "broker_symbol": "HK50.cash"
+        },
+        {
+          "symbol": "SPXUSD",
+          "broker_symbol": "US500.cash"
+        },
+        {
+          "symbol": "UKXGBP",
+          "broker_symbol": "UK100.cash"
+        },
+        {
+          "symbol": "USDCAD",
+          "broker_symbol": "USDCAD"
+        },
+        {
+          "symbol": "USDCHF",
+          "broker_symbol": "USDCHF"
+        },
+        {
+          "symbol": "XAUUSD",
+          "broker_symbol": "XAUUSD"
+        }
+      ]
+    },
+    {
+      "broker_id": "the5ers_mt5",
+      "description": "The5ers MT5 index naming",
+      "mappings": [
+        {
+          "symbol": "AUDJPY",
+          "broker_symbol": "AUDJPY"
+        },
+        {
+          "symbol": "AUDUSD",
+          "broker_symbol": "AUDUSD"
+        },
+        {
+          "symbol": "DJI30",
+          "broker_symbol": "WS30"
+        },
+        {
+          "symbol": "EURJPY",
+          "broker_symbol": "EURJPY"
+        },
+        {
+          "symbol": "EURUSD",
+          "broker_symbol": "EURUSD"
+        },
+        {
+          "symbol": "FRXEUR",
+          "broker_symbol": "FRA40"
+        },
+        {
+          "symbol": "GBPJPY",
+          "broker_symbol": "GBPJPY"
+        },
+        {
+          "symbol": "GBPUSD",
+          "broker_symbol": "GBPUSD"
+        },
+        {
+          "symbol": "GER40",
+          "broker_symbol": "GER40"
+        },
+        {
+          "symbol": "HKXHKD",
+          "broker_symbol": "HK50"
+        },
+        {
+          "symbol": "SPXUSD",
+          "broker_symbol": "SPX500"
+        },
+        {
+          "symbol": "UKXGBP",
+          "broker_symbol": "UK100"
+        },
+        {
+          "symbol": "USDCAD",
+          "broker_symbol": "USDCAD"
+        },
+        {
+          "symbol": "USDCHF",
+          "broker_symbol": "USDCHF"
+        },
+        {
+          "symbol": "XAUUSD",
+          "broker_symbol": "XAUUSD"
+        }
+      ]
+    },
+    {
+      "broker_id": "canonical_raw",
+      "description": "Canonical Dukascopy / research symbol naming",
+      "mappings": [
+        {
+          "symbol": "AUDJPY",
+          "broker_symbol": "AUDJPY"
+        },
+        {
+          "symbol": "AUDUSD",
+          "broker_symbol": "AUDUSD"
+        },
+        {
+          "symbol": "DJI30",
+          "broker_symbol": "DJI30"
+        },
+        {
+          "symbol": "EURJPY",
+          "broker_symbol": "EURJPY"
+        },
+        {
+          "symbol": "EURUSD",
+          "broker_symbol": "EURUSD"
+        },
+        {
+          "symbol": "FRXEUR",
+          "broker_symbol": "FRXEUR"
+        },
+        {
+          "symbol": "GBPJPY",
+          "broker_symbol": "GBPJPY"
+        },
+        {
+          "symbol": "GBPUSD",
+          "broker_symbol": "GBPUSD"
+        },
+        {
+          "symbol": "GER40",
+          "broker_symbol": "GER40"
+        },
+        {
+          "symbol": "HKXHKD",
+          "broker_symbol": "HKXHKD"
+        },
+        {
+          "symbol": "SPXUSD",
+          "broker_symbol": "SPXUSD"
+        },
+        {
+          "symbol": "UKXGBP",
+          "broker_symbol": "UKXGBP"
+        },
+        {
+          "symbol": "USDCAD",
+          "broker_symbol": "USDCAD"
+        },
+        {
+          "symbol": "USDCHF",
+          "broker_symbol": "USDCHF"
+        },
+        {
+          "symbol": "XAUUSD",
+          "broker_symbol": "XAUUSD"
+        }
+      ]
+    }
+  ],
+  "dashboard_controls": {
+    "allow_per_strategy_toggle": true,
+    "allow_overlap_mode_switch": true,
+    "active_roster_mode": "non_overlapping_default",
+    "overlap_threshold_pct": 35.0,
+    "roster_modes": {
+      "non_overlapping_default": {
+        "description": "Recommended default: 45 <35% non-overlapping strategies active.",
+        "filter_rule": "strategy.enabled_by_default == true",
+        "active_count": 45
+      },
+      "all_certified": {
+        "description": "All 60 certified strategies active concurrently under concurrency & symbol caps.",
+        "filter_rule": "all",
+        "active_count": 60
+      },
+      "strict_only": {
+        "description": "Conservative subset enabling only STRICT_DEPLOYABLE strategies.",
+        "filter_rule": "strategy.tier == 'STRICT_DEPLOYABLE'",
+        "active_count": 23
+      },
+      "custom_dashboard_selection": {
+        "description": "Operator-discretion mode honoring individual per-strategy toggles.",
+        "filter_rule": "dashboard_override",
+        "active_count": null
+      }
+    },
+    "strategy_enabled_overrides": []
+  },
+  "risk_model": {
+    "calibration_mode": "v5.3 Equal-1R Calibration (0.25% Equity / Trade default | 5 Indices @ 0.50x SL CAP2 1:4 R:R | UKXGBP+FX+Gold @ 1.00x SL 1:2 R:R | GER40 Cap=1 | 24 Slots | CCY 4/6)",
+    "target_portfolio_risk_pct": 6.0,
+    "concurrency_cap": 24,
+    "risk_pct_per_r": 0.25,
+    "lot_divisor": 3.0,
+    "min_lot_size": 0.01,
+    "per_symbol_cap": 2,
+    "symbol_max_concurrent": 2,
+    "per_symbol_cap_overrides": {
+      "GER40": 1
+    },
+    "per_asset_class_caps": {
+      "forex": 20,
+      "stock": 6,
+      "index": 6,
+      "metal": 3
+    },
+    "asset_class_caps": {
+      "forex": 20,
+      "stock": 6,
+      "index": 6,
+      "metal": 3
+    },
+    "strategy_uniqueness": true,
+    "daily_max_trades_per_strategy": 1,
+    "candle_cooldown_bars": 1,
+    "symbol_candle_cooldown_bars": 1,
+    "symbol_anti_clustering": true,
+    "post_sl_symbol_cooldown_minutes": 30,
+    "friday_cutoff_hour_utc": 19,
+    "friday_cutoff_asset_classes": [
+      "forex",
+      "metal"
+    ],
+    "clone_thesis_guard": true,
+    "room_making_loss_50pct": true,
+    "dynamic_scaling": true,
+    "excluded_symbols_lockout": [
+      "USDJPY",
+      "USATECHIDXUSD",
+      "NSXUSD"
+    ],
+    "correlation_guardrails": {
+      "enabled": true,
+      "corr_timeframe_minutes": 60,
+      "corr_lookback_bars": 72,
+      "min_overlap_bars": 24,
+      "max_bar_cache": 500,
+      "max_net_currency_slots": 4,
+      "max_gross_currency_slots": 6,
+      "corr_timing_threshold": 0.7,
+      "corr_timing_cooldown_minutes": 0,
+      "corr_adverse_threshold": 0.65,
+      "corr_adverse_loss_pct": 50.0,
+      "corr_cluster_threshold": 0.75,
+      "max_correlated_cluster_slots": 2,
+      "conflict_alert_threshold": 0.65,
+      "enable_signal_ranking": true,
+      "enable_lot_tapering": false,
+      "enable_cluster_room_making": false
+    }
+  },
+  "verified_profiles": {
+    "v53_nonov_5idx14_ger40cap1_025pct": {
+      "label": "Default Recommended (45 Non-Overlapping, 5 Indices 1:4 CAP2, GER40 Cap=1, 0.25%)",
+      "roster_mode": "non_overlapping_default",
+      "concurrency_cap": 24,
+      "lot_divisor": 3.0,
+      "risk_pct_per_r": 0.25,
+      "index_half_sl_risk_pct": 0.25,
+      "per_symbol_cap": 2,
+      "per_symbol_cap_overrides": {
+        "GER40": 1
+      },
+      "per_asset_class_caps": {
+        "forex": 20,
+        "stock": 6,
+        "index": 6,
+        "metal": 3
+      },
+      "index_sl_mode": "five_1to4",
+      "ukxgbp_sl_multiplier": 1.0,
+      "max_lot_mode": "CAP2",
+      "pretrade_veto_mode": "none",
+      "guards_1_to_8_enabled": true,
+      "correlation_guardrails": {
+        "enabled": true,
+        "corr_timeframe_minutes": 60,
+        "corr_lookback_bars": 72,
+        "min_overlap_bars": 24,
+        "max_bar_cache": 500,
+        "max_net_currency_slots": 4,
+        "max_gross_currency_slots": 6,
+        "corr_timing_threshold": 0.7,
+        "corr_timing_cooldown_minutes": 0,
+        "corr_adverse_threshold": 0.65,
+        "corr_adverse_loss_pct": 50.0,
+        "corr_cluster_threshold": 0.75,
+        "max_correlated_cluster_slots": 2,
+        "conflict_alert_threshold": 0.65,
+        "enable_signal_ranking": true,
+        "enable_lot_tapering": false,
+        "enable_cluster_room_making": false
+      },
+      "verified_metrics": {
+        "trades_1x": 20064,
+        "total_r": 4046.7447,
+        "cagr_pct": 118.26,
+        "max_dd_pct": 14.02,
+        "max_dd_r": 59.7413,
+        "calmar_r": 8.435,
+        "sharpe_trade": 0.1203,
+        "profit_factor_r": 1.3554,
+        "win_rate_pct": 40.07,
+        "exp_r": 0.20169,
+        "lot_quantized_total_r": 4046.7447,
+        "lot_quantized_calmar": 8.435,
+        "discovery_trades": 12893,
+        "discovery_total_r": 2665.6386,
+        "discovery_calmar": 14.7699,
+        "holdout_trades": 7171,
+        "holdout_total_r": 1381.1061,
+        "holdout_cagr_pct": 78.81,
+        "holdout_dd_pct": 11.94,
+        "holdout_max_dd_r": 50.0518,
+        "holdout_calmar_r": 6.5989,
+        "holdout_sharpe": 0.116,
+        "holdout_pf_r": 1.3395,
+        "holdout_era1_calmar": 6.2942,
+        "holdout_era2_calmar": 11.5284,
+        "stress13x_total_r": 3473.3627,
+        "stress13x_cagr_pct": 95.04,
+        "stress13x_max_dd_pct": 14.7,
+        "stress13x_calmar_r": 6.4658,
+        "stress13x_pf_r": 1.2976,
+        "stress13x_holdout_total_r": 1200.6287,
+        "stress13x_holdout_dd_pct": 11.77,
+        "stress13x_holdout_calmar_r": 5.5687,
+        "stress13x_holdout_sharpe": 0.101,
+        "stress13x_holdout_pf_r": 1.2893,
+        "stress13x_holdout_era1_calmar": 5.4772,
+        "stress13x_holdout_era2_calmar": 8.8251,
+        "stress13x_quant_holdout_calmar": 5.5687,
+        "prop_10_5_10_full_1x_div3": {
+          "total_starts": 924,
+          "p1_pass_rate_pct": 95.67,
+          "both_pass_rate_pct": 92.64,
+          "completed_both_pass_rate_pct": 97.38,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 23,
+          "median_days_to_p1": 45.1,
+          "median_days_to_both": 75.6,
+          "worst_dd_pct_seen": 10.22
+        },
+        "prop_10_5_10_holdout_1x_div3": {
+          "total_starts": 422,
+          "p1_pass_rate_pct": 91.0,
+          "both_pass_rate_pct": 81.28,
+          "completed_both_pass_rate_pct": 92.95,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 26,
+          "median_days_to_p1": 58.0,
+          "median_days_to_both": 93.8,
+          "worst_dd_pct_seen": 10.22
+        },
+        "prop_10_5_10_full_stress13x_div3": {
+          "total_starts": 924,
+          "p1_pass_rate_pct": 93.83,
+          "both_pass_rate_pct": 89.07,
+          "completed_both_pass_rate_pct": 94.71,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 46,
+          "median_days_to_p1": 49.2,
+          "median_days_to_both": 86.3,
+          "worst_dd_pct_seen": 10.26
+        },
+        "prop_10_5_10_holdout_stress13x_div3": {
+          "total_starts": 422,
+          "p1_pass_rate_pct": 89.81,
+          "both_pass_rate_pct": 79.38,
+          "completed_both_pass_rate_pct": 91.78,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 30,
+          "median_days_to_p1": 63.8,
+          "median_days_to_both": 105.2,
+          "worst_dd_pct_seen": 10.23
+        }
+      }
+    },
+    "v53_all60_5idx14_ger40cap1_025pct": {
+      "label": "All 60 Certified (5 Indices 1:4 CAP2, GER40 Cap=1, 0.25%)",
+      "roster_mode": "all_certified",
+      "concurrency_cap": 24,
+      "lot_divisor": 3.0,
+      "risk_pct_per_r": 0.25,
+      "index_half_sl_risk_pct": 0.25,
+      "per_symbol_cap": 2,
+      "per_symbol_cap_overrides": {
+        "GER40": 1
+      },
+      "per_asset_class_caps": {
+        "forex": 20,
+        "stock": 6,
+        "index": 6,
+        "metal": 3
+      },
+      "index_sl_mode": "five_1to4",
+      "ukxgbp_sl_multiplier": 1.0,
+      "max_lot_mode": "CAP2",
+      "pretrade_veto_mode": "none",
+      "guards_1_to_8_enabled": true,
+      "correlation_guardrails": {
+        "enabled": true,
+        "corr_timeframe_minutes": 60,
+        "corr_lookback_bars": 72,
+        "min_overlap_bars": 24,
+        "max_bar_cache": 500,
+        "max_net_currency_slots": 4,
+        "max_gross_currency_slots": 6,
+        "corr_timing_threshold": 0.7,
+        "corr_timing_cooldown_minutes": 0,
+        "corr_adverse_threshold": 0.65,
+        "corr_adverse_loss_pct": 50.0,
+        "corr_cluster_threshold": 0.75,
+        "max_correlated_cluster_slots": 2,
+        "conflict_alert_threshold": 0.65,
+        "enable_signal_ranking": true,
+        "enable_lot_tapering": false,
+        "enable_cluster_room_making": false
+      },
+      "verified_metrics": {
+        "trades_1x": 21846,
+        "total_r": 4121.6497,
+        "cagr_pct": 121.38,
+        "max_dd_pct": 14.32,
+        "max_dd_r": 61.4438,
+        "calmar_r": 8.476,
+        "sharpe_trade": 0.1151,
+        "profit_factor_r": 1.3384,
+        "win_rate_pct": 40.29,
+        "exp_r": 0.18867,
+        "lot_quantized_total_r": 4121.6497,
+        "lot_quantized_calmar": 8.476,
+        "discovery_trades": 14013,
+        "discovery_total_r": 2792.999,
+        "discovery_calmar": 16.6597,
+        "holdout_trades": 7833,
+        "holdout_total_r": 1328.6507,
+        "holdout_cagr_pct": 74.76,
+        "holdout_dd_pct": 11.18,
+        "holdout_max_dd_r": 46.5597,
+        "holdout_calmar_r": 6.6876,
+        "holdout_sharpe": 0.1046,
+        "holdout_pf_r": 1.3022,
+        "holdout_era1_calmar": 6.1038,
+        "holdout_era2_calmar": 10.171,
+        "stress13x_total_r": 3527.8631,
+        "stress13x_cagr_pct": 97.03,
+        "stress13x_max_dd_pct": 14.92,
+        "stress13x_calmar_r": 6.502,
+        "stress13x_pf_r": 1.2829,
+        "stress13x_holdout_total_r": 1167.3074,
+        "stress13x_holdout_dd_pct": 10.48,
+        "stress13x_holdout_calmar_r": 6.022,
+        "stress13x_holdout_sharpe": 0.0922,
+        "stress13x_holdout_pf_r": 1.2613,
+        "stress13x_holdout_era1_calmar": 5.6271,
+        "stress13x_holdout_era2_calmar": 8.7807,
+        "stress13x_quant_holdout_calmar": 6.022,
+        "prop_10_5_10_full_1x_div3": {
+          "total_starts": 924,
+          "p1_pass_rate_pct": 96.54,
+          "both_pass_rate_pct": 92.21,
+          "completed_both_pass_rate_pct": 96.05,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 35,
+          "median_days_to_p1": 44.3,
+          "median_days_to_both": 72.5,
+          "worst_dd_pct_seen": 10.25
+        },
+        "prop_10_5_10_holdout_1x_div3": {
+          "total_starts": 422,
+          "p1_pass_rate_pct": 86.26,
+          "both_pass_rate_pct": 82.46,
+          "completed_both_pass_rate_pct": 96.4,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 13,
+          "median_days_to_p1": 57.7,
+          "median_days_to_both": 93.5,
+          "worst_dd_pct_seen": 10.2
+        },
+        "prop_10_5_10_full_stress13x_div3": {
+          "total_starts": 924,
+          "p1_pass_rate_pct": 94.48,
+          "both_pass_rate_pct": 89.61,
+          "completed_both_pass_rate_pct": 94.41,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 49,
+          "median_days_to_p1": 49.0,
+          "median_days_to_both": 82.5,
+          "worst_dd_pct_seen": 10.24
+        },
+        "prop_10_5_10_holdout_stress13x_div3": {
+          "total_starts": 422,
+          "p1_pass_rate_pct": 86.49,
+          "both_pass_rate_pct": 80.81,
+          "completed_both_pass_rate_pct": 94.72,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 19,
+          "median_days_to_p1": 64.4,
+          "median_days_to_both": 102.7,
+          "worst_dd_pct_seen": 10.37
+        }
+      }
+    },
+    "v53_prop_all6idx14_ger40cap1_025pct": {
+      "label": "Prop Fortress (45 Non-Overlapping, All 6 Indices incl. UKXGBP 1:4 CAP2, GER40 Cap=1, 0.25%)",
+      "roster_mode": "non_overlapping_default",
+      "concurrency_cap": 24,
+      "lot_divisor": 3.0,
+      "risk_pct_per_r": 0.25,
+      "index_half_sl_risk_pct": 0.25,
+      "per_symbol_cap": 2,
+      "per_symbol_cap_overrides": {
+        "GER40": 1
+      },
+      "per_asset_class_caps": {
+        "forex": 20,
+        "stock": 6,
+        "index": 6,
+        "metal": 3
+      },
+      "index_sl_mode": "all_6_1to4",
+      "ukxgbp_sl_multiplier": 0.5,
+      "max_lot_mode": "CAP2",
+      "pretrade_veto_mode": "none",
+      "guards_1_to_8_enabled": true,
+      "correlation_guardrails": {
+        "enabled": true,
+        "corr_timeframe_minutes": 60,
+        "corr_lookback_bars": 72,
+        "min_overlap_bars": 24,
+        "max_bar_cache": 500,
+        "max_net_currency_slots": 4,
+        "max_gross_currency_slots": 6,
+        "corr_timing_threshold": 0.7,
+        "corr_timing_cooldown_minutes": 0,
+        "corr_adverse_threshold": 0.65,
+        "corr_adverse_loss_pct": 50.0,
+        "corr_cluster_threshold": 0.75,
+        "max_correlated_cluster_slots": 2,
+        "conflict_alert_threshold": 0.65,
+        "enable_signal_ranking": true,
+        "enable_lot_tapering": false,
+        "enable_cluster_room_making": false
+      },
+      "verified_metrics": {
+        "trades_1x": 20095,
+        "total_r": 4021.2347,
+        "cagr_pct": 116.99,
+        "max_dd_pct": 12.82,
+        "max_dd_r": 54.0314,
+        "calmar_r": 9.1272,
+        "sharpe_trade": 0.116,
+        "profit_factor_r": 1.3436,
+        "win_rate_pct": 39.17,
+        "exp_r": 0.20011,
+        "lot_quantized_total_r": 4021.2347,
+        "lot_quantized_calmar": 9.1272,
+        "discovery_trades": 12911,
+        "discovery_total_r": 2690.2751,
+        "discovery_calmar": 17.2972,
+        "holdout_trades": 7184,
+        "holdout_total_r": 1330.9595,
+        "holdout_cagr_pct": 74.92,
+        "holdout_dd_pct": 11.78,
+        "holdout_max_dd_r": 49.256,
+        "holdout_calmar_r": 6.3613,
+        "holdout_sharpe": 0.109,
+        "holdout_pf_r": 1.318,
+        "holdout_era1_calmar": 6.1777,
+        "holdout_era2_calmar": 10.7337,
+        "stress13x_total_r": 3401.0061,
+        "stress13x_cagr_pct": 92.14,
+        "stress13x_max_dd_pct": 13.76,
+        "stress13x_calmar_r": 6.6938,
+        "stress13x_pf_r": 1.2836,
+        "stress13x_holdout_total_r": 1148.424,
+        "stress13x_holdout_dd_pct": 11.61,
+        "stress13x_holdout_calmar_r": 5.3232,
+        "stress13x_holdout_sharpe": 0.0943,
+        "stress13x_holdout_pf_r": 1.2693,
+        "stress13x_holdout_era1_calmar": 5.2814,
+        "stress13x_holdout_era2_calmar": 8.1601,
+        "stress13x_quant_holdout_calmar": 5.3232,
+        "prop_10_5_10_full_1x_div3": {
+          "total_starts": 924,
+          "p1_pass_rate_pct": 95.89,
+          "both_pass_rate_pct": 93.61,
+          "completed_both_pass_rate_pct": 98.41,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 14,
+          "median_days_to_p1": 45.7,
+          "median_days_to_both": 79.1,
+          "worst_dd_pct_seen": 10.23
+        },
+        "prop_10_5_10_holdout_1x_div3": {
+          "total_starts": 422,
+          "p1_pass_rate_pct": 91.23,
+          "both_pass_rate_pct": 86.26,
+          "completed_both_pass_rate_pct": 98.64,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 5,
+          "median_days_to_p1": 60.4,
+          "median_days_to_both": 105.1,
+          "worst_dd_pct_seen": 10.3
+        },
+        "prop_10_5_10_full_stress13x_div3": {
+          "total_starts": 924,
+          "p1_pass_rate_pct": 93.61,
+          "both_pass_rate_pct": 90.15,
+          "completed_both_pass_rate_pct": 95.86,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 36,
+          "median_days_to_p1": 51.5,
+          "median_days_to_both": 89.5,
+          "worst_dd_pct_seen": 10.35
+        },
+        "prop_10_5_10_holdout_stress13x_div3": {
+          "total_starts": 422,
+          "p1_pass_rate_pct": 90.05,
+          "both_pass_rate_pct": 84.83,
+          "completed_both_pass_rate_pct": 98.08,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 7,
+          "median_days_to_p1": 67.1,
+          "median_days_to_both": 118.7,
+          "worst_dd_pct_seen": 10.35
+        }
+      }
+    },
+    "v53_personal_idx0375pct_fx025pct": {
+      "label": "Personal Balanced (45 Non-Overlapping, 5 Indices 1:4 @ 0.375%, FX/Gold/UKXGBP @ 0.25%)",
+      "roster_mode": "non_overlapping_default",
+      "concurrency_cap": 24,
+      "lot_divisor": 3.0,
+      "risk_pct_per_r": 0.25,
+      "index_half_sl_risk_pct": 0.375,
+      "per_symbol_cap": 2,
+      "per_symbol_cap_overrides": {
+        "GER40": 1
+      },
+      "per_asset_class_caps": {
+        "forex": 20,
+        "stock": 6,
+        "index": 6,
+        "metal": 3
+      },
+      "index_sl_mode": "five_1to4",
+      "ukxgbp_sl_multiplier": 1.0,
+      "max_lot_mode": "CAP2",
+      "pretrade_veto_mode": "none",
+      "guards_1_to_8_enabled": true,
+      "correlation_guardrails": {
+        "enabled": true,
+        "corr_timeframe_minutes": 60,
+        "corr_lookback_bars": 72,
+        "min_overlap_bars": 24,
+        "max_bar_cache": 500,
+        "max_net_currency_slots": 4,
+        "max_gross_currency_slots": 6,
+        "corr_timing_threshold": 0.7,
+        "corr_timing_cooldown_minutes": 0,
+        "corr_adverse_threshold": 0.65,
+        "corr_adverse_loss_pct": 50.0,
+        "corr_cluster_threshold": 0.75,
+        "max_correlated_cluster_slots": 2,
+        "conflict_alert_threshold": 0.65,
+        "enable_signal_ranking": true,
+        "enable_lot_tapering": false,
+        "enable_cluster_room_making": false
+      },
+      "verified_metrics": {
+        "trades_1x": 20064,
+        "total_r": 4886.1554,
+        "cagr_pct": 155.17,
+        "max_dd_pct": 18.71,
+        "max_dd_r": 81.6565,
+        "calmar_r": 8.2917,
+        "sharpe_trade": 0.1141,
+        "profit_factor_r": 1.3608,
+        "win_rate_pct": 40.07,
+        "exp_r": 0.24353,
+        "lot_quantized_total_r": 4887.2295,
+        "lot_quantized_calmar": 8.2793,
+        "discovery_trades": 12893,
+        "discovery_total_r": 3202.5296,
+        "discovery_calmar": 13.1679,
+        "holdout_trades": 7171,
+        "holdout_total_r": 1683.6258,
+        "holdout_cagr_pct": 102.3,
+        "holdout_dd_pct": 14.35,
+        "holdout_max_dd_r": 61.3923,
+        "holdout_calmar_r": 7.1262,
+        "holdout_sharpe": 0.1122,
+        "holdout_pf_r": 1.3526,
+        "holdout_era1_calmar": 6.8069,
+        "holdout_era2_calmar": 14.9192,
+        "stress13x_total_r": 4197.4779,
+        "stress13x_cagr_pct": 122.92,
+        "stress13x_max_dd_pct": 19.67,
+        "stress13x_calmar_r": 6.2504,
+        "stress13x_pf_r": 1.3018,
+        "stress13x_holdout_total_r": 1461.3382,
+        "stress13x_holdout_dd_pct": 15.48,
+        "stress13x_holdout_calmar_r": 5.4214,
+        "stress13x_holdout_sharpe": 0.0976,
+        "stress13x_holdout_pf_r": 1.2997,
+        "stress13x_holdout_era1_calmar": 5.2754,
+        "stress13x_holdout_era2_calmar": 9.1476,
+        "stress13x_quant_holdout_calmar": 5.4676,
+        "prop_10_5_10_full_1x_div3": {
+          "total_starts": 924,
+          "p1_pass_rate_pct": 94.37,
+          "both_pass_rate_pct": 89.61,
+          "completed_both_pass_rate_pct": 93.98,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 53,
+          "median_days_to_p1": 36.6,
+          "median_days_to_both": 61.2,
+          "worst_dd_pct_seen": 10.71
+        },
+        "prop_10_5_10_holdout_1x_div3": {
+          "total_starts": 422,
+          "p1_pass_rate_pct": 88.63,
+          "both_pass_rate_pct": 77.96,
+          "completed_both_pass_rate_pct": 89.16,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 40,
+          "median_days_to_p1": 46.0,
+          "median_days_to_both": 73.6,
+          "worst_dd_pct_seen": 10.71
+        },
+        "prop_10_5_10_full_stress13x_div3": {
+          "total_starts": 924,
+          "p1_pass_rate_pct": 90.69,
+          "both_pass_rate_pct": 85.5,
+          "completed_both_pass_rate_pct": 90.08,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 87,
+          "median_days_to_p1": 38.8,
+          "median_days_to_both": 67.1,
+          "worst_dd_pct_seen": 10.64
+        },
+        "prop_10_5_10_holdout_stress13x_div3": {
+          "total_starts": 422,
+          "p1_pass_rate_pct": 87.91,
+          "both_pass_rate_pct": 78.44,
+          "completed_both_pass_rate_pct": 90.68,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 34,
+          "median_days_to_p1": 51.7,
+          "median_days_to_both": 79.1,
+          "worst_dd_pct_seen": 10.64
+        }
+      }
+    },
+    "v53_personal_idx050pct_fx025pct": {
+      "label": "Personal Iso-Unit-Risk (45 Non-Overlapping, 5 Indices 1:4 @ 0.50%, FX/Gold/UKXGBP @ 0.25%)",
+      "roster_mode": "non_overlapping_default",
+      "concurrency_cap": 24,
+      "lot_divisor": 3.0,
+      "risk_pct_per_r": 0.25,
+      "index_half_sl_risk_pct": 0.5,
+      "per_symbol_cap": 2,
+      "per_symbol_cap_overrides": {
+        "GER40": 1
+      },
+      "per_asset_class_caps": {
+        "forex": 20,
+        "stock": 6,
+        "index": 6,
+        "metal": 3
+      },
+      "index_sl_mode": "five_1to4",
+      "ukxgbp_sl_multiplier": 1.0,
+      "max_lot_mode": "CAP2",
+      "pretrade_veto_mode": "none",
+      "guards_1_to_8_enabled": true,
+      "correlation_guardrails": {
+        "enabled": true,
+        "corr_timeframe_minutes": 60,
+        "corr_lookback_bars": 72,
+        "min_overlap_bars": 24,
+        "max_bar_cache": 500,
+        "max_net_currency_slots": 4,
+        "max_gross_currency_slots": 6,
+        "corr_timing_threshold": 0.7,
+        "corr_timing_cooldown_minutes": 0,
+        "corr_adverse_threshold": 0.65,
+        "corr_adverse_loss_pct": 50.0,
+        "corr_cluster_threshold": 0.75,
+        "max_correlated_cluster_slots": 2,
+        "conflict_alert_threshold": 0.65,
+        "enable_signal_ranking": true,
+        "enable_lot_tapering": false,
+        "enable_cluster_room_making": false
+      },
+      "verified_metrics": {
+        "trades_1x": 20064,
+        "total_r": 5725.5661,
+        "cagr_pct": 197.3,
+        "max_dd_pct": 23.2,
+        "max_dd_r": 103.7595,
+        "calmar_r": 8.5045,
+        "sharpe_trade": 0.1078,
+        "profit_factor_r": 1.3647,
+        "win_rate_pct": 40.07,
+        "exp_r": 0.28537,
+        "lot_quantized_total_r": 5725.5661,
+        "lot_quantized_calmar": 8.5045,
+        "discovery_trades": 12893,
+        "discovery_total_r": 3739.4206,
+        "discovery_calmar": 12.9452,
+        "holdout_trades": 7171,
+        "holdout_total_r": 1986.1455,
+        "holdout_cagr_pct": 128.31,
+        "holdout_dd_pct": 19.32,
+        "holdout_max_dd_r": 84.8479,
+        "holdout_calmar_r": 6.6422,
+        "holdout_sharpe": 0.1074,
+        "holdout_pf_r": 1.3623,
+        "holdout_era1_calmar": 6.3457,
+        "holdout_era2_calmar": 14.2951,
+        "stress13x_total_r": 4921.5931,
+        "stress13x_cagr_pct": 153.91,
+        "stress13x_max_dd_pct": 24.81,
+        "stress13x_calmar_r": 6.2043,
+        "stress13x_pf_r": 1.3049,
+        "stress13x_holdout_total_r": 1722.0478,
+        "stress13x_holdout_dd_pct": 20.73,
+        "stress13x_holdout_calmar_r": 5.0138,
+        "stress13x_holdout_sharpe": 0.0933,
+        "stress13x_holdout_pf_r": 1.3075,
+        "stress13x_holdout_era1_calmar": 4.8351,
+        "stress13x_holdout_era2_calmar": 9.5277,
+        "stress13x_quant_holdout_calmar": 5.0138,
+        "prop_10_5_10_full_1x_div3": {
+          "total_starts": 924,
+          "p1_pass_rate_pct": 88.42,
+          "both_pass_rate_pct": 78.79,
+          "completed_both_pass_rate_pct": 81.98,
+          "fail_daily_dd_count": 26,
+          "fail_max_dd_count": 134,
+          "median_days_to_p1": 28.2,
+          "median_days_to_both": 48.2,
+          "worst_dd_pct_seen": 11.12
+        },
+        "prop_10_5_10_holdout_1x_div3": {
+          "total_starts": 422,
+          "p1_pass_rate_pct": 85.07,
+          "both_pass_rate_pct": 75.36,
+          "completed_both_pass_rate_pct": 86.18,
+          "fail_daily_dd_count": 14,
+          "fail_max_dd_count": 37,
+          "median_days_to_p1": 38.4,
+          "median_days_to_both": 60.7,
+          "worst_dd_pct_seen": 10.64
+        },
+        "prop_10_5_10_full_stress13x_div3": {
+          "total_starts": 924,
+          "p1_pass_rate_pct": 84.52,
+          "both_pass_rate_pct": 74.24,
+          "completed_both_pass_rate_pct": 77.69,
+          "fail_daily_dd_count": 22,
+          "fail_max_dd_count": 175,
+          "median_days_to_p1": 30.6,
+          "median_days_to_both": 50.6,
+          "worst_dd_pct_seen": 10.55
+        },
+        "prop_10_5_10_holdout_stress13x_div3": {
+          "total_starts": 422,
+          "p1_pass_rate_pct": 85.07,
+          "both_pass_rate_pct": 74.88,
+          "completed_both_pass_rate_pct": 86.58,
+          "fail_daily_dd_count": 3,
+          "fail_max_dd_count": 46,
+          "median_days_to_p1": 40.6,
+          "median_days_to_both": 69.6,
+          "worst_dd_pct_seen": 10.51
+        }
+      }
+    },
+    "v53_stacked_5idx14_xc8_renorm_025pct": {
+      "label": "Stacked Cross-Market (45 Non-Overlapping, 5 Indices 1:4 + W11 Per-Cluster XC8 VETO_15_RENORM, 0.25%)",
+      "roster_mode": "non_overlapping_default",
+      "concurrency_cap": 24,
+      "lot_divisor": 3.0,
+      "risk_pct_per_r": 0.25,
+      "index_half_sl_risk_pct": 0.25,
+      "per_symbol_cap": 2,
+      "per_symbol_cap_overrides": {
+        "GER40": 1
+      },
+      "per_asset_class_caps": {
+        "forex": 20,
+        "stock": 6,
+        "index": 6,
+        "metal": 3
+      },
+      "index_sl_mode": "five_1to4",
+      "ukxgbp_sl_multiplier": 1.0,
+      "max_lot_mode": "CAP2",
+      "pretrade_veto_mode": "w11_per_cluster_xc8_veto15",
+      "guards_1_to_8_enabled": true,
+      "correlation_guardrails": {
+        "enabled": true,
+        "corr_timeframe_minutes": 60,
+        "corr_lookback_bars": 72,
+        "min_overlap_bars": 24,
+        "max_bar_cache": 500,
+        "max_net_currency_slots": 4,
+        "max_gross_currency_slots": 6,
+        "corr_timing_threshold": 0.7,
+        "corr_timing_cooldown_minutes": 0,
+        "corr_adverse_threshold": 0.65,
+        "corr_adverse_loss_pct": 50.0,
+        "corr_cluster_threshold": 0.75,
+        "max_correlated_cluster_slots": 2,
+        "conflict_alert_threshold": 0.65,
+        "enable_signal_ranking": true,
+        "enable_lot_tapering": false,
+        "enable_cluster_room_making": false
+      },
+      "verified_metrics": {
+        "trades_1x": 18242,
+        "total_r": 4438.9378,
+        "cagr_pct": 134.91,
+        "max_dd_pct": 13.78,
+        "max_dd_r": 58.4222,
+        "calmar_r": 9.7909,
+        "sharpe_trade": 0.1238,
+        "profit_factor_r": 1.3651,
+        "win_rate_pct": 40.29,
+        "exp_r": 0.24334,
+        "lot_quantized_total_r": 4436.7715,
+        "lot_quantized_calmar": 9.7899,
+        "discovery_trades": 11659,
+        "discovery_total_r": 2928.6521,
+        "discovery_calmar": 15.0443,
+        "holdout_trades": 6583,
+        "holdout_total_r": 1510.2857,
+        "holdout_cagr_pct": 88.45,
+        "holdout_dd_pct": 11.81,
+        "holdout_max_dd_r": 49.2804,
+        "holdout_calmar_r": 7.4875,
+        "holdout_sharpe": 0.1175,
+        "holdout_pf_r": 1.3439,
+        "holdout_era1_calmar": 7.091,
+        "holdout_era2_calmar": 13.0138,
+        "stress13x_total_r": 3795.465,
+        "stress13x_cagr_pct": 107.07,
+        "stress13x_max_dd_pct": 15.83,
+        "stress13x_calmar_r": 6.7652,
+        "stress13x_pf_r": 1.3053,
+        "stress13x_holdout_total_r": 1324.6903,
+        "stress13x_holdout_dd_pct": 11.83,
+        "stress13x_holdout_calmar_r": 6.2601,
+        "stress13x_holdout_sharpe": 0.1034,
+        "stress13x_holdout_pf_r": 1.2962,
+        "stress13x_holdout_era1_calmar": 6.0325,
+        "stress13x_holdout_era2_calmar": 8.7208,
+        "stress13x_quant_holdout_calmar": 6.2081,
+        "prop_10_5_10_full_1x_div3": {
+          "total_starts": 924,
+          "p1_pass_rate_pct": 95.02,
+          "both_pass_rate_pct": 92.64,
+          "completed_both_pass_rate_pct": 97.61,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 21,
+          "median_days_to_p1": 39.9,
+          "median_days_to_both": 66.7,
+          "worst_dd_pct_seen": 10.48
+        },
+        "prop_10_5_10_holdout_1x_div3": {
+          "total_starts": 422,
+          "p1_pass_rate_pct": 93.13,
+          "both_pass_rate_pct": 84.6,
+          "completed_both_pass_rate_pct": 93.95,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 23,
+          "median_days_to_p1": 55.6,
+          "median_days_to_both": 85.0,
+          "worst_dd_pct_seen": 10.48
+        },
+        "prop_10_5_10_full_stress13x_div3": {
+          "total_starts": 924,
+          "p1_pass_rate_pct": 93.07,
+          "both_pass_rate_pct": 88.42,
+          "completed_both_pass_rate_pct": 93.69,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 55,
+          "median_days_to_p1": 44.8,
+          "median_days_to_both": 76.3,
+          "worst_dd_pct_seen": 10.48
+        },
+        "prop_10_5_10_holdout_stress13x_div3": {
+          "total_starts": 422,
+          "p1_pass_rate_pct": 91.23,
+          "both_pass_rate_pct": 84.12,
+          "completed_both_pass_rate_pct": 94.41,
+          "fail_daily_dd_count": 0,
+          "fail_max_dd_count": 21,
+          "median_days_to_p1": 60.3,
+          "median_days_to_both": 94.6,
+          "worst_dd_pct_seen": 10.48
+        }
+      }
+    }
+  },
+  "models": [
+    "EURJPY (14 Models: 6 Default Active + 8 Optional Overlap)",
+    "EURUSD (7 Models: 4 Default Active + 3 Optional Overlap)",
+    "GBPJPY (5 Models: 4 Default Active + 1 Optional Overlap)",
+    "GER40 [1:4 0.50x SL] (5 Models: 3 Default Active + 2 Optional Overlap)",
+    "HKXHKD [1:4 0.50x SL] (4 Models: 4 Default Active)",
+    "AUDJPY (3 Models: 3 Default Active)",
+    "DJI30 [1:4 0.50x SL] (3 Models: 3 Default Active)",
+    "SPXUSD [1:4 0.50x SL] (3 Models: 3 Default Active)",
+    "UKXGBP [1:2 default / 1:4 prop_all6] (3 Models: 3 Default Active)",
+    "USDCAD (3 Models: 2 Default Active + 1 Optional Overlap)",
+    "USDCHF (3 Models: 3 Default Active)",
+    "XAUUSD (3 Models: 3 Default Active)",
+    "GBPUSD (2 Models: 2 Default Active)",
+    "AUDUSD (1 Model: 1 Default Active)",
+    "FRXEUR [1:4 0.50x SL] (1 Model: 1 Default Active)"
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "shards_harvested": [
+    "fx_s1",
+    "fx_s2",
+    "fx_s3",
+    "ma_indices",
+    "ma_metals"
+  ],
+  "expected_shards": [
+    "fx_s1",
+    "fx_s2",
+    "fx_s3",
+    "ma_metals",
+    "ma_indices"
+  ],
+  "shards_summary": [
+    {
+      "shard_id": "fx_s1",
+      "symbols": [
+        "AUDJPY",
+        "AUDUSD",
+        "EURUSD",
+        "USDCAD"
+      ],
+      "strategy_count": 14,
+      "trades_1x_count": 111,
+      "trades_stress13x_count": 111,
+      "elapsed_sec": 102.33
+    },
+    {
+      "shard_id": "fx_s2",
+      "symbols": [
+        "EURJPY"
+      ],
+      "strategy_count": 14,
+      "trades_1x_count": 276,
+      "trades_stress13x_count": 274,
+      "elapsed_sec": 160.72
+    },
+    {
+      "shard_id": "fx_s3",
+      "symbols": [
+        "GBPJPY",
+        "GBPUSD",
+        "USDCHF"
+      ],
+      "strategy_count": 10,
+      "trades_1x_count": 112,
+      "trades_stress13x_count": 110,
+      "elapsed_sec": 123.32
+    },
+    {
+      "shard_id": "ma_indices",
+      "symbols": [
+        "FRXEUR",
+        "HKXHKD",
+        "SPXUSD",
+        "UKXGBP"
+      ],
+      "strategy_count": 11,
+      "trades_1x_count": 64,
+      "trades_stress13x_count": 64,
+      "elapsed_sec": 65.52
+    },
+    {
+      "shard_id": "ma_metals",
+      "symbols": [
+        "XAUUSD"
+      ],
+      "strategy_count": 3,
+      "trades_1x_count": 21,
+      "trades_stress13x_count": 21,
+      "elapsed_sec": 78.3
+    }
+  ],
+  "symbol_era_spans": [
+    {
+      "symbol": "AUDJPY",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791149412115,
+      "max_ts_ms": 1797026398795,
+      "holdout_min_ts_ms": 1791149412115,
+      "holdout_max_ts_ms": 1797026398795,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 2,
+      "warmup_ticks": 1003194,
+      "total_ticks": 8163659
+    },
+    {
+      "symbol": "AUDUSD",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791147842090,
+      "max_ts_ms": 1797026397799,
+      "holdout_min_ts_ms": 1791147842090,
+      "holdout_max_ts_ms": 1797026397799,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 2,
+      "warmup_ticks": 510521,
+      "total_ticks": 5336233
+    },
+    {
+      "symbol": "EURJPY",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791149278630,
+      "max_ts_ms": 1797026398805,
+      "holdout_min_ts_ms": 1791149278630,
+      "holdout_max_ts_ms": 1797026398805,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 2,
+      "warmup_ticks": 1204803,
+      "total_ticks": 9114007
+    },
+    {
+      "symbol": "EURUSD",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791147670071,
+      "max_ts_ms": 1797026399137,
+      "holdout_min_ts_ms": 1791147670071,
+      "holdout_max_ts_ms": 1797026399137,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 2,
+      "warmup_ticks": 571493,
+      "total_ticks": 4935079
+    },
+    {
+      "symbol": "FRXEUR",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791180026934,
+      "max_ts_ms": 1797022799136,
+      "holdout_min_ts_ms": 1791180026934,
+      "holdout_max_ts_ms": 1797022799136,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 4,
+      "warmup_ticks": 507574,
+      "total_ticks": 2414737
+    },
+    {
+      "symbol": "GBPJPY",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791150243802,
+      "max_ts_ms": 1797026399031,
+      "holdout_min_ts_ms": 1791150243802,
+      "holdout_max_ts_ms": 1797026399031,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 2,
+      "warmup_ticks": 1529913,
+      "total_ticks": 11780450
+    },
+    {
+      "symbol": "GBPUSD",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791147695297,
+      "max_ts_ms": 1797026399170,
+      "holdout_min_ts_ms": 1791147695297,
+      "holdout_max_ts_ms": 1797026399170,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 2,
+      "warmup_ticks": 734882,
+      "total_ticks": 5319142
+    },
+    {
+      "symbol": "HKXHKD",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791162901234,
+      "max_ts_ms": 1797008399750,
+      "holdout_min_ts_ms": 1791162901234,
+      "holdout_max_ts_ms": 1797008399750,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 4,
+      "warmup_ticks": 980702,
+      "total_ticks": 3185304
+    },
+    {
+      "symbol": "SPXUSD",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791151200232,
+      "max_ts_ms": 1797023699747,
+      "holdout_min_ts_ms": 1791151200232,
+      "holdout_max_ts_ms": 1797023699747,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 4,
+      "warmup_ticks": 1135684,
+      "total_ticks": 8580588
+    },
+    {
+      "symbol": "UKXGBP",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791151357045,
+      "max_ts_ms": 1797022799725,
+      "holdout_min_ts_ms": 1791151357045,
+      "holdout_max_ts_ms": 1797022799725,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 4,
+      "warmup_ticks": 1249309,
+      "total_ticks": 3833078
+    },
+    {
+      "symbol": "USDCAD",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791147860492,
+      "max_ts_ms": 1797026399310,
+      "holdout_min_ts_ms": 1791147860492,
+      "holdout_max_ts_ms": 1797026399310,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 2,
+      "warmup_ticks": 472854,
+      "total_ticks": 6306550
+    },
+    {
+      "symbol": "USDCHF",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791147842090,
+      "max_ts_ms": 1797026399859,
+      "holdout_min_ts_ms": 1791147842090,
+      "holdout_max_ts_ms": 1797026399859,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 2,
+      "warmup_ticks": 606049,
+      "total_ticks": 5935932
+    },
+    {
+      "symbol": "XAUUSD",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791151202078,
+      "max_ts_ms": 1797026399047,
+      "holdout_min_ts_ms": 1791151202078,
+      "holdout_max_ts_ms": 1797026399047,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 4,
+      "warmup_ticks": 5982755,
+      "total_ticks": 23416569
+    }
+  ],
+  "era_spans_global": {
+    "era_2026_10_12": {
+      "min_ts_ms": 1791147670071,
+      "max_ts_ms": 1797026399859,
+      "span_ms": 5878729788,
+      "holdout_min_ts_ms": 1791147670071,
+      "holdout_max_ts_ms": 1797026399859,
+      "holdout_span_ms": 5878729788
+    }
+  },
+  "merged_trades_1x": 584,
+  "merged_trades_stress13x": 580
+}

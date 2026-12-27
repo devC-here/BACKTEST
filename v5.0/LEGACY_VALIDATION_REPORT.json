@@ -1,0 +1,355 @@
+{
+  "schema": "trd_legacy_10yr_validation_v1",
+  "results": [
+    {
+      "candidate_id": "AUDCAD_LEG01_H4_BB_MR_RAW",
+      "symbol": "AUDCAD",
+      "sizing_mode": "fixed_lot",
+      "std_holdout_tier": "REJECTED",
+      "w211_oos_tier": "REJECTED",
+      "final_tier": "REJECTED",
+      "era_15_19_w81_180": {
+        "ann_pct": -2.19,
+        "dd_pct": 5.67,
+        "calmar": 0.0,
+        "pf": 0.68,
+        "trades": 44
+      },
+      "era_21_26_w101_200": {
+        "ann_pct": 4.58,
+        "dd_pct": 2.8,
+        "calmar": 1.64,
+        "pf": 2.1,
+        "trades": 51
+      },
+      "era_21_26_w211_300": {
+        "ann_pct": 1.98,
+        "dd_pct": 1.91,
+        "calmar": 1.04,
+        "pf": 1.44,
+        "trades": 43
+      },
+      "std_fail_reasons": [
+        "comb_ann=1.19%<4.00%",
+        "min_era_ann=-2.19%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.68<1.12",
+        "stress_13x_neg"
+      ],
+      "w211_fail_reasons": [
+        "comb_ann=-0.22%<4.00%",
+        "min_era_ann=-2.19%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.68<1.12",
+        "stress_13x_neg"
+      ]
+    },
+    {
+      "candidate_id": "AUDCAD_LEG01_H4_BB_MR_RN",
+      "symbol": "AUDCAD",
+      "sizing_mode": "atr_norm",
+      "std_holdout_tier": "REJECTED",
+      "w211_oos_tier": "REJECTED",
+      "final_tier": "REJECTED",
+      "era_15_19_w81_180": {
+        "ann_pct": -1.85,
+        "dd_pct": 4.36,
+        "calmar": 0.0,
+        "pf": 0.68,
+        "trades": 44
+      },
+      "era_21_26_w101_200": {
+        "ann_pct": 3.51,
+        "dd_pct": 3.26,
+        "calmar": 1.08,
+        "pf": 1.82,
+        "trades": 51
+      },
+      "era_21_26_w211_300": {
+        "ann_pct": 1.67,
+        "dd_pct": 2.39,
+        "calmar": 0.7,
+        "pf": 1.33,
+        "trades": 43
+      },
+      "std_fail_reasons": [
+        "comb_ann=0.83%<4.00%",
+        "min_era_ann=-1.85%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.68<1.12",
+        "stress_13x_neg"
+      ],
+      "w211_fail_reasons": [
+        "comb_ann=-0.18%<4.00%",
+        "min_era_ann=-1.85%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.68<1.12",
+        "stress_13x_neg"
+      ]
+    },
+    {
+      "candidate_id": "EURUSD_LEG02_DAILY_PIVOT_NY_RAW",
+      "symbol": "EURUSD",
+      "sizing_mode": "fixed_lot",
+      "std_holdout_tier": "REJECTED",
+      "w211_oos_tier": "REJECTED",
+      "final_tier": "REJECTED",
+      "era_15_19_w81_180": {
+        "ann_pct": -2.05,
+        "dd_pct": 5.14,
+        "calmar": 0.0,
+        "pf": 0.68,
+        "trades": 58
+      },
+      "era_21_26_w101_200": {
+        "ann_pct": 1.84,
+        "dd_pct": 2.65,
+        "calmar": 0.69,
+        "pf": 1.43,
+        "trades": 49
+      },
+      "era_21_26_w211_300": {
+        "ann_pct": 3.0,
+        "dd_pct": 0.9,
+        "calmar": 3.33,
+        "pf": 1.82,
+        "trades": 43
+      },
+      "std_fail_reasons": [
+        "comb_ann=-0.11%<4.00%",
+        "min_era_ann=-2.05%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.68<1.12",
+        "stress_13x_neg"
+      ],
+      "w211_fail_reasons": [
+        "comb_ann=0.34%<4.00%",
+        "min_era_ann=-2.05%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.68<1.12",
+        "stress_13x_neg"
+      ]
+    },
+    {
+      "candidate_id": "EURUSD_LEG02_DAILY_PIVOT_NY_RN",
+      "symbol": "EURUSD",
+      "sizing_mode": "atr_norm",
+      "std_holdout_tier": "REJECTED",
+      "w211_oos_tier": "REJECTED",
+      "final_tier": "REJECTED",
+      "era_15_19_w81_180": {
+        "ann_pct": -5.13,
+        "dd_pct": 12.85,
+        "calmar": 0.0,
+        "pf": 0.68,
+        "trades": 58
+      },
+      "era_21_26_w101_200": {
+        "ann_pct": 4.6,
+        "dd_pct": 6.61,
+        "calmar": 0.7,
+        "pf": 1.43,
+        "trades": 49
+      },
+      "era_21_26_w211_300": {
+        "ann_pct": 7.5,
+        "dd_pct": 2.24,
+        "calmar": 3.35,
+        "pf": 1.82,
+        "trades": 43
+      },
+      "std_fail_reasons": [
+        "comb_ann=-0.27%<4.00%",
+        "min_era_ann=-5.13%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.68<1.12",
+        "stress_13x_neg"
+      ],
+      "w211_fail_reasons": [
+        "comb_ann=0.85%<4.00%",
+        "min_era_ann=-5.13%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.68<1.12",
+        "stress_13x_neg"
+      ]
+    },
+    {
+      "candidate_id": "GBPJPY_LEG03_H4_SQZ_BRK_RAW",
+      "symbol": "GBPJPY",
+      "sizing_mode": "fixed_lot",
+      "std_holdout_tier": "REJECTED",
+      "w211_oos_tier": "REJECTED",
+      "final_tier": "REJECTED",
+      "era_15_19_w81_180": {
+        "ann_pct": -1.85,
+        "dd_pct": 5.06,
+        "calmar": 0.0,
+        "pf": 0.6,
+        "trades": 24
+      },
+      "era_21_26_w101_200": {
+        "ann_pct": 2.04,
+        "dd_pct": 7.53,
+        "calmar": 0.27,
+        "pf": 1.33,
+        "trades": 44
+      },
+      "era_21_26_w211_300": {
+        "ann_pct": 2.99,
+        "dd_pct": 2.98,
+        "calmar": 1.0,
+        "pf": 1.48,
+        "trades": 41
+      },
+      "std_fail_reasons": [
+        "comb_ann=0.10%<4.00%",
+        "min_era_ann=-1.85%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.60<1.12",
+        "min_tr=24<30",
+        "stress_13x_neg"
+      ],
+      "w211_fail_reasons": [
+        "comb_ann=0.44%<4.00%",
+        "min_era_ann=-1.85%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.60<1.12",
+        "min_tr=24<30",
+        "stress_13x_neg"
+      ]
+    },
+    {
+      "candidate_id": "GBPJPY_LEG03_H4_SQZ_BRK_RN",
+      "symbol": "GBPJPY",
+      "sizing_mode": "atr_norm",
+      "std_holdout_tier": "REJECTED",
+      "w211_oos_tier": "REJECTED",
+      "final_tier": "REJECTED",
+      "era_15_19_w81_180": {
+        "ann_pct": -2.87,
+        "dd_pct": 7.85,
+        "calmar": 0.0,
+        "pf": 0.6,
+        "trades": 24
+      },
+      "era_21_26_w101_200": {
+        "ann_pct": 3.16,
+        "dd_pct": 11.66,
+        "calmar": 0.27,
+        "pf": 1.33,
+        "trades": 44
+      },
+      "era_21_26_w211_300": {
+        "ann_pct": 4.63,
+        "dd_pct": 4.62,
+        "calmar": 1.0,
+        "pf": 1.48,
+        "trades": 41
+      },
+      "std_fail_reasons": [
+        "comb_ann=0.15%<4.00%",
+        "min_era_ann=-2.87%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.60<1.12",
+        "min_tr=24<30",
+        "stress_13x_neg"
+      ],
+      "w211_fail_reasons": [
+        "comb_ann=0.69%<4.00%",
+        "min_era_ann=-2.87%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.60<1.12",
+        "min_tr=24<30",
+        "stress_13x_neg"
+      ]
+    },
+    {
+      "candidate_id": "USDCAD_LEG04_PDHL_SWEEP_LDN_RAW",
+      "symbol": "USDCAD",
+      "sizing_mode": "fixed_lot",
+      "std_holdout_tier": "REJECTED",
+      "w211_oos_tier": "REJECTED",
+      "final_tier": "REJECTED",
+      "era_15_19_w81_180": {
+        "ann_pct": -1.08,
+        "dd_pct": 3.47,
+        "calmar": 0.0,
+        "pf": 0.72,
+        "trades": 43
+      },
+      "era_21_26_w101_200": {
+        "ann_pct": 0.83,
+        "dd_pct": 2.25,
+        "calmar": 0.37,
+        "pf": 1.28,
+        "trades": 38
+      },
+      "era_21_26_w211_300": {
+        "ann_pct": 1.54,
+        "dd_pct": 0.8,
+        "calmar": 1.93,
+        "pf": 1.84,
+        "trades": 26
+      },
+      "std_fail_reasons": [
+        "comb_ann=-0.13%<4.00%",
+        "min_era_ann=-1.08%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.72<1.12",
+        "stress_13x_neg"
+      ],
+      "w211_fail_reasons": [
+        "comb_ann=0.16%<4.00%",
+        "min_era_ann=-1.08%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.72<1.12",
+        "min_tr=26<30",
+        "stress_13x_neg"
+      ]
+    },
+    {
+      "candidate_id": "USDCAD_LEG04_PDHL_SWEEP_LDN_RN",
+      "symbol": "USDCAD",
+      "sizing_mode": "atr_norm",
+      "std_holdout_tier": "REJECTED",
+      "w211_oos_tier": "REJECTED",
+      "final_tier": "REJECTED",
+      "era_15_19_w81_180": {
+        "ann_pct": -2.71,
+        "dd_pct": 8.68,
+        "calmar": 0.0,
+        "pf": 0.72,
+        "trades": 43
+      },
+      "era_21_26_w101_200": {
+        "ann_pct": 2.07,
+        "dd_pct": 5.63,
+        "calmar": 0.37,
+        "pf": 1.28,
+        "trades": 38
+      },
+      "era_21_26_w211_300": {
+        "ann_pct": 3.85,
+        "dd_pct": 1.99,
+        "calmar": 1.93,
+        "pf": 1.84,
+        "trades": 26
+      },
+      "std_fail_reasons": [
+        "comb_ann=-0.32%<4.00%",
+        "min_era_ann=-2.71%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.72<1.12",
+        "stress_13x_neg"
+      ],
+      "w211_fail_reasons": [
+        "comb_ann=0.40%<4.00%",
+        "min_era_ann=-2.71%<2.50%",
+        "min_calmar=0.00<0.80",
+        "min_pf=0.72<1.12",
+        "min_tr=26<30",
+        "stress_13x_neg"
+      ]
+    }
+  ]
+}

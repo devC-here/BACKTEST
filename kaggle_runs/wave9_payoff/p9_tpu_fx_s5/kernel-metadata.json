@@ -1,0 +1,18 @@
+{
+  "id": "devchaudharyyyy/trd-k1-p9-tpu-fx-s5",
+  "title": "TRD K1 P9 TPU FX S5",
+  "code_file": "run_p9.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "devchaudharyyy2/trd-10yr-ticks-shard-5",
+    "devchaudharyyyy/trd-10yr-code-sync"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "TpuV5E8"
+}

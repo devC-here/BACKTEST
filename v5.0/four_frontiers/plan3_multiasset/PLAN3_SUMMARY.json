@@ -1,0 +1,91 @@
+{
+  "plan": "PLAN3_MULTIASSET",
+  "wave": "wave1",
+  "assets": [
+    {
+      "symbol": "XAUUSD",
+      "wave": "wave1",
+      "asset_class": "METALS",
+      "tested_configs": 5844,
+      "disc_survivors": 1,
+      "holdout_finalists": 5,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "modern_2023_2025_oos": {
+        "modern_oos_evaluated": 0
+      },
+      "elapsed_s": 2068.6
+    },
+    {
+      "symbol": "XAGUSD",
+      "wave": "wave1",
+      "asset_class": "METALS",
+      "tested_configs": 5850,
+      "disc_survivors": 7,
+      "holdout_finalists": 4,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "modern_2023_2025_oos": {
+        "modern_oos_evaluated": 0
+      },
+      "elapsed_s": 452.8
+    },
+    {
+      "symbol": "WTIUSD",
+      "wave": "wave1",
+      "asset_class": "ENERGY",
+      "tested_configs": 5850,
+      "disc_survivors": 92,
+      "holdout_finalists": 11,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "modern_2023_2025_oos": {
+        "modern_oos_evaluated": 0
+      },
+      "elapsed_s": 426.2
+    },
+    {
+      "symbol": "BCOUSD",
+      "wave": "wave1",
+      "asset_class": "ENERGY",
+      "tested_configs": 5844,
+      "disc_survivors": 32,
+      "holdout_finalists": 16,
+      "certified_count": 1,
+      "strategies_saved": 1,
+      "modern_2023_2025_oos": {
+        "modern_oos_evaluated": 0
+      },
+      "elapsed_s": 422.5
+    },
+    {
+      "symbol": "SPXUSD",
+      "wave": "wave1",
+      "asset_class": "INDICES",
+      "tested_configs": 5826,
+      "disc_survivors": 1,
+      "holdout_finalists": 7,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "modern_2023_2025_oos": {
+        "modern_oos_evaluated": 0
+      },
+      "elapsed_s": 319.7
+    },
+    {
+      "symbol": "UKXGBP",
+      "wave": "wave1",
+      "asset_class": "INDICES",
+      "tested_configs": 5859,
+      "disc_survivors": 46,
+      "holdout_finalists": 14,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "modern_2023_2025_oos": {
+        "modern_oos_evaluated": 0
+      },
+      "elapsed_s": 576.6
+    }
+  ],
+  "total_certified": 1
+}

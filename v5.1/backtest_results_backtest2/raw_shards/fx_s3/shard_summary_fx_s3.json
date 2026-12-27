@@ -1,0 +1,57 @@
+{
+  "shard_id": "fx_s3",
+  "era": "era_2026_10_12",
+  "symbols": [
+    "GBPJPY",
+    "GBPUSD",
+    "USDCHF"
+  ],
+  "strategy_count": 10,
+  "trades_1x_count": 112,
+  "trades_stress13x_count": 110,
+  "symbol_era_spans": [
+    {
+      "symbol": "GBPJPY",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791150243802,
+      "max_ts_ms": 1797026399031,
+      "holdout_min_ts_ms": 1791150243802,
+      "holdout_max_ts_ms": 1797026399031,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 2,
+      "warmup_ticks": 1529913,
+      "total_ticks": 11780450
+    },
+    {
+      "symbol": "GBPUSD",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791147695297,
+      "max_ts_ms": 1797026399170,
+      "holdout_min_ts_ms": 1791147695297,
+      "holdout_max_ts_ms": 1797026399170,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 2,
+      "warmup_ticks": 734882,
+      "total_ticks": 5319142
+    },
+    {
+      "symbol": "USDCHF",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791147842090,
+      "max_ts_ms": 1797026399859,
+      "holdout_min_ts_ms": 1791147842090,
+      "holdout_max_ts_ms": 1797026399859,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 2,
+      "warmup_ticks": 606049,
+      "total_ticks": 5935932
+    }
+  ],
+  "elapsed_sec": 123.32
+}

@@ -1,0 +1,72 @@
+{
+  "shard_id": "ma_indices",
+  "era": "era_2026_10_12",
+  "symbols": [
+    "FRXEUR",
+    "HKXHKD",
+    "SPXUSD",
+    "UKXGBP"
+  ],
+  "strategy_count": 11,
+  "trades_1x_count": 64,
+  "trades_stress13x_count": 64,
+  "symbol_era_spans": [
+    {
+      "symbol": "FRXEUR",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791180026934,
+      "max_ts_ms": 1797022799136,
+      "holdout_min_ts_ms": 1791180026934,
+      "holdout_max_ts_ms": 1797022799136,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 4,
+      "warmup_ticks": 507574,
+      "total_ticks": 2414737
+    },
+    {
+      "symbol": "HKXHKD",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791162901234,
+      "max_ts_ms": 1797008399750,
+      "holdout_min_ts_ms": 1791162901234,
+      "holdout_max_ts_ms": 1797008399750,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 4,
+      "warmup_ticks": 980702,
+      "total_ticks": 3185304
+    },
+    {
+      "symbol": "SPXUSD",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791151200232,
+      "max_ts_ms": 1797023699747,
+      "holdout_min_ts_ms": 1791151200232,
+      "holdout_max_ts_ms": 1797023699747,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 4,
+      "warmup_ticks": 1135684,
+      "total_ticks": 8580588
+    },
+    {
+      "symbol": "UKXGBP",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791151357045,
+      "max_ts_ms": 1797022799725,
+      "holdout_min_ts_ms": 1791151357045,
+      "holdout_max_ts_ms": 1797022799725,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 4,
+      "warmup_ticks": 1249309,
+      "total_ticks": 3833078
+    }
+  ],
+  "elapsed_sec": 65.52
+}

@@ -1,0 +1,128 @@
+{
+  "pipeline": "V51_MULTIASSET_WAVE",
+  "harvested_utc": "2026-12-10T04:36:34.206860+00:00",
+  "total_reports": 10,
+  "total_certified": 4,
+  "results": [
+    {
+      "symbol": "AAPL",
+      "mode": "compose_v2",
+      "iid": 2,
+      "tested_configs": 2605,
+      "disc_survivors": 1849,
+      "holdout_finalists": 10,
+      "certified_count": 2,
+      "strategies_saved": 2,
+      "elapsed_s": 258.4,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\aapl_w5b_compose_v2_report.json"
+    },
+    {
+      "symbol": "FRXEUR",
+      "mode": "compose_v2",
+      "iid": 2,
+      "tested_configs": 2598,
+      "disc_survivors": 2116,
+      "holdout_finalists": 11,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 268.3,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\frxeur_w5b_compose_v2_report.json"
+    },
+    {
+      "symbol": "HKXHKD",
+      "mode": "compose_v2",
+      "iid": 6,
+      "tested_configs": 920,
+      "disc_survivors": 26,
+      "holdout_finalists": 2,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 108.2,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\hkxhkd_w5b_compose_v2_report.json"
+    },
+    {
+      "symbol": "MSFT",
+      "mode": "compose_v2",
+      "iid": 6,
+      "tested_configs": 2603,
+      "disc_survivors": 2108,
+      "holdout_finalists": 7,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 185.0,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\msft_w5b_compose_v2_report.json"
+    },
+    {
+      "symbol": "NVDA",
+      "mode": "compose_v2",
+      "iid": 2,
+      "tested_configs": 2618,
+      "disc_survivors": 2014,
+      "holdout_finalists": 9,
+      "certified_count": 1,
+      "strategies_saved": 1,
+      "elapsed_s": 208.8,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\nvda_w5b_compose_v2_report.json"
+    },
+    {
+      "symbol": "SPXUSD",
+      "mode": "compose_v2",
+      "iid": 1,
+      "tested_configs": 2672,
+      "disc_survivors": 2041,
+      "holdout_finalists": 14,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 302.5,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\spxusd_w5b_compose_v2_report.json"
+    },
+    {
+      "symbol": "TSLA",
+      "mode": "compose_v2",
+      "iid": 6,
+      "tested_configs": 2609,
+      "disc_survivors": 2159,
+      "holdout_finalists": 11,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 154.1,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\tsla_w5b_compose_v2_report.json"
+    },
+    {
+      "symbol": "UKXGBP",
+      "mode": "compose_v2",
+      "iid": 6,
+      "tested_configs": 1279,
+      "disc_survivors": 1065,
+      "holdout_finalists": 6,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 169.5,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\ukxgbp_w5b_compose_v2_report.json"
+    },
+    {
+      "symbol": "XAGUSD",
+      "mode": "compose_v2",
+      "iid": 2,
+      "tested_configs": 744,
+      "disc_survivors": 170,
+      "holdout_finalists": 2,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 138.5,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\xagusd_w5b_compose_v2_report.json"
+    },
+    {
+      "symbol": "XAUUSD",
+      "mode": "compose_v2",
+      "iid": 6,
+      "tested_configs": 2651,
+      "disc_survivors": 2117,
+      "holdout_finalists": 14,
+      "certified_count": 1,
+      "strategies_saved": 1,
+      "elapsed_s": 925.2,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\xauusd_w5b_compose_v2_report.json"
+    }
+  ]
+}

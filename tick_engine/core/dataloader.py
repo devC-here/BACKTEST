@@ -458,15 +458,17 @@ def get_chronological_split_weeks(
     split: str = "in_sample"
 ) -> list[int]:
     """
-    Returns sorted list of week numbers under strict chronological walk-forward partitioning.
-    'in_sample' (first 70% continuous weeks) or 'out_of_sample' (last 30% continuous forward weeks).
+    Returns sorted list of week numbers under centered middle-100 Holdout partitioning.
+    'in_sample' (Weeks 1..100 + 201..300) or 'out_of_sample' (Holdout Weeks 101..200).
     """
     import json
     root = Path(__file__).resolve().parent.parent.parent
     chrono_file = root / "data_splits" / "master_chronological_splits.json"
+    default_disc = list(range(1, 101)) + list(range(201, 301))
+    default_hold = list(range(101, 201))
     if not chrono_file.exists():
-        # Fallback to standard 70/30 chronological calculation
-        return list(range(1, 211)) if split in {"in_sample", "discovery"} else list(range(211, 301))
+        # Fallback to centered middle-100 Holdout partition
+        return default_disc if split in {"in_sample", "discovery", "calibration"} else default_hold
 
     with open(chrono_file, "r", encoding="utf-8") as f:
         data = json.load(f)
@@ -474,7 +476,7 @@ def get_chronological_split_weeks(
     s = symbol.upper()
     asset_data = data.get("assets", {}).get(s, {})
     if not asset_data:
-        return list(range(1, 211)) if split in {"in_sample", "discovery"} else list(range(211, 301))
+        return default_disc if split in {"in_sample", "discovery", "calibration"} else default_hold
 
     if split in {"in_sample", "discovery", "calibration"}:
         return asset_data.get("in_sample_calibration_70", {}).get("weeks", [])

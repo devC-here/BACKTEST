@@ -1,0 +1,283 @@
+{
+  "slot": "w12_cpu_ger40",
+  "accel": "cpu",
+  "status": "OK",
+  "fail": "",
+  "errors": [],
+  "parquet_file": "w12_idx_sl_w12_cpu_ger40_trades.parquet",
+  "compression": "zstd",
+  "symbols": [
+    "GER40"
+  ],
+  "strategy_count": 5,
+  "expected_strategy_count": 5,
+  "fleet_total_strategies": 19,
+  "variants": [
+    "IDX_SL_100_BASE",
+    "IDX_SL_050_TRUE1R",
+    "IDX_SL_050_CAP2",
+    "IDX_SL_060_TRUE1R",
+    "IDX_SL_070_TRUE1R"
+  ],
+  "feature_columns": [
+    "spread_to_atr_ratio",
+    "sl_to_atr_ratio",
+    "tp_to_sl_ratio",
+    "vol_regime_ratio",
+    "gk_vol_zscore",
+    "h1_er20",
+    "h4_er20",
+    "dir_htf_align",
+    "dir_d1_mom",
+    "dir_ofi_align",
+    "micro_jump_share",
+    "is_thin_hour",
+    "is_peak_session",
+    "fri_close_prox"
+  ],
+  "parquet_column_count": 41,
+  "ctx_build_count": 72,
+  "nonfinite_feature_counts": {
+    "spread_to_atr_ratio": 0,
+    "sl_to_atr_ratio": 0,
+    "tp_to_sl_ratio": 0,
+    "vol_regime_ratio": 40,
+    "gk_vol_zscore": 0,
+    "h1_er20": 0,
+    "h4_er20": 0,
+    "dir_htf_align": 80,
+    "dir_d1_mom": 0,
+    "dir_ofi_align": 0,
+    "micro_jump_share": 0,
+    "is_thin_hour": 0,
+    "is_peak_session": 0,
+    "fri_close_prox": 0
+  },
+  "min_scaled_sl_by_variant": {
+    "IDX_SL_050_CAP2": 60.4911,
+    "IDX_SL_050_TRUE1R": 60.4911,
+    "IDX_SL_060_TRUE1R": 72.5894,
+    "IDX_SL_070_TRUE1R": 84.6876,
+    "IDX_SL_100_BASE": 120.9823
+  },
+  "min_scaled_sl_by_symbol_variant": {
+    "GER40__IDX_SL_050_CAP2": 60.4911,
+    "GER40__IDX_SL_050_TRUE1R": 60.4911,
+    "GER40__IDX_SL_060_TRUE1R": 72.5894,
+    "GER40__IDX_SL_070_TRUE1R": 84.6876,
+    "GER40__IDX_SL_100_BASE": 120.9823
+  },
+  "floor5_sl_hits_by_variant": {
+    "IDX_SL_100_BASE": 0,
+    "IDX_SL_050_TRUE1R": 0,
+    "IDX_SL_050_CAP2": 0,
+    "IDX_SL_060_TRUE1R": 0,
+    "IDX_SL_070_TRUE1R": 0
+  },
+  "trades_1x_count": 29689,
+  "trades_stress13x_count": 29726,
+  "total_rows": 59415,
+  "variant_counts": {
+    "IDX_SL_100_BASE": 11863,
+    "IDX_SL_050_TRUE1R": 11888,
+    "IDX_SL_050_CAP2": 11888,
+    "IDX_SL_060_TRUE1R": 11888,
+    "IDX_SL_070_TRUE1R": 11888
+  },
+  "per_strategy_counts": {
+    "GER40_C2_4X_WX_01M180_PX_02M60_SE_07M180": {
+      "symbol": "GER40",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "a76cf9eb0912ef46c8fa96f225921dea5a8edc5d5627705e1291d0fb6d9877a6",
+      "signals_1x": 1809,
+      "signals_stress13x": 1812,
+      "trades_1x": 7952,
+      "trades_stress13x": 7970
+    },
+    "GER40_C2_5X_DX_03M240_WX_01M180_LX_03M120_S09": {
+      "symbol": "GER40",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "f02078df5d153b0ff364ea48c0d72c7aba297f15a4a774d7df70826982d6a826",
+      "signals_1x": 1410,
+      "signals_stress13x": 1411,
+      "trades_1x": 6193,
+      "trades_stress13x": 6198
+    },
+    "GER40_COMP_2X_WX_01M180_SW_03M60": {
+      "symbol": "GER40",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "sha256": "26a137498f372fd0d64c92cb6264a6e9bcbac992973c1e392a7fd50467260670",
+      "signals_1x": 1048,
+      "signals_stress13x": 1049,
+      "trades_1x": 4539,
+      "trades_stress13x": 4543
+    },
+    "GER40_P3C_NT_3X_CM_02M120_MR_01M120_TA_01M180": {
+      "symbol": "GER40",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "e3816171ab812e48fa99995070aebcc1ebf378a990efba1d271ebfda087f5cd1",
+      "signals_1x": 1877,
+      "signals_stress13x": 1880,
+      "trades_1x": 8282,
+      "trades_stress13x": 8291
+    },
+    "GER40_WX_01_M180_REF060": {
+      "symbol": "GER40",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": false,
+      "sha256": "958e449c6b5a09db3caa1c06ffbc9d513cc92539098877f5b3e8413c73b62901",
+      "signals_1x": 576,
+      "signals_stress13x": 576,
+      "trades_1x": 2723,
+      "trades_stress13x": 2724
+    }
+  },
+  "per_strategy_variant_counts": {
+    "GER40_C2_4X_WX_01M180_PX_02M60_SE_07M180": {
+      "IDX_SL_100_BASE": {
+        "1x": 1588,
+        "stress13x": 1590
+      },
+      "IDX_SL_050_TRUE1R": {
+        "1x": 1591,
+        "stress13x": 1595
+      },
+      "IDX_SL_050_CAP2": {
+        "1x": 1591,
+        "stress13x": 1595
+      },
+      "IDX_SL_060_TRUE1R": {
+        "1x": 1591,
+        "stress13x": 1595
+      },
+      "IDX_SL_070_TRUE1R": {
+        "1x": 1591,
+        "stress13x": 1595
+      }
+    },
+    "GER40_C2_5X_DX_03M240_WX_01M180_LX_03M120_S09": {
+      "IDX_SL_100_BASE": {
+        "1x": 1237,
+        "stress13x": 1238
+      },
+      "IDX_SL_050_TRUE1R": {
+        "1x": 1239,
+        "stress13x": 1240
+      },
+      "IDX_SL_050_CAP2": {
+        "1x": 1239,
+        "stress13x": 1240
+      },
+      "IDX_SL_060_TRUE1R": {
+        "1x": 1239,
+        "stress13x": 1240
+      },
+      "IDX_SL_070_TRUE1R": {
+        "1x": 1239,
+        "stress13x": 1240
+      }
+    },
+    "GER40_COMP_2X_WX_01M180_SW_03M60": {
+      "IDX_SL_100_BASE": {
+        "1x": 907,
+        "stress13x": 907
+      },
+      "IDX_SL_050_TRUE1R": {
+        "1x": 908,
+        "stress13x": 909
+      },
+      "IDX_SL_050_CAP2": {
+        "1x": 908,
+        "stress13x": 909
+      },
+      "IDX_SL_060_TRUE1R": {
+        "1x": 908,
+        "stress13x": 909
+      },
+      "IDX_SL_070_TRUE1R": {
+        "1x": 908,
+        "stress13x": 909
+      }
+    },
+    "GER40_P3C_NT_3X_CM_02M120_MR_01M120_TA_01M180": {
+      "IDX_SL_100_BASE": {
+        "1x": 1654,
+        "stress13x": 1655
+      },
+      "IDX_SL_050_TRUE1R": {
+        "1x": 1657,
+        "stress13x": 1659
+      },
+      "IDX_SL_050_CAP2": {
+        "1x": 1657,
+        "stress13x": 1659
+      },
+      "IDX_SL_060_TRUE1R": {
+        "1x": 1657,
+        "stress13x": 1659
+      },
+      "IDX_SL_070_TRUE1R": {
+        "1x": 1657,
+        "stress13x": 1659
+      }
+    },
+    "GER40_WX_01_M180_REF060": {
+      "IDX_SL_100_BASE": {
+        "1x": 543,
+        "stress13x": 544
+      },
+      "IDX_SL_050_TRUE1R": {
+        "1x": 545,
+        "stress13x": 545
+      },
+      "IDX_SL_050_CAP2": {
+        "1x": 545,
+        "stress13x": 545
+      },
+      "IDX_SL_060_TRUE1R": {
+        "1x": 545,
+        "stress13x": 545
+      },
+      "IDX_SL_070_TRUE1R": {
+        "1x": 545,
+        "stress13x": 545
+      }
+    }
+  },
+  "symbol_era_spans": [
+    {
+      "symbol": "GER40",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357545743374,
+      "max_ts_ms": 1578085199602,
+      "holdout_min_ts_ms": 1428386405670,
+      "holdout_max_ts_ms": 1507319998499,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 114479501
+    },
+    {
+      "symbol": "GER40",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609714949867,
+      "max_ts_ms": 1728072000140,
+      "holdout_min_ts_ms": 1647212402041,
+      "holdout_max_ts_ms": 1689969595251,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 89847691
+    }
+  ],
+  "elapsed_sec": 1175.75
+}

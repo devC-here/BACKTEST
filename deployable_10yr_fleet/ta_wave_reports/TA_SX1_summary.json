@@ -1,0 +1,1753 @@
+{
+  "ta_id": "TA_SX1",
+  "family_name": "TA_SX1",
+  "symbols": [
+    {
+      "symbol": "AUDUSD",
+      "tested": 624,
+      "hope_seeds": 3,
+      "refined_surv": 6,
+      "disc_surv": 6,
+      "finalists": 3,
+      "certified": 1,
+      "elapsed_s": 136.2
+    },
+    {
+      "symbol": "GBPUSD",
+      "tested": 752,
+      "hope_seeds": 5,
+      "refined_surv": 9,
+      "disc_surv": 15,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 48.8
+    },
+    {
+      "symbol": "AUDNZD",
+      "tested": 432,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 18.2
+    },
+    {
+      "symbol": "AUDCAD",
+      "tested": 496,
+      "hope_seeds": 1,
+      "refined_surv": 4,
+      "disc_surv": 5,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 66.1
+    },
+    {
+      "symbol": "EURNZD",
+      "tested": 624,
+      "hope_seeds": 3,
+      "refined_surv": 1,
+      "disc_surv": 1,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 71.5
+    },
+    {
+      "symbol": "EURGBP",
+      "tested": 560,
+      "hope_seeds": 2,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 21.8
+    },
+    {
+      "symbol": "GBPCHF",
+      "tested": 688,
+      "hope_seeds": 4,
+      "refined_surv": 9,
+      "disc_surv": 12,
+      "finalists": 1,
+      "certified": 0,
+      "elapsed_s": 76.7
+    },
+    {
+      "symbol": "NZDCAD",
+      "tested": 432,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 0,
+      "finalists": 0,
+      "certified": 0,
+      "elapsed_s": 17.5
+    }
+  ],
+  "new_certified_count": 1,
+  "new_certified": [
+    {
+      "strategy_id": "AUDUSD_SX_01_M180_REF036",
+      "symbol": "AUDUSD",
+      "ta_id": "TA_SX1",
+      "family": "SX_01",
+      "family_name": "TURN_OF_WEEK_RANGE_SWEEP",
+      "tf": 180,
+      "tier": "PORTFOLIO_COMPONENT",
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "file": "v5.0/strategies/AUDUSD/AUDUSD_SX_01_M180_REF036.py",
+      "params": {
+        "lvl_mode": "wk_mon_union",
+        "reclaim_m": "trap_2b",
+        "exit_mode": "be_ratchet",
+        "sl_m": 2.0,
+        "tp_m": 4.8,
+        "max_hold": 52,
+        "atr_max": 1.8,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0,
+        "entry_ref": "h4_strict",
+        "risk_usd": 72.0
+      },
+      "holdout_viability": {
+        "comb_ann_return_pct": 2.89,
+        "worst_dd_pct": 4.73,
+        "worst_calmar": 0.61,
+        "min_trades_per_yr": 21.8,
+        "avg_trades_per_yr": 26.5,
+        "stress_both_pos": true
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 42,
+        "trades_per_yr": 21.8,
+        "wr": 52.4,
+        "pf": 1.54,
+        "net": 339.2,
+        "ann_pips": 176.4,
+        "max_dd": 236.6,
+        "t": 1.11,
+        "ex3": 64.0,
+        "ann_return_pct": 3.53,
+        "total_return_pct": 6.78,
+        "max_dd_pct": 4.73,
+        "calmar": 0.75,
+        "avg_lot": 0.174,
+        "max_lot_used": 0.25
+      },
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 60,
+        "trades_per_yr": 31.2,
+        "wr": 51.7,
+        "pf": 1.25,
+        "net": 216.8,
+        "ann_pips": 112.7,
+        "max_dd": 154.1,
+        "t": 0.69,
+        "ex3": -55.8,
+        "ann_return_pct": 2.25,
+        "total_return_pct": 4.34,
+        "max_dd_pct": 3.08,
+        "calmar": 0.73,
+        "avg_lot": 0.187,
+        "max_lot_used": 0.3
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 42,
+        "trades_per_yr": 21.8,
+        "wr": 54.8,
+        "pf": 1.31,
+        "net": 194.6,
+        "ann_pips": 101.2,
+        "max_dd": 238.0,
+        "t": 0.69,
+        "ex3": -78.5,
+        "ann_return_pct": 2.02,
+        "total_return_pct": 3.89,
+        "max_dd_pct": 4.76,
+        "calmar": 0.42,
+        "avg_lot": 0.174,
+        "max_lot_used": 0.25
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 60,
+        "trades_per_yr": 31.2,
+        "wr": 51.7,
+        "pf": 1.19,
+        "net": 165.5,
+        "ann_pips": 86.1,
+        "max_dd": 155.4,
+        "t": 0.54,
+        "ex3": -106.3,
+        "ann_return_pct": 1.72,
+        "total_return_pct": 3.31,
+        "max_dd_pct": 3.11,
+        "calmar": 0.55,
+        "avg_lot": 0.187,
+        "max_lot_used": 0.3
+      },
+      "holdout_15_19_tr": [
+        [
+          1470182400134,
+          0.6383
+        ],
+        [
+          1472029200068,
+          -0.0576
+        ],
+        [
+          1473951600091,
+          0.618
+        ],
+        [
+          1478789648225,
+          -0.7236
+        ],
+        [
+          1478880985826,
+          -0.7528
+        ],
+        [
+          1479243600308,
+          0.0066
+        ],
+        [
+          1480442400320,
+          0.1105
+        ],
+        [
+          1483520400300,
+          -1.0621
+        ],
+        [
+          1486039731897,
+          1.8214
+        ],
+        [
+          1487764800606,
+          0.4378
+        ],
+        [
+          1488446852721,
+          -0.7735
+        ],
+        [
+          1489052343828,
+          1.7493
+        ],
+        [
+          1491303933002,
+          1.7936
+        ],
+        [
+          1492026620528,
+          -0.7455
+        ],
+        [
+          1493758800168,
+          -0.0286
+        ],
+        [
+          1493836621940,
+          1.7688
+        ],
+        [
+          1495616400719,
+          0.2831
+        ],
+        [
+          1496326758688,
+          1.8275
+        ],
+        [
+          1500411600103,
+          0.4288
+        ],
+        [
+          1501027200289,
+          -0.0512
+        ],
+        [
+          1501120489886,
+          1.7565
+        ],
+        [
+          1501854586430,
+          -0.783
+        ],
+        [
+          1503046801607,
+          0.1224
+        ],
+        [
+          1503447715788,
+          -0.7434
+        ],
+        [
+          1504483200252,
+          0.4746
+        ],
+        [
+          1505313288665,
+          -0.7616
+        ],
+        [
+          1507298745760,
+          1.8392
+        ],
+        [
+          1508468401670,
+          -0.2961
+        ],
+        [
+          1509969600043,
+          0.5928
+        ],
+        [
+          1510099200449,
+          0.6762
+        ],
+        [
+          1511378265512,
+          -0.7497
+        ],
+        [
+          1515596400689,
+          0.2625
+        ],
+        [
+          1516848565962,
+          1.8378
+        ],
+        [
+          1517366014501,
+          -0.7644
+        ],
+        [
+          1517465529041,
+          -0.7293
+        ],
+        [
+          1518631200521,
+          -0.4342
+        ],
+        [
+          1520337462559,
+          -0.7758
+        ],
+        [
+          1521795601357,
+          0.045
+        ],
+        [
+          1522813262548,
+          -0.752
+        ],
+        [
+          1522872000038,
+          -0.792
+        ],
+        [
+          1523044799640,
+          0.2223
+        ],
+        [
+          1528823545638,
+          -0.7524
+        ]
+      ],
+      "holdout_21_26_tr": [
+        [
+          1671629601327,
+          -0.7392
+        ],
+        [
+          1671796800003,
+          0.0108
+        ],
+        [
+          1672733101620,
+          -0.7514
+        ],
+        [
+          1672855200093,
+          0.4609
+        ],
+        [
+          1673535600078,
+          0.1111
+        ],
+        [
+          1674064800084,
+          -0.1339
+        ],
+        [
+          1675350000048,
+          0.3285
+        ],
+        [
+          1675792631192,
+          -0.7428
+        ],
+        [
+          1676066397616,
+          0.2464
+        ],
+        [
+          1676381555069,
+          -0.7752
+        ],
+        [
+          1676494800181,
+          0.4836
+        ],
+        [
+          1678201427239,
+          1.746
+        ],
+        [
+          1679518800118,
+          -0.0304
+        ],
+        [
+          1682666164506,
+          1.826
+        ],
+        [
+          1683169200295,
+          0.0288
+        ],
+        [
+          1684227602163,
+          -0.006
+        ],
+        [
+          1685556000130,
+          0.3808
+        ],
+        [
+          1688137200341,
+          0.5966
+        ],
+        [
+          1688623200045,
+          0.486
+        ],
+        [
+          1689779023682,
+          -0.765
+        ],
+        [
+          1689863153330,
+          -0.762
+        ],
+        [
+          1690423107809,
+          -0.7794
+        ],
+        [
+          1692079200060,
+          0.8576
+        ],
+        [
+          1692176400307,
+          0.0315
+        ],
+        [
+          1692698203123,
+          -0.7614
+        ],
+        [
+          1692800570677,
+          -0.7786
+        ],
+        [
+          1693321200204,
+          -0.124
+        ],
+        [
+          1695405600050,
+          0.378
+        ],
+        [
+          1697208305145,
+          1.7664
+        ],
+        [
+          1697560056196,
+          -0.7623
+        ],
+        [
+          1697738401218,
+          -0.0323
+        ],
+        [
+          1698861600169,
+          0.3933
+        ],
+        [
+          1701916051937,
+          -0.7735
+        ],
+        [
+          1702494001369,
+          -0.7667
+        ],
+        [
+          1706637600881,
+          0.4312
+        ],
+        [
+          1706756400173,
+          0.3978
+        ],
+        [
+          1707436800199,
+          0.386
+        ],
+        [
+          1707933809152,
+          -0.7707
+        ],
+        [
+          1708452000993,
+          0.717
+        ],
+        [
+          1709093670232,
+          -0.7668
+        ],
+        [
+          1710385200349,
+          0.3289
+        ],
+        [
+          1711335600134,
+          0.5529
+        ],
+        [
+          1711638000084,
+          0.4728
+        ],
+        [
+          1713882717722,
+          -0.7568
+        ],
+        [
+          1714739430867,
+          1.83
+        ],
+        [
+          1715126491142,
+          -0.7476
+        ],
+        [
+          1715623200146,
+          -0.0312
+        ],
+        [
+          1715811000920,
+          1.77
+        ],
+        [
+          1716388260562,
+          -0.756
+        ],
+        [
+          1717653600042,
+          0.2596
+        ],
+        [
+          1718718260297,
+          -0.7584
+        ],
+        [
+          1720015722343,
+          1.7917
+        ],
+        [
+          1720720800127,
+          0.4401
+        ],
+        [
+          1721228400067,
+          -0.0625
+        ],
+        [
+          1721325805600,
+          -0.7566
+        ],
+        [
+          1723023342335,
+          -0.7403
+        ],
+        [
+          1724079008142,
+          1.7946
+        ],
+        [
+          1724824800089,
+          0.1848
+        ],
+        [
+          1726160814570,
+          -0.7619
+        ],
+        [
+          1727920019751,
+          -0.7616
+        ]
+      ],
+      "holdout_15_19_stress_tr": [
+        [
+          1470182400134,
+          0.6319
+        ],
+        [
+          1472029200068,
+          -0.0638
+        ],
+        [
+          1473951600091,
+          0.6124
+        ],
+        [
+          1478789642858,
+          -0.7229
+        ],
+        [
+          1478880982067,
+          -0.7431
+        ],
+        [
+          1479243600308,
+          0.0015
+        ],
+        [
+          1480442400320,
+          0.1026
+        ],
+        [
+          1483520400300,
+          -1.0709
+        ],
+        [
+          1485918000924,
+          0.0383
+        ],
+        [
+          1487764800606,
+          0.4292
+        ],
+        [
+          1488446736636,
+          -0.7719
+        ],
+        [
+          1489052348129,
+          1.7536
+        ],
+        [
+          1491303934882,
+          1.7952
+        ],
+        [
+          1492026620046,
+          -0.7453
+        ],
+        [
+          1493758800168,
+          -0.0415
+        ],
+        [
+          1493837541848,
+          1.769
+        ],
+        [
+          1495616400719,
+          0.2763
+        ],
+        [
+          1496327427942,
+          1.8264
+        ],
+        [
+          1500411600103,
+          0.4214
+        ],
+        [
+          1501016400148,
+          0.0306
+        ],
+        [
+          1501120513372,
+          1.7566
+        ],
+        [
+          1501851572722,
+          -0.7771
+        ],
+        [
+          1503046801607,
+          0.115
+        ],
+        [
+          1503447713972,
+          -0.7432
+        ],
+        [
+          1504483200252,
+          0.4689
+        ],
+        [
+          1505313285818,
+          -0.7561
+        ],
+        [
+          1507654800112,
+          0.7662
+        ],
+        [
+          1508468401670,
+          -0.3043
+        ],
+        [
+          1509969600043,
+          0.5862
+        ],
+        [
+          1510099200449,
+          0.6676
+        ],
+        [
+          1511377879159,
+          -0.7513
+        ],
+        [
+          1515596400689,
+          0.2546
+        ],
+        [
+          1516848607255,
+          1.8388
+        ],
+        [
+          1517366010820,
+          -0.7633
+        ],
+        [
+          1517465528777,
+          -0.732
+        ],
+        [
+          1518631200521,
+          -0.4393
+        ],
+        [
+          1520337462501,
+          -0.7759
+        ],
+        [
+          1521795601357,
+          0.0392
+        ],
+        [
+          1522811188031,
+          -0.7504
+        ],
+        [
+          1522872000038,
+          -0.7998
+        ],
+        [
+          1523044799640,
+          0.2138
+        ],
+        [
+          1528823538258,
+          -0.7522
+        ]
+      ],
+      "holdout_21_26_stress_tr": [
+        [
+          1671629601225,
+          -0.7371
+        ],
+        [
+          1671786000250,
+          0.0403
+        ],
+        [
+          1672733101620,
+          -0.7601
+        ],
+        [
+          1672855200093,
+          0.4551
+        ],
+        [
+          1673535600078,
+          0.1055
+        ],
+        [
+          1674064800084,
+          -0.1399
+        ],
+        [
+          1675350000048,
+          0.3206
+        ],
+        [
+          1675792625019,
+          -0.7381
+        ],
+        [
+          1676066397616,
+          0.2319
+        ],
+        [
+          1676381554864,
+          -0.7739
+        ],
+        [
+          1676494800181,
+          0.4778
+        ],
+        [
+          1678201427544,
+          1.75
+        ],
+        [
+          1679518800118,
+          -0.0489
+        ],
+        [
+          1682640000264,
+          0.985
+        ],
+        [
+          1683169200295,
+          0.0216
+        ],
+        [
+          1684227602163,
+          -0.015
+        ],
+        [
+          1685556000130,
+          0.3724
+        ],
+        [
+          1688137200341,
+          0.588
+        ],
+        [
+          1688623200045,
+          0.477
+        ],
+        [
+          1689779011266,
+          -0.7644
+        ],
+        [
+          1689863151353,
+          -0.7662
+        ],
+        [
+          1690423081837,
+          -0.7808
+        ],
+        [
+          1692079200060,
+          0.8502
+        ],
+        [
+          1692176400307,
+          0.0257
+        ],
+        [
+          1692698202757,
+          -0.7626
+        ],
+        [
+          1692800550859,
+          -0.7773
+        ],
+        [
+          1693321200204,
+          -0.133
+        ],
+        [
+          1695405600050,
+          0.3699
+        ],
+        [
+          1697208310716,
+          1.7658
+        ],
+        [
+          1697560044070,
+          -0.7654
+        ],
+        [
+          1697738401218,
+          -0.0417
+        ],
+        [
+          1698861600169,
+          0.3805
+        ],
+        [
+          1701916040552,
+          -0.7734
+        ],
+        [
+          1702494001369,
+          -0.7784
+        ],
+        [
+          1706637600881,
+          0.4216
+        ],
+        [
+          1706810400064,
+          0.4614
+        ],
+        [
+          1707436800199,
+          0.377
+        ],
+        [
+          1707933792870,
+          -0.7717
+        ],
+        [
+          1708452000993,
+          0.7044
+        ],
+        [
+          1709093452663,
+          -0.76
+        ],
+        [
+          1710385200349,
+          0.3192
+        ],
+        [
+          1711335600134,
+          0.5443
+        ],
+        [
+          1711638000084,
+          0.4616
+        ],
+        [
+          1713882050361,
+          -0.7569
+        ],
+        [
+          1714739431652,
+          1.8422
+        ],
+        [
+          1715126453070,
+          -0.748
+        ],
+        [
+          1715623200146,
+          -0.0409
+        ],
+        [
+          1715811095597,
+          1.7695
+        ],
+        [
+          1716388260349,
+          -0.7616
+        ],
+        [
+          1717653600042,
+          0.25
+        ],
+        [
+          1718718169184,
+          -0.7548
+        ],
+        [
+          1720015729574,
+          1.7988
+        ],
+        [
+          1720720800127,
+          0.4279
+        ],
+        [
+          1721228400067,
+          -0.0719
+        ],
+        [
+          1721325796161,
+          -0.7623
+        ],
+        [
+          1723023342335,
+          -0.7446
+        ],
+        [
+          1724079008350,
+          1.7958
+        ],
+        [
+          1724824800089,
+          0.1754
+        ],
+        [
+          1726160791335,
+          -0.7618
+        ],
+        [
+          1727919878237,
+          -0.7656
+        ]
+      ]
+    }
+  ],
+  "top_diagnostics": [
+    {
+      "candidate_id": "AUDUSD_SX_01_M240_REF035",
+      "symbol": "AUDUSD",
+      "family": "SX_01",
+      "family_name": "TURN_OF_WEEK_RANGE_SWEEP",
+      "tf": 240,
+      "params": {
+        "lvl_mode": "wk_mon_union",
+        "reclaim_m": "wick_1b",
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.6,
+        "tp_m": 3.8,
+        "max_hold": 36,
+        "atr_max": 1.8,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0,
+        "entry_ref": "h4_strict",
+        "risk_usd": 72.0
+      },
+      "max_spread": 2.4,
+      "disc_tier": "STRICT_DISC",
+      "disc_score": 8.16,
+      "diag_score": 4.69,
+      "disc_viability": {
+        "comb_ann_return_pct": 5.59,
+        "worst_dd_pct": 6.49,
+        "worst_calmar": 0.86,
+        "min_trades_per_yr": 23.1,
+        "avg_trades_per_yr": 24.1,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 78,
+        "trades_per_yr": 25.2,
+        "wr": 48.7,
+        "pf": 1.65,
+        "net": 773.3,
+        "ann_pips": 249.7,
+        "max_dd": 167.8,
+        "t": 1.81,
+        "ex3": 501.9,
+        "ann_return_pct": 4.99,
+        "total_return_pct": 15.47,
+        "max_dd_pct": 3.36,
+        "calmar": 1.49,
+        "avg_lot": 0.195,
+        "max_lot_used": 0.4
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 89,
+        "trades_per_yr": 23.1,
+        "wr": 56.2,
+        "pf": 1.84,
+        "net": 1166.4,
+        "ann_pips": 303.3,
+        "max_dd": 324.3,
+        "t": 2.43,
+        "ex3": 892.0,
+        "ann_return_pct": 6.07,
+        "total_return_pct": 23.33,
+        "max_dd_pct": 6.49,
+        "calmar": 0.94,
+        "avg_lot": 0.206,
+        "max_lot_used": 0.34
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 167,
+        "trades_per_yr": 24.1,
+        "wr": 52.7,
+        "pf": 1.75,
+        "net": 1939.6,
+        "ann_pips": 279.4,
+        "max_dd": 324.3,
+        "t": 3.03,
+        "ex3": 1664.9,
+        "ann_return_pct": 5.59,
+        "total_return_pct": 38.79,
+        "max_dd_pct": 6.49,
+        "calmar": 0.86,
+        "avg_lot": 0.201,
+        "max_lot_used": 0.4
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0
+    },
+    {
+      "candidate_id": "GBPUSD_SX_01_M180_REF004",
+      "symbol": "GBPUSD",
+      "family": "SX_01",
+      "family_name": "TURN_OF_WEEK_RANGE_SWEEP",
+      "tf": 180,
+      "params": {
+        "lvl_mode": "mon_range",
+        "reclaim_m": "trap_2b",
+        "exit_mode": "be_ratchet",
+        "sl_m": 2.0,
+        "tp_m": 4.8,
+        "max_hold": 52,
+        "atr_max": 1.8,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0,
+        "entry_ref": "base",
+        "risk_usd": 72.0
+      },
+      "max_spread": 2.4,
+      "disc_tier": "STRICT_DISC",
+      "disc_score": 6.11,
+      "diag_score": 3.94,
+      "disc_viability": {
+        "comb_ann_return_pct": 4.55,
+        "worst_dd_pct": 5.22,
+        "worst_calmar": 0.87,
+        "min_trades_per_yr": 25.2,
+        "avg_trades_per_yr": 31.7,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 78,
+        "trades_per_yr": 25.2,
+        "wr": 56.4,
+        "pf": 1.64,
+        "net": 700.8,
+        "ann_pips": 226.4,
+        "max_dd": 125.4,
+        "t": 1.77,
+        "ex3": 421.2,
+        "ann_return_pct": 4.53,
+        "total_return_pct": 14.02,
+        "max_dd_pct": 2.51,
+        "calmar": 1.8,
+        "avg_lot": 0.112,
+        "max_lot_used": 0.19
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 147,
+        "trades_per_yr": 38.2,
+        "wr": 49.7,
+        "pf": 1.42,
+        "net": 877.4,
+        "ann_pips": 228.1,
+        "max_dd": 261.2,
+        "t": 1.67,
+        "ex3": 598.5,
+        "ann_return_pct": 4.56,
+        "total_return_pct": 17.55,
+        "max_dd_pct": 5.22,
+        "calmar": 0.87,
+        "avg_lot": 0.126,
+        "max_lot_used": 0.23
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 225,
+        "trades_per_yr": 32.4,
+        "wr": 52.0,
+        "pf": 1.49,
+        "net": 1578.2,
+        "ann_pips": 227.3,
+        "max_dd": 261.2,
+        "t": 2.4,
+        "ex3": 1298.1,
+        "ann_return_pct": 4.55,
+        "total_return_pct": 31.56,
+        "max_dd_pct": 5.22,
+        "calmar": 0.87,
+        "avg_lot": 0.121,
+        "max_lot_used": 0.23
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0
+    },
+    {
+      "candidate_id": "AUDNZD_SX_01_M180_0000",
+      "symbol": "AUDNZD",
+      "family": "SX_01",
+      "family_name": "TURN_OF_WEEK_RANGE_SWEEP",
+      "tf": 180,
+      "params": {
+        "lvl_mode": "mon_range",
+        "reclaim_m": "wick_1b",
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.4,
+        "tp_m": 3.0,
+        "max_hold": 24,
+        "atr_max": 1.8,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 5.2,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": -0.06,
+      "disc_viability": {
+        "comb_ann_return_pct": -1.04,
+        "worst_dd_pct": 8.38,
+        "worst_calmar": 0.0,
+        "min_trades_per_yr": 29.4,
+        "avg_trades_per_yr": 33.4,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=-1.04%<3.00%",
+          "min_era_ann=-1.23%<2.00%",
+          "min_cal=0.00<0.70",
+          "min_pf=0.90<1.12",
+          "stress_13x_neg",
+          "subs=1/4(min=0.78)",
+          "ex3<=0",
+          "t=-0.56(15:-0.45,21:-0.35)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 91,
+        "trades_per_yr": 29.4,
+        "wr": 38.5,
+        "pf": 0.9,
+        "net": -343.1,
+        "ann_pips": -110.8,
+        "max_dd": 560.1,
+        "t": -0.45,
+        "ex3": -779.1,
+        "ann_return_pct": -1.23,
+        "total_return_pct": -3.82,
+        "max_dd_pct": 6.23,
+        "calmar": 0.0,
+        "avg_lot": 0.405,
+        "max_lot_used": 0.5
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 144,
+        "trades_per_yr": 37.4,
+        "wr": 36.1,
+        "pf": 0.93,
+        "net": -305.7,
+        "ann_pips": -79.5,
+        "max_dd": 753.6,
+        "t": -0.35,
+        "ex3": -737.6,
+        "ann_return_pct": -0.88,
+        "total_return_pct": -3.4,
+        "max_dd_pct": 8.38,
+        "calmar": 0.0,
+        "avg_lot": 0.477,
+        "max_lot_used": 0.5
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 235,
+        "trades_per_yr": 33.9,
+        "wr": 37.0,
+        "pf": 0.92,
+        "net": -648.9,
+        "ann_pips": -93.5,
+        "max_dd": 753.6,
+        "t": -0.56,
+        "ex3": -1084.9,
+        "ann_return_pct": -1.04,
+        "total_return_pct": -7.22,
+        "max_dd_pct": 8.38,
+        "calmar": 0.0,
+        "avg_lot": 0.449,
+        "max_lot_used": 0.5
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0
+    },
+    {
+      "candidate_id": "AUDCAD_SX_03_M180_0018",
+      "symbol": "AUDCAD",
+      "family": "SX_03",
+      "family_name": "WMR_FIX_EXHAUSTION_REVERSAL",
+      "tf": 180,
+      "params": {
+        "ext_k": 1.5,
+        "guard": "adx_cap",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.4,
+        "tp_m": 2.8,
+        "max_hold": 18,
+        "atr_max": 1.75,
+        "roll_flat": 0,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 4.2,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 1.38,
+      "diag_score": 0.99,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.7,
+        "worst_dd_pct": 2.37,
+        "worst_calmar": 0.72,
+        "min_trades_per_yr": 17.1,
+        "avg_trades_per_yr": 18.1,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 53,
+        "trades_per_yr": 17.1,
+        "wr": 67.9,
+        "pf": 1.7,
+        "net": 428.8,
+        "ann_pips": 138.5,
+        "max_dd": 166.6,
+        "t": 1.47,
+        "ex3": 233.9,
+        "ann_return_pct": 1.97,
+        "total_return_pct": 6.11,
+        "max_dd_pct": 2.37,
+        "calmar": 0.83,
+        "avg_lot": 0.323,
+        "max_lot_used": 0.5
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 74,
+        "trades_per_yr": 19.2,
+        "wr": 64.9,
+        "pf": 1.46,
+        "net": 399.0,
+        "ann_pips": 103.7,
+        "max_dd": 154.2,
+        "t": 1.3,
+        "ex3": 185.8,
+        "ann_return_pct": 1.48,
+        "total_return_pct": 5.68,
+        "max_dd_pct": 2.2,
+        "calmar": 0.67,
+        "avg_lot": 0.367,
+        "max_lot_used": 0.5
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 127,
+        "trades_per_yr": 18.3,
+        "wr": 66.1,
+        "pf": 1.56,
+        "net": 827.8,
+        "ann_pips": 119.2,
+        "max_dd": 166.6,
+        "t": 1.95,
+        "ex3": 601.9,
+        "ann_return_pct": 1.7,
+        "total_return_pct": 11.79,
+        "max_dd_pct": 2.37,
+        "calmar": 0.72,
+        "avg_lot": 0.349,
+        "max_lot_used": 0.5
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0
+    },
+    {
+      "candidate_id": "EURNZD_SX_02_M240_REF032",
+      "symbol": "EURNZD",
+      "family": "SX_02",
+      "family_name": "NR4_INSIDE_VOL_EXPANSION",
+      "tf": 240,
+      "params": {
+        "comp_mode": "nr4_2b_box",
+        "br_min": 0.5,
+        "exit_mode": "tp_time",
+        "sl_m": 2.1,
+        "tp_m": 5.2,
+        "max_hold": 64,
+        "atr_max": 1.85,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0,
+        "entry_ref": "prime_lon_ny",
+        "risk_usd": 72.0
+      },
+      "max_spread": 6.0,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 2.87,
+      "diag_score": 1.97,
+      "disc_viability": {
+        "comb_ann_return_pct": 3.03,
+        "worst_dd_pct": 4.54,
+        "worst_calmar": 0.67,
+        "min_trades_per_yr": 9.0,
+        "avg_trades_per_yr": 10.5,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 28,
+        "trades_per_yr": 9.0,
+        "wr": 53.6,
+        "pf": 1.91,
+        "net": 759.4,
+        "ann_pips": 245.3,
+        "max_dd": 202.0,
+        "t": 1.43,
+        "ex3": 246.4,
+        "ann_return_pct": 2.73,
+        "total_return_pct": 8.44,
+        "max_dd_pct": 2.25,
+        "calmar": 1.21,
+        "avg_lot": 0.124,
+        "max_lot_used": 0.2
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 46,
+        "trades_per_yr": 12.0,
+        "wr": 43.5,
+        "pf": 1.71,
+        "net": 1132.4,
+        "ann_pips": 294.4,
+        "max_dd": 408.2,
+        "t": 1.57,
+        "ex3": 619.2,
+        "ann_return_pct": 3.27,
+        "total_return_pct": 12.59,
+        "max_dd_pct": 4.54,
+        "calmar": 0.72,
+        "avg_lot": 0.136,
+        "max_lot_used": 0.19
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 74,
+        "trades_per_yr": 10.7,
+        "wr": 47.3,
+        "pf": 1.78,
+        "net": 1891.7,
+        "ann_pips": 272.5,
+        "max_dd": 408.2,
+        "t": 2.13,
+        "ex3": 1377.1,
+        "ann_return_pct": 3.03,
+        "total_return_pct": 21.04,
+        "max_dd_pct": 4.54,
+        "calmar": 0.67,
+        "avg_lot": 0.131,
+        "max_lot_used": 0.2
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0
+    },
+    {
+      "candidate_id": "EURGBP_SX_03_M180_REF008",
+      "symbol": "EURGBP",
+      "family": "SX_03",
+      "family_name": "WMR_FIX_EXHAUSTION_REVERSAL",
+      "tf": 180,
+      "params": {
+        "ext_k": 1.85,
+        "guard": "h4_guard",
+        "exit_mode": "chandelier_15",
+        "sl_m": 1.5,
+        "tp_m": 3.4,
+        "max_hold": 28,
+        "atr_max": 1.75,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0,
+        "entry_ref": "base",
+        "risk_usd": 72.0
+      },
+      "max_spread": 2.4,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 0.29,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.36,
+        "worst_dd_pct": 5.61,
+        "worst_calmar": 0.24,
+        "min_trades_per_yr": 13.3,
+        "avg_trades_per_yr": 15.2,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.36%<3.00%",
+          "min_era_ann=1.27%<2.00%",
+          "min_cal=0.23<0.70",
+          "subs=2/4(min=0.79)",
+          "t=0.91(15:0.65,21:0.63)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 53,
+        "trades_per_yr": 17.1,
+        "wr": 43.4,
+        "pf": 1.24,
+        "net": 190.5,
+        "ann_pips": 61.5,
+        "max_dd": 166.2,
+        "t": 0.65,
+        "ex3": -25.0,
+        "ann_return_pct": 1.48,
+        "total_return_pct": 4.57,
+        "max_dd_pct": 3.98,
+        "calmar": 0.37,
+        "avg_lot": 0.194,
+        "max_lot_used": 0.33
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 51,
+        "trades_per_yr": 13.3,
+        "wr": 41.2,
+        "pf": 1.24,
+        "net": 204.4,
+        "ann_pips": 53.2,
+        "max_dd": 233.9,
+        "t": 0.63,
+        "ex3": -8.1,
+        "ann_return_pct": 1.27,
+        "total_return_pct": 4.9,
+        "max_dd_pct": 5.61,
+        "calmar": 0.23,
+        "avg_lot": 0.28,
+        "max_lot_used": 0.48
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 104,
+        "trades_per_yr": 15.0,
+        "wr": 42.3,
+        "pf": 1.24,
+        "net": 395.0,
+        "ann_pips": 56.9,
+        "max_dd": 233.9,
+        "t": 0.91,
+        "ex3": 179.3,
+        "ann_return_pct": 1.36,
+        "total_return_pct": 9.47,
+        "max_dd_pct": 5.61,
+        "calmar": 0.24,
+        "avg_lot": 0.236,
+        "max_lot_used": 0.48
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0
+    },
+    {
+      "candidate_id": "GBPCHF_SX_01_M240_REF060",
+      "symbol": "GBPCHF",
+      "family": "SX_01",
+      "family_name": "TURN_OF_WEEK_RANGE_SWEEP",
+      "tf": 240,
+      "params": {
+        "lvl_mode": "mon_range",
+        "reclaim_m": "wick_1b",
+        "exit_mode": "be_ratchet",
+        "sl_m": 2.0,
+        "tp_m": 4.8,
+        "max_hold": 52,
+        "atr_max": 1.8,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0,
+        "entry_ref": "tight_spread_er_mr",
+        "risk_usd": 72.0
+      },
+      "max_spread": 5.2,
+      "disc_tier": "PORTFOLIO_COMPONENT_DISC",
+      "disc_score": 3.03,
+      "diag_score": 2.2,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.65,
+        "worst_dd_pct": 3.08,
+        "worst_calmar": 0.86,
+        "min_trades_per_yr": 14.9,
+        "avg_trades_per_yr": 20.6,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 46,
+        "trades_per_yr": 14.9,
+        "wr": 52.2,
+        "pf": 1.65,
+        "net": 327.0,
+        "ann_pips": 105.6,
+        "max_dd": 125.1,
+        "t": 1.36,
+        "ex3": 92.7,
+        "ann_return_pct": 2.59,
+        "total_return_pct": 8.01,
+        "max_dd_pct": 3.06,
+        "calmar": 0.85,
+        "avg_lot": 0.077,
+        "max_lot_used": 0.13
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 101,
+        "trades_per_yr": 26.3,
+        "wr": 55.4,
+        "pf": 1.39,
+        "net": 425.4,
+        "ann_pips": 110.6,
+        "max_dd": 125.8,
+        "t": 1.33,
+        "ex3": 199.9,
+        "ann_return_pct": 2.71,
+        "total_return_pct": 10.42,
+        "max_dd_pct": 3.08,
+        "calmar": 0.88,
+        "avg_lot": 0.114,
+        "max_lot_used": 0.2
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 147,
+        "trades_per_yr": 21.2,
+        "wr": 54.4,
+        "pf": 1.47,
+        "net": 752.4,
+        "ann_pips": 108.4,
+        "max_dd": 125.8,
+        "t": 1.89,
+        "ex3": 518.1,
+        "ann_return_pct": 2.66,
+        "total_return_pct": 18.43,
+        "max_dd_pct": 3.08,
+        "calmar": 0.86,
+        "avg_lot": 0.102,
+        "max_lot_used": 0.2
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0
+    },
+    {
+      "candidate_id": "NZDCAD_SX_02_M180_0004",
+      "symbol": "NZDCAD",
+      "family": "SX_02",
+      "family_name": "NR4_INSIDE_VOL_EXPANSION",
+      "tf": 180,
+      "params": {
+        "comp_mode": "nr4_break",
+        "br_min": 0.42,
+        "exit_mode": "ind_exit",
+        "sl_m": 1.5,
+        "tp_m": 3.6,
+        "max_hold": 32,
+        "atr_max": 1.85,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 75.0
+      },
+      "max_spread": 4.5,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": -0.0,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.35,
+        "worst_dd_pct": 9.87,
+        "worst_calmar": 0.04,
+        "min_trades_per_yr": 46.8,
+        "avg_trades_per_yr": 49.8,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.35%<3.00%",
+          "min_era_ann=-0.01%<2.00%",
+          "min_cal=0.00<0.70",
+          "min_pf=1.00<1.12",
+          "stress_13x_neg",
+          "ex3<=0",
+          "t=0.13(15:0.21,21:-0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 145,
+        "trades_per_yr": 46.8,
+        "wr": 31.0,
+        "pf": 1.04,
+        "net": 175.6,
+        "ann_pips": 56.7,
+        "max_dd": 445.3,
+        "t": 0.21,
+        "ex3": -207.5,
+        "ann_return_pct": 0.81,
+        "total_return_pct": 2.5,
+        "max_dd_pct": 6.34,
+        "calmar": 0.13,
+        "avg_lot": 0.299,
+        "max_lot_used": 0.5
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 203,
+        "trades_per_yr": 52.8,
+        "wr": 30.0,
+        "pf": 1.0,
+        "net": -4.0,
+        "ann_pips": -1.0,
+        "max_dd": 693.3,
+        "t": -0.0,
+        "ex3": -386.9,
+        "ann_return_pct": -0.01,
+        "total_return_pct": -0.06,
+        "max_dd_pct": 9.87,
+        "calmar": 0.0,
+        "avg_lot": 0.35,
+        "max_lot_used": 0.5
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 348,
+        "trades_per_yr": 50.1,
+        "wr": 30.5,
+        "pf": 1.02,
+        "net": 171.6,
+        "ann_pips": 24.7,
+        "max_dd": 693.3,
+        "t": 0.13,
+        "ex3": -212.0,
+        "ann_return_pct": 0.35,
+        "total_return_pct": 2.44,
+        "max_dd_pct": 9.87,
+        "calmar": 0.04,
+        "avg_lot": 0.329,
+        "max_lot_used": 0.5
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0
+    }
+  ]
+}

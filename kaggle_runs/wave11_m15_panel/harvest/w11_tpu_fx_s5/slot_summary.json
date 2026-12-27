@@ -1,0 +1,64 @@
+{
+  "slot": "w11_tpu_fx_s5",
+  "accel": "tpu",
+  "status": "OK",
+  "fail": "",
+  "errors": [],
+  "numba_enabled": true,
+  "parquet_file": "m15_panel_w11_tpu_fx_s5.parquet",
+  "compression": "zstd",
+  "columns": [
+    "symbol",
+    "era",
+    "bar_close_ms",
+    "open",
+    "high",
+    "low",
+    "close",
+    "mean_spread_pips",
+    "tick_count",
+    "m15_ofi",
+    "m15_rv",
+    "m15_bv"
+  ],
+  "symbols": [
+    "EURJPY"
+  ],
+  "era_blocks": [
+    {
+      "symbol": "EURJPY",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2015_2019",
+      "pip_size": 0.01,
+      "weeks_count": 261,
+      "total_ticks": 168292761,
+      "bars_count": 102885,
+      "min_bar_close_ms": 1420409700000,
+      "max_bar_close_ms": 1577829600000,
+      "nan_spread_count": 0,
+      "nan_ofi_count": 0,
+      "nan_rv_count": 0,
+      "nan_bv_count": 0,
+      "elapsed_sec": 84.04
+    },
+    {
+      "symbol": "EURJPY",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2026",
+      "pip_size": 0.01,
+      "weeks_count": 300,
+      "total_ticks": 276536292,
+      "bars_count": 143319,
+      "min_bar_close_ms": 1609712100000,
+      "max_bar_close_ms": 1790812800000,
+      "nan_spread_count": 0,
+      "nan_ofi_count": 0,
+      "nan_rv_count": 0,
+      "nan_bv_count": 0,
+      "elapsed_sec": 120.13
+    }
+  ],
+  "block_count": 2,
+  "total_rows": 246204,
+  "elapsed_sec": 230.56
+}

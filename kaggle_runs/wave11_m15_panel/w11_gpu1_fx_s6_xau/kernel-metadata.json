@@ -1,0 +1,19 @@
+{
+  "id": "devchaudharyyyy/trd-k1-w11-gpu1-m15-fx-s6-xau",
+  "title": "TRD K1 W11 GPU1 M15 FX S6 XAU",
+  "code_file": "run_w11_panel.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "devchaudharyyy2/trd-10yr-ticks-shard-6",
+    "devchaudharyyy2/trd-10yr-macro-xauusd",
+    "devchaudharyyyy/trd-10yr-code-sync"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

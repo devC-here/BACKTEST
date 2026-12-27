@@ -1,0 +1,49 @@
+{
+  "ta_id": "TA_LEG_VAL",
+  "family_name": "TA_LEG_VAL",
+  "symbols": [
+    {
+      "symbol": "AUDCAD",
+      "tested": 2,
+      "hope_seeds": 2,
+      "refined_surv": 2,
+      "disc_surv": 2,
+      "finalists": 2,
+      "certified": 0,
+      "elapsed_s": 133.8
+    },
+    {
+      "symbol": "EURUSD",
+      "tested": 2,
+      "hope_seeds": 2,
+      "refined_surv": 2,
+      "disc_surv": 2,
+      "finalists": 2,
+      "certified": 0,
+      "elapsed_s": 119.1
+    },
+    {
+      "symbol": "GBPJPY",
+      "tested": 2,
+      "hope_seeds": 2,
+      "refined_surv": 2,
+      "disc_surv": 2,
+      "finalists": 2,
+      "certified": 0,
+      "elapsed_s": 179.6
+    },
+    {
+      "symbol": "USDCAD",
+      "tested": 2,
+      "hope_seeds": 2,
+      "refined_surv": 2,
+      "disc_surv": 2,
+      "finalists": 2,
+      "certified": 0,
+      "elapsed_s": 109.7
+    }
+  ],
+  "new_certified_count": 0,
+  "new_certified": [],
+  "top_diagnostics": []
+}

@@ -1,0 +1,672 @@
+{
+  "symbol": "AUDNZD",
+  "family": "C01_V2",
+  "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+  "accel_type": "CPU",
+  "accel_name": "CPU (4 vCPUs)",
+  "host_cpus": 4,
+  "tested_configs": 24,
+  "disc_survivors_count": 0,
+  "holdout_finalists_count": 0,
+  "certified_count": 0,
+  "elapsed_s": 2.8,
+  "top_disc_diagnostic": [
+    {
+      "candidate_id": "AUDNZD_C2_2X_SW_03M180_AX_01M240",
+      "symbol": "AUDNZD",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        1
+      ],
+      "comp_meta": {},
+      "components": [
+        {
+          "candidate_id": "AUDNZD_SW_03_M180_REF024",
+          "family": "SW_03",
+          "tf": 180,
+          "params": {
+            "z_len": 72,
+            "z_th": 2.2,
+            "adx_max": 26.0,
+            "exit_mode": "tp_time",
+            "sl_m": 2.1,
+            "tp_m": 5.2,
+            "max_hold": 64,
+            "atr_max": 1.75,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0,
+            "entry_ref": "wick_or_body",
+            "risk_usd": 72.0
+          }
+        },
+        {
+          "candidate_id": "AUDNZD_AX_01_M240_REF063",
+          "family": "AX_01",
+          "tf": 240,
+          "params": {
+            "ext_k": 1.55,
+            "sess": "lon_handoff",
+            "exit_mode": "tp_time",
+            "sl_m": 1.8,
+            "tp_m": 3.6,
+            "max_hold": 38,
+            "atr_max": 1.75,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0,
+            "entry_ref": "d1_mr_guard",
+            "risk_usd": 72.0
+          }
+        }
+      ],
+      "max_spread": 5.2,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.27,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.7,
+        "worst_dd_pct": 4.72,
+        "worst_calmar": 0.57,
+        "min_trades_per_yr": 12.5,
+        "avg_trades_per_yr": 14.2,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=2.70%<4.00%",
+          "min_era_ann=2.01%<2.50%",
+          "min_cal=0.63<0.70",
+          "stress_13x_neg"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 49,
+        "trades_per_yr": 15.8,
+        "wr": 42.9,
+        "pf": 1.57,
+        "net": 988.9,
+        "ann_pips": 319.4,
+        "max_dd": 424.9,
+        "t": 1.3,
+        "ex3": 356.3,
+        "ann_return_pct": 3.55,
+        "total_return_pct": 11.0,
+        "max_dd_pct": 4.72,
+        "calmar": 0.75,
+        "avg_lot": 0.341,
+        "max_lot_used": 0.5
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 48,
+        "trades_per_yr": 12.5,
+        "wr": 52.1,
+        "pf": 1.54,
+        "net": 693.7,
+        "ann_pips": 180.4,
+        "max_dd": 287.7,
+        "t": 1.19,
+        "ex3": 143.1,
+        "ann_return_pct": 2.01,
+        "total_return_pct": 7.71,
+        "max_dd_pct": 3.2,
+        "calmar": 0.63,
+        "avg_lot": 0.434,
+        "max_lot_used": 0.5
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 97,
+        "trades_per_yr": 14.0,
+        "wr": 47.4,
+        "pf": 1.56,
+        "net": 1682.7,
+        "ann_pips": 242.4,
+        "max_dd": 424.9,
+        "t": 1.77,
+        "ex3": 1047.6,
+        "ann_return_pct": 2.7,
+        "total_return_pct": 18.71,
+        "max_dd_pct": 4.72,
+        "calmar": 0.57,
+        "avg_lot": 0.387,
+        "max_lot_used": 0.5
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0
+    },
+    {
+      "candidate_id": "AUDNZD_C2_2X_SW_03M180_AX_01M240_S08",
+      "symbol": "AUDNZD",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        1
+      ],
+      "comp_meta": {
+        "loss_cd": 4,
+        "adv_cut": 0.0,
+        "prog_lock": 0,
+        "fri_cut": 0
+      },
+      "components": [
+        {
+          "candidate_id": "AUDNZD_SW_03_M180_REF024",
+          "family": "SW_03",
+          "tf": 180,
+          "params": {
+            "z_len": 72,
+            "z_th": 2.2,
+            "adx_max": 26.0,
+            "exit_mode": "tp_time",
+            "sl_m": 2.1,
+            "tp_m": 5.2,
+            "max_hold": 64,
+            "atr_max": 1.75,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0,
+            "entry_ref": "wick_or_body",
+            "risk_usd": 72.0
+          }
+        },
+        {
+          "candidate_id": "AUDNZD_AX_01_M240_REF063",
+          "family": "AX_01",
+          "tf": 240,
+          "params": {
+            "ext_k": 1.55,
+            "sess": "lon_handoff",
+            "exit_mode": "tp_time",
+            "sl_m": 1.8,
+            "tp_m": 3.6,
+            "max_hold": 38,
+            "atr_max": 1.75,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0,
+            "entry_ref": "d1_mr_guard",
+            "risk_usd": 72.0
+          }
+        }
+      ],
+      "max_spread": 5.2,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.27,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.7,
+        "worst_dd_pct": 4.72,
+        "worst_calmar": 0.57,
+        "min_trades_per_yr": 12.5,
+        "avg_trades_per_yr": 14.2,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=2.70%<4.00%",
+          "min_era_ann=2.01%<2.50%",
+          "min_cal=0.63<0.70",
+          "stress_13x_neg"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 49,
+        "trades_per_yr": 15.8,
+        "wr": 42.9,
+        "pf": 1.57,
+        "net": 988.9,
+        "ann_pips": 319.4,
+        "max_dd": 424.9,
+        "t": 1.3,
+        "ex3": 356.3,
+        "ann_return_pct": 3.55,
+        "total_return_pct": 11.0,
+        "max_dd_pct": 4.72,
+        "calmar": 0.75,
+        "avg_lot": 0.341,
+        "max_lot_used": 0.5
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 48,
+        "trades_per_yr": 12.5,
+        "wr": 52.1,
+        "pf": 1.54,
+        "net": 693.7,
+        "ann_pips": 180.4,
+        "max_dd": 287.7,
+        "t": 1.19,
+        "ex3": 143.1,
+        "ann_return_pct": 2.01,
+        "total_return_pct": 7.71,
+        "max_dd_pct": 3.2,
+        "calmar": 0.63,
+        "avg_lot": 0.434,
+        "max_lot_used": 0.5
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 97,
+        "trades_per_yr": 14.0,
+        "wr": 47.4,
+        "pf": 1.56,
+        "net": 1682.7,
+        "ann_pips": 242.4,
+        "max_dd": 424.9,
+        "t": 1.77,
+        "ex3": 1047.6,
+        "ann_return_pct": 2.7,
+        "total_return_pct": 18.71,
+        "max_dd_pct": 4.72,
+        "calmar": 0.57,
+        "avg_lot": 0.387,
+        "max_lot_used": 0.5
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0
+    },
+    {
+      "candidate_id": "AUDNZD_C2_2X_SW_03M180_AX_01M240_S16",
+      "symbol": "AUDNZD",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        1
+      ],
+      "comp_meta": {
+        "loss_cd": 8,
+        "adv_cut": 0.0,
+        "prog_lock": 0,
+        "fri_cut": 0
+      },
+      "components": [
+        {
+          "candidate_id": "AUDNZD_SW_03_M180_REF024",
+          "family": "SW_03",
+          "tf": 180,
+          "params": {
+            "z_len": 72,
+            "z_th": 2.2,
+            "adx_max": 26.0,
+            "exit_mode": "tp_time",
+            "sl_m": 2.1,
+            "tp_m": 5.2,
+            "max_hold": 64,
+            "atr_max": 1.75,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0,
+            "entry_ref": "wick_or_body",
+            "risk_usd": 72.0
+          }
+        },
+        {
+          "candidate_id": "AUDNZD_AX_01_M240_REF063",
+          "family": "AX_01",
+          "tf": 240,
+          "params": {
+            "ext_k": 1.55,
+            "sess": "lon_handoff",
+            "exit_mode": "tp_time",
+            "sl_m": 1.8,
+            "tp_m": 3.6,
+            "max_hold": 38,
+            "atr_max": 1.75,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0,
+            "entry_ref": "d1_mr_guard",
+            "risk_usd": 72.0
+          }
+        }
+      ],
+      "max_spread": 5.2,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.27,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.7,
+        "worst_dd_pct": 4.72,
+        "worst_calmar": 0.57,
+        "min_trades_per_yr": 12.5,
+        "avg_trades_per_yr": 14.2,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=2.70%<4.00%",
+          "min_era_ann=2.01%<2.50%",
+          "min_cal=0.63<0.70",
+          "stress_13x_neg"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 49,
+        "trades_per_yr": 15.8,
+        "wr": 42.9,
+        "pf": 1.57,
+        "net": 988.9,
+        "ann_pips": 319.4,
+        "max_dd": 424.9,
+        "t": 1.3,
+        "ex3": 356.3,
+        "ann_return_pct": 3.55,
+        "total_return_pct": 11.0,
+        "max_dd_pct": 4.72,
+        "calmar": 0.75,
+        "avg_lot": 0.341,
+        "max_lot_used": 0.5
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 48,
+        "trades_per_yr": 12.5,
+        "wr": 52.1,
+        "pf": 1.54,
+        "net": 693.7,
+        "ann_pips": 180.4,
+        "max_dd": 287.7,
+        "t": 1.19,
+        "ex3": 143.1,
+        "ann_return_pct": 2.01,
+        "total_return_pct": 7.71,
+        "max_dd_pct": 3.2,
+        "calmar": 0.63,
+        "avg_lot": 0.434,
+        "max_lot_used": 0.5
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 97,
+        "trades_per_yr": 14.0,
+        "wr": 47.4,
+        "pf": 1.56,
+        "net": 1682.7,
+        "ann_pips": 242.4,
+        "max_dd": 424.9,
+        "t": 1.77,
+        "ex3": 1047.6,
+        "ann_return_pct": 2.7,
+        "total_return_pct": 18.71,
+        "max_dd_pct": 4.72,
+        "calmar": 0.57,
+        "avg_lot": 0.387,
+        "max_lot_used": 0.5
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0
+    },
+    {
+      "candidate_id": "AUDNZD_C2_2X_SW_03M180_AX_01M240_S01",
+      "symbol": "AUDNZD",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        1
+      ],
+      "comp_meta": {
+        "loss_cd": 0,
+        "adv_cut": 0.0,
+        "prog_lock": 0,
+        "fri_cut": 1
+      },
+      "components": [
+        {
+          "candidate_id": "AUDNZD_SW_03_M180_REF024",
+          "family": "SW_03",
+          "tf": 180,
+          "params": {
+            "z_len": 72,
+            "z_th": 2.2,
+            "adx_max": 26.0,
+            "exit_mode": "tp_time",
+            "sl_m": 2.1,
+            "tp_m": 5.2,
+            "max_hold": 64,
+            "atr_max": 1.75,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0,
+            "entry_ref": "wick_or_body",
+            "risk_usd": 72.0
+          }
+        },
+        {
+          "candidate_id": "AUDNZD_AX_01_M240_REF063",
+          "family": "AX_01",
+          "tf": 240,
+          "params": {
+            "ext_k": 1.55,
+            "sess": "lon_handoff",
+            "exit_mode": "tp_time",
+            "sl_m": 1.8,
+            "tp_m": 3.6,
+            "max_hold": 38,
+            "atr_max": 1.75,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0,
+            "entry_ref": "d1_mr_guard",
+            "risk_usd": 72.0
+          }
+        }
+      ],
+      "max_spread": 5.2,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.0,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.62,
+        "worst_dd_pct": 4.72,
+        "worst_calmar": 0.56,
+        "min_trades_per_yr": 12.0,
+        "avg_trades_per_yr": 13.8,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=2.62%<4.00%",
+          "min_era_ann=1.79%<2.50%",
+          "min_cal=0.56<0.70",
+          "stress_13x_neg"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 48,
+        "trades_per_yr": 15.5,
+        "wr": 43.8,
+        "pf": 1.6,
+        "net": 1018.1,
+        "ann_pips": 328.8,
+        "max_dd": 424.9,
+        "t": 1.34,
+        "ex3": 385.5,
+        "ann_return_pct": 3.66,
+        "total_return_pct": 11.32,
+        "max_dd_pct": 4.72,
+        "calmar": 0.78,
+        "avg_lot": 0.338,
+        "max_lot_used": 0.5
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 46,
+        "trades_per_yr": 12.0,
+        "wr": 54.3,
+        "pf": 1.46,
+        "net": 620.4,
+        "ann_pips": 161.3,
+        "max_dd": 287.7,
+        "t": 1.05,
+        "ex3": 69.7,
+        "ann_return_pct": 1.79,
+        "total_return_pct": 6.9,
+        "max_dd_pct": 3.2,
+        "calmar": 0.56,
+        "avg_lot": 0.435,
+        "max_lot_used": 0.5
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 94,
+        "trades_per_yr": 13.5,
+        "wr": 48.9,
+        "pf": 1.54,
+        "net": 1638.5,
+        "ann_pips": 236.0,
+        "max_dd": 424.9,
+        "t": 1.71,
+        "ex3": 1003.4,
+        "ann_return_pct": 2.62,
+        "total_return_pct": 18.22,
+        "max_dd_pct": 4.72,
+        "calmar": 0.56,
+        "avg_lot": 0.385,
+        "max_lot_used": 0.5
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0
+    },
+    {
+      "candidate_id": "AUDNZD_C2_2X_SW_03M180_AX_01M240_S09",
+      "symbol": "AUDNZD",
+      "family": "C01_V2",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE_V2",
+      "tf": 15,
+      "idxs": [
+        0,
+        1
+      ],
+      "comp_meta": {
+        "loss_cd": 4,
+        "adv_cut": 0.0,
+        "prog_lock": 0,
+        "fri_cut": 1
+      },
+      "components": [
+        {
+          "candidate_id": "AUDNZD_SW_03_M180_REF024",
+          "family": "SW_03",
+          "tf": 180,
+          "params": {
+            "z_len": 72,
+            "z_th": 2.2,
+            "adx_max": 26.0,
+            "exit_mode": "tp_time",
+            "sl_m": 2.1,
+            "tp_m": 5.2,
+            "max_hold": 64,
+            "atr_max": 1.75,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0,
+            "entry_ref": "wick_or_body",
+            "risk_usd": 72.0
+          }
+        },
+        {
+          "candidate_id": "AUDNZD_AX_01_M240_REF063",
+          "family": "AX_01",
+          "tf": 240,
+          "params": {
+            "ext_k": 1.55,
+            "sess": "lon_handoff",
+            "exit_mode": "tp_time",
+            "sl_m": 1.8,
+            "tp_m": 3.6,
+            "max_hold": 38,
+            "atr_max": 1.75,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0,
+            "entry_ref": "d1_mr_guard",
+            "risk_usd": 72.0
+          }
+        }
+      ],
+      "max_spread": 5.2,
+      "disc_tier": "REJECTED",
+      "disc_score": 0.0,
+      "diag_score": 1.0,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.62,
+        "worst_dd_pct": 4.72,
+        "worst_calmar": 0.56,
+        "min_trades_per_yr": 12.0,
+        "avg_trades_per_yr": 13.8,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=2.62%<4.00%",
+          "min_era_ann=1.79%<2.50%",
+          "min_cal=0.56<0.70",
+          "stress_13x_neg"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 48,
+        "trades_per_yr": 15.5,
+        "wr": 43.8,
+        "pf": 1.6,
+        "net": 1018.1,
+        "ann_pips": 328.8,
+        "max_dd": 424.9,
+        "t": 1.34,
+        "ex3": 385.5,
+        "ann_return_pct": 3.66,
+        "total_return_pct": 11.32,
+        "max_dd_pct": 4.72,
+        "calmar": 0.78,
+        "avg_lot": 0.338,
+        "max_lot_used": 0.5
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 46,
+        "trades_per_yr": 12.0,
+        "wr": 54.3,
+        "pf": 1.46,
+        "net": 620.4,
+        "ann_pips": 161.3,
+        "max_dd": 287.7,
+        "t": 1.05,
+        "ex3": 69.7,
+        "ann_return_pct": 1.79,
+        "total_return_pct": 6.9,
+        "max_dd_pct": 3.2,
+        "calmar": 0.56,
+        "avg_lot": 0.435,
+        "max_lot_used": 0.5
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 94,
+        "trades_per_yr": 13.5,
+        "wr": 48.9,
+        "pf": 1.54,
+        "net": 1638.5,
+        "ann_pips": 236.0,
+        "max_dd": 424.9,
+        "t": 1.71,
+        "ex3": 1003.4,
+        "ann_return_pct": 2.62,
+        "total_return_pct": 18.22,
+        "max_dd_pct": 4.72,
+        "calmar": 0.56,
+        "avg_lot": 0.385,
+        "max_lot_used": 0.5
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0
+    }
+  ],
+  "backfill_fleet_tr": {},
+  "finalists": []
+}

@@ -1,0 +1,32 @@
+{
+  "slot": "s54_gpu1_hkx",
+  "symbols": [
+    "HKXHKD"
+  ],
+  "symbol_era_spans": [
+    {
+      "symbol": "HKXHKD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357518559565,
+      "max_ts_ms": 1578070797113,
+      "holdout_min_ts_ms": 1428386401710,
+      "holdout_max_ts_ms": 1507304697787,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 57966702
+    },
+    {
+      "symbol": "HKXHKD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609722900738,
+      "max_ts_ms": 1728061199685,
+      "holdout_min_ts_ms": 1647220500297,
+      "holdout_max_ts_ms": 1689958797725,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 37784113
+    }
+  ]
+}

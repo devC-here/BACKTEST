@@ -1,0 +1,23 @@
+{
+  "id": "devchaudharyyyy/trd-k1-w10-gpu2-indices6",
+  "title": "TRD K1 W10 GPU2 Indices6",
+  "code_file": "run_w10.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "devchaudharyyy2/trd-10yr-macro-dji30",
+    "devchaudharyyy2/trd-10yr-macro-frxeur",
+    "devchaudharyyy2/trd-10yr-macro-ger40",
+    "devchaudharyyy2/trd-10yr-macro-hkxhkd",
+    "devchaudharyyy2/trd-10yr-macro-spxusd",
+    "devchaudharyyy2/trd-10yr-macro-ukxgbp",
+    "devchaudharyyyy/trd-10yr-code-sync"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

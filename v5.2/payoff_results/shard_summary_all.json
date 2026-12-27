@@ -1,0 +1,718 @@
+{
+  "status": "PASS",
+  "errors_count": 0,
+  "slots_count": 4,
+  "expected_slots": [
+    "p9_cpu_fx_s14",
+    "p9_tpu_fx_s5",
+    "p9_gpu1_fx_s6_xau",
+    "p9_gpu2_indices5"
+  ],
+  "strategy_count": 55,
+  "symbol_count": 14,
+  "symbols": [
+    "AUDJPY",
+    "AUDUSD",
+    "DJI30",
+    "EURJPY",
+    "EURUSD",
+    "FRXEUR",
+    "GBPJPY",
+    "GBPUSD",
+    "HKXHKD",
+    "SPXUSD",
+    "UKXGBP",
+    "USDCAD",
+    "USDCHF",
+    "XAUUSD"
+  ],
+  "merged_parquet": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.2\\payoff_results\\v52_payoff_10yr_trades.parquet",
+  "merged_era_spans": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.2\\payoff_results\\v52_payoff_era_spans.json",
+  "merged_rows": 628402,
+  "trades_1x_count": 313877,
+  "trades_stress13x_count": 314525,
+  "merged_pass_counts": {
+    "1x": 313877,
+    "stress13x": 314525
+  },
+  "merged_arch_counts": {
+    "ARCH_00_BASELINE": 62983,
+    "ARCH_01_SPLIT_50_50_BE": 63026,
+    "ARCH_02_SPLIT_50_50_TRAIL_EXT": 62453,
+    "ARCH_03_LADDER_3T_40_35_25": 62068,
+    "ARCH_04_PROP_SMOOTH_60_40": 63080,
+    "ARCH_05_FAT_TAIL_25_75_AUTOTRAIL": 62584,
+    "ARCH_06_ASYM_LEFT_TAIL_CUT": 63081,
+    "ARCH_07_FREEROLL_PYRAMID": 63056,
+    "ARCH_08_PROGRESSIVE_R_RATCHET": 63059,
+    "ARCH_09_LIMIT_RETRACE_2T": 63012
+  },
+  "slots": [
+    {
+      "slot": "p9_cpu_fx_s14",
+      "accel": "cpu",
+      "status": "OK",
+      "symbols": [
+        "AUDJPY",
+        "AUDUSD",
+        "EURUSD",
+        "USDCAD"
+      ],
+      "strategy_count": 14,
+      "trades_1x_count": 61030,
+      "trades_stress13x_count": 61117,
+      "total_rows": 122147,
+      "elapsed_sec": 2625.95,
+      "errors": [],
+      "arch_counts": {
+        "ARCH_00_BASELINE": 12215,
+        "ARCH_01_SPLIT_50_50_BE": 12221,
+        "ARCH_02_SPLIT_50_50_TRAIL_EXT": 12207,
+        "ARCH_03_LADDER_3T_40_35_25": 12189,
+        "ARCH_04_PROP_SMOOTH_60_40": 12223,
+        "ARCH_05_FAT_TAIL_25_75_AUTOTRAIL": 12207,
+        "ARCH_06_ASYM_LEFT_TAIL_CUT": 12223,
+        "ARCH_07_FREEROLL_PYRAMID": 12221,
+        "ARCH_08_PROGRESSIVE_R_RATCHET": 12223,
+        "ARCH_09_LIMIT_RETRACE_2T": 12218
+      }
+    },
+    {
+      "slot": "p9_tpu_fx_s5",
+      "accel": "tpu",
+      "status": "OK",
+      "symbols": [
+        "EURJPY"
+      ],
+      "strategy_count": 14,
+      "trades_1x_count": 132411,
+      "trades_stress13x_count": 132110,
+      "total_rows": 264521,
+      "elapsed_sec": 5731.06,
+      "errors": [],
+      "arch_counts": {
+        "ARCH_00_BASELINE": 26474,
+        "ARCH_01_SPLIT_50_50_BE": 26500,
+        "ARCH_02_SPLIT_50_50_TRAIL_EXT": 26358,
+        "ARCH_03_LADDER_3T_40_35_25": 26203,
+        "ARCH_04_PROP_SMOOTH_60_40": 26531,
+        "ARCH_05_FAT_TAIL_25_75_AUTOTRAIL": 26382,
+        "ARCH_06_ASYM_LEFT_TAIL_CUT": 26532,
+        "ARCH_07_FREEROLL_PYRAMID": 26524,
+        "ARCH_08_PROGRESSIVE_R_RATCHET": 26523,
+        "ARCH_09_LIMIT_RETRACE_2T": 26494
+      }
+    },
+    {
+      "slot": "p9_gpu1_fx_s6_xau",
+      "accel": "gpu",
+      "status": "OK",
+      "symbols": [
+        "GBPJPY",
+        "GBPUSD",
+        "USDCHF",
+        "XAUUSD"
+      ],
+      "strategy_count": 13,
+      "trades_1x_count": 68472,
+      "trades_stress13x_count": 68282,
+      "total_rows": 136754,
+      "elapsed_sec": 4725.65,
+      "errors": [],
+      "arch_counts": {
+        "ARCH_00_BASELINE": 13744,
+        "ARCH_01_SPLIT_50_50_BE": 13751,
+        "ARCH_02_SPLIT_50_50_TRAIL_EXT": 13508,
+        "ARCH_03_LADDER_3T_40_35_25": 13385,
+        "ARCH_04_PROP_SMOOTH_60_40": 13766,
+        "ARCH_05_FAT_TAIL_25_75_AUTOTRAIL": 13575,
+        "ARCH_06_ASYM_LEFT_TAIL_CUT": 13768,
+        "ARCH_07_FREEROLL_PYRAMID": 13753,
+        "ARCH_08_PROGRESSIVE_R_RATCHET": 13756,
+        "ARCH_09_LIMIT_RETRACE_2T": 13748
+      }
+    },
+    {
+      "slot": "p9_gpu2_indices5",
+      "accel": "gpu",
+      "status": "OK",
+      "symbols": [
+        "DJI30",
+        "FRXEUR",
+        "HKXHKD",
+        "SPXUSD",
+        "UKXGBP"
+      ],
+      "strategy_count": 14,
+      "trades_1x_count": 51964,
+      "trades_stress13x_count": 53016,
+      "total_rows": 104980,
+      "elapsed_sec": 1952.6,
+      "errors": [],
+      "arch_counts": {
+        "ARCH_00_BASELINE": 10550,
+        "ARCH_01_SPLIT_50_50_BE": 10554,
+        "ARCH_02_SPLIT_50_50_TRAIL_EXT": 10380,
+        "ARCH_03_LADDER_3T_40_35_25": 10291,
+        "ARCH_04_PROP_SMOOTH_60_40": 10560,
+        "ARCH_05_FAT_TAIL_25_75_AUTOTRAIL": 10420,
+        "ARCH_06_ASYM_LEFT_TAIL_CUT": 10558,
+        "ARCH_07_FREEROLL_PYRAMID": 10558,
+        "ARCH_08_PROGRESSIVE_R_RATCHET": 10557,
+        "ARCH_09_LIMIT_RETRACE_2T": 10552
+      }
+    }
+  ],
+  "per_strategy_counts": {
+    "AUDJPY_COMP_2X_SW_04M120_TA_02M180": {
+      "symbol": "AUDJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 624,
+      "signals_stress13x": 624,
+      "trades_1x": 6116,
+      "trades_stress13x": 6126
+    },
+    "AUDJPY_COMP_3X_TA_09M180_TA_14M60_TA_22M120": {
+      "symbol": "AUDJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 813,
+      "signals_stress13x": 818,
+      "trades_1x": 7959,
+      "trades_stress13x": 7990
+    },
+    "AUDJPY_TA_14_M180_D33_RN": {
+      "symbol": "AUDJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 231,
+      "signals_stress13x": 231,
+      "trades_1x": 2268,
+      "trades_stress13x": 2268
+    },
+    "AUDUSD_SX_01_M180_REF036": {
+      "symbol": "AUDUSD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 291,
+      "signals_stress13x": 291,
+      "trades_1x": 2910,
+      "trades_stress13x": 2910
+    },
+    "DJI30_CM_01_M120_0205": {
+      "symbol": "DJI30",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 425,
+      "signals_stress13x": 424,
+      "trades_1x": 3777,
+      "trades_stress13x": 3768
+    },
+    "DJI30_IXRC2_NT_3X_IX_01M180_IX_17M240_IX_08M60_002433": {
+      "symbol": "DJI30",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 694,
+      "signals_stress13x": 693,
+      "trades_1x": 6291,
+      "trades_stress13x": 6282
+    },
+    "DJI30_TA_15_M180_REF031": {
+      "symbol": "DJI30",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 169,
+      "signals_stress13x": 169,
+      "trades_1x": 1540,
+      "trades_stress13x": 1540
+    },
+    "EURJPY_COMP_2X_TA_14M120_SE_02M240": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 536,
+      "signals_stress13x": 537,
+      "trades_1x": 4998,
+      "trades_stress13x": 5008
+    },
+    "EURJPY_COMP_2X_TA_14M120_SW_05M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 406,
+      "signals_stress13x": 406,
+      "trades_1x": 3929,
+      "trades_stress13x": 3927
+    },
+    "EURJPY_COMP_2X_TA_14M120_TA_10M180": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 335,
+      "signals_stress13x": 336,
+      "trades_1x": 3210,
+      "trades_stress13x": 3220
+    },
+    "EURJPY_COMP_3X_SE_01M60_TA_01M180_TA_01M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 1715,
+      "signals_stress13x": 1724,
+      "trades_1x": 14751,
+      "trades_stress13x": 14831
+    },
+    "EURJPY_COMP_3X_SE_01M60_TA_01M240_TA_12M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "HIGH_FREQ_EXCEPTION",
+      "in_non_overlapping": true,
+      "signals_1x": 1366,
+      "signals_stress13x": 1373,
+      "trades_1x": 12097,
+      "trades_stress13x": 12145
+    },
+    "EURJPY_COMP_3X_SE_08M60_TA_01M180_TA_03M240": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "HIGH_FREQ_EXCEPTION",
+      "in_non_overlapping": false,
+      "signals_1x": 1208,
+      "signals_stress13x": 1216,
+      "trades_1x": 11637,
+      "trades_stress13x": 11717
+    },
+    "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_14M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 1006,
+      "signals_stress13x": 1011,
+      "trades_1x": 9670,
+      "trades_stress13x": 9710
+    },
+    "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_19M180": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "HIGH_FREQ_EXCEPTION",
+      "in_non_overlapping": false,
+      "signals_1x": 1018,
+      "signals_stress13x": 1025,
+      "trades_1x": 9820,
+      "trades_stress13x": 9890
+    },
+    "EURJPY_COMP_3X_TA_01M240_TA_09M240_SE_01M60": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 1496,
+      "signals_stress13x": 1506,
+      "trades_1x": 13653,
+      "trades_stress13x": 13725
+    },
+    "EURJPY_COMP_3X_TA_01M240_TA_12M120_TA_01M180": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 1195,
+      "signals_stress13x": 1206,
+      "trades_1x": 10673,
+      "trades_stress13x": 10775
+    },
+    "EURJPY_COMP_3X_TA_03M240_TA_01M120_TA_14M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": false,
+      "signals_1x": 1320,
+      "signals_stress13x": 1322,
+      "trades_1x": 11674,
+      "trades_stress13x": 11693
+    },
+    "EURJPY_HYB2NT_MS05M60_SE02M180_3_26": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 262,
+      "signals_stress13x": 212,
+      "trades_1x": 2320,
+      "trades_stress13x": 1850
+    },
+    "EURJPY_HYB3NT_MS05M60_TA01M240_TA01M120_3_14_20": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": false,
+      "signals_1x": 1410,
+      "signals_stress13x": 1369,
+      "trades_1x": 13612,
+      "trades_stress13x": 13232
+    },
+    "EURJPY_TA_01_M240_D14_RN": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 1171,
+      "signals_stress13x": 1173,
+      "trades_1x": 10367,
+      "trades_stress13x": 10387
+    },
+    "EURUSD_COMP_2X_TA_12M120_TA_22M180": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 615,
+      "signals_stress13x": 615,
+      "trades_1x": 5898,
+      "trades_stress13x": 5898
+    },
+    "EURUSD_COMP_2X_TA_22M180_SE_02M60": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 316,
+      "signals_stress13x": 316,
+      "trades_1x": 2830,
+      "trades_stress13x": 2830
+    },
+    "EURUSD_COMP_3X_TA_13M240_TA_14M120_TA_22M180": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": false,
+      "signals_1x": 321,
+      "signals_stress13x": 321,
+      "trades_1x": 3100,
+      "trades_stress13x": 3100
+    },
+    "EURUSD_COMP_3X_TA_14M120_HX_01M180_TA_22M180": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 540,
+      "signals_stress13x": 540,
+      "trades_1x": 5227,
+      "trades_stress13x": 5226
+    },
+    "EURUSD_COMP_3X_TA_14M120_TA_01M180_SE_02M120": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 628,
+      "signals_stress13x": 628,
+      "trades_1x": 5990,
+      "trades_stress13x": 5997
+    },
+    "EURUSD_COMP_3X_TA_22M180_SE_02M120_TA_13M120": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 392,
+      "signals_stress13x": 392,
+      "trades_1x": 3699,
+      "trades_stress13x": 3699
+    },
+    "EURUSD_TA_01_M240_D36_RAW": {
+      "symbol": "EURUSD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 413,
+      "signals_stress13x": 413,
+      "trades_1x": 3883,
+      "trades_stress13x": 3883
+    },
+    "FRXEUR_CX_03_M240_REF055": {
+      "symbol": "FRXEUR",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 178,
+      "signals_stress13x": 181,
+      "trades_1x": 1620,
+      "trades_stress13x": 1650
+    },
+    "GBPJPY_COMP_2X_TA_14M120_TA_23M120": {
+      "symbol": "GBPJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 259,
+      "signals_stress13x": 261,
+      "trades_1x": 2410,
+      "trades_stress13x": 2430
+    },
+    "GBPJPY_COMP_3X_SE_02M240_TA_03M120_TA_02M240": {
+      "symbol": "GBPJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 1079,
+      "signals_stress13x": 1090,
+      "trades_1x": 10065,
+      "trades_stress13x": 10176
+    },
+    "GBPJPY_COMP_3X_TA_01M120_SE_02M240_TA_01M240": {
+      "symbol": "GBPJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 1608,
+      "signals_stress13x": 1629,
+      "trades_1x": 14590,
+      "trades_stress13x": 14789
+    },
+    "GBPJPY_HYB2TR_MS09M120_TA14M120_13_14": {
+      "symbol": "GBPJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 450,
+      "signals_stress13x": 451,
+      "trades_1x": 4240,
+      "trades_stress13x": 4233
+    },
+    "GBPJPY_TA_03_M120_D30_RN": {
+      "symbol": "GBPJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 849,
+      "signals_stress13x": 856,
+      "trades_1x": 7977,
+      "trades_stress13x": 8060
+    },
+    "GBPUSD_MC3_MS04M60_MS04M120_MS01M120_2_5_12": {
+      "symbol": "GBPUSD",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 391,
+      "signals_stress13x": 413,
+      "trades_1x": 3737,
+      "trades_stress13x": 3947
+    },
+    "GBPUSD_MX_03_M120_REF018": {
+      "symbol": "GBPUSD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 634,
+      "signals_stress13x": 636,
+      "trades_1x": 6201,
+      "trades_stress13x": 6240
+    },
+    "HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 321,
+      "signals_stress13x": 339,
+      "trades_1x": 2942,
+      "trades_stress13x": 3109
+    },
+    "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 538,
+      "signals_stress13x": 568,
+      "trades_1x": 5193,
+      "trades_stress13x": 5481
+    },
+    "HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 328,
+      "signals_stress13x": 348,
+      "trades_1x": 3076,
+      "trades_stress13x": 3256
+    },
+    "HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 350,
+      "signals_stress13x": 372,
+      "trades_1x": 3201,
+      "trades_stress13x": 3422
+    },
+    "SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819": {
+      "symbol": "SPXUSD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 601,
+      "signals_stress13x": 605,
+      "trades_1x": 5549,
+      "trades_stress13x": 5589
+    },
+    "SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521": {
+      "symbol": "SPXUSD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 362,
+      "signals_stress13x": 364,
+      "trades_1x": 3302,
+      "trades_stress13x": 3322
+    },
+    "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031": {
+      "symbol": "SPXUSD",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 423,
+      "signals_stress13x": 425,
+      "trades_1x": 3953,
+      "trades_stress13x": 3973
+    },
+    "UKXGBP_IXRC_NT_2X_SE_11M240_IX_12M60_1127": {
+      "symbol": "UKXGBP",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 216,
+      "signals_stress13x": 216,
+      "trades_1x": 2047,
+      "trades_stress13x": 2049
+    },
+    "UKXGBP_IXSC_NT_4X_TA_17M120_IX_15M60_CM_05M60_IX_12M60_03252627": {
+      "symbol": "UKXGBP",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 848,
+      "signals_stress13x": 857,
+      "trades_1x": 7812,
+      "trades_stress13x": 7904
+    },
+    "UKXGBP_QX_02_M120_REF061": {
+      "symbol": "UKXGBP",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 172,
+      "signals_stress13x": 173,
+      "trades_1x": 1661,
+      "trades_stress13x": 1671
+    },
+    "USDCAD_COMP_2X_SW_04M240_CX_03M240": {
+      "symbol": "USDCAD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": false,
+      "signals_1x": 340,
+      "signals_stress13x": 342,
+      "trades_1x": 3348,
+      "trades_stress13x": 3368
+    },
+    "USDCAD_COMP_3X_SW_03M240_OX_01M180_OX_01M240": {
+      "symbol": "USDCAD",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 650,
+      "signals_stress13x": 648,
+      "trades_1x": 5942,
+      "trades_stress13x": 5952
+    },
+    "USDCAD_MR_01_M240_REF007": {
+      "symbol": "USDCAD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 190,
+      "signals_stress13x": 191,
+      "trades_1x": 1860,
+      "trades_stress13x": 1870
+    },
+    "USDCHF_COMP_2X_QX_01M180_AX_03M240": {
+      "symbol": "USDCHF",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 201,
+      "signals_stress13x": 201,
+      "trades_1x": 2001,
+      "trades_stress13x": 2010
+    },
+    "USDCHF_MC3_MS05M60_MS05M120_MS01M240_2_8_10": {
+      "symbol": "USDCHF",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 277,
+      "signals_stress13x": 180,
+      "trades_1x": 2680,
+      "trades_stress13x": 1760
+    },
+    "USDCHF_TA_17_M180_D26_RAW": {
+      "symbol": "USDCHF",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 186,
+      "signals_stress13x": 186,
+      "trades_1x": 1790,
+      "trades_stress13x": 1790
+    },
+    "XAUUSD_C2_4X_HX_01M180_TA_01M60_SE_01M240": {
+      "symbol": "XAUUSD",
+      "asset_class": "metal",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 907,
+      "signals_stress13x": 913,
+      "trades_1x": 7277,
+      "trades_stress13x": 7321
+    },
+    "XAUUSD_RX_03_M240_REF021": {
+      "symbol": "XAUUSD",
+      "asset_class": "metal",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 219,
+      "signals_stress13x": 219,
+      "trades_1x": 1812,
+      "trades_stress13x": 1812
+    },
+    "XAUUSD_TA_03_M240_S15_010": {
+      "symbol": "XAUUSD",
+      "asset_class": "metal",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 448,
+      "signals_stress13x": 449,
+      "trades_1x": 3692,
+      "trades_stress13x": 3714
+    }
+  }
+}

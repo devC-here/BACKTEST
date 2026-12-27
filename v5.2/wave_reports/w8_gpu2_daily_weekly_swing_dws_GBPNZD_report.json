@@ -1,0 +1,4883 @@
+{
+  "symbol": "GBPNZD",
+  "mode": "daily_weekly_swing",
+  "accelerator": "CPU:CPU (4 vCPUs)",
+  "families": [
+    "DWS_01",
+    "DWS_02",
+    "DWS_03",
+    "DWS_04",
+    "DWS_05",
+    "DWS_06"
+  ],
+  "timeframes": [
+    720,
+    1440
+  ],
+  "warmup_prev_weeks": 16,
+  "holdout_chunk_weeks": 50,
+  "tested_configs": 1686,
+  "disc_survivors_count": 0,
+  "asym_survivors_count": 0,
+  "comp_survivors_count": 32,
+  "holdout_finalists_count": 10,
+  "certified_count": 0,
+  "swing_viable_count": 0,
+  "best_holdout_comb_ann_pct": 2.45,
+  "elapsed_s": 461.8,
+  "top_disc_diagnostic": [
+    {
+      "candidate_id": "GBPNZD_DWS_02_M720_REF11",
+      "symbol": "GBPNZD",
+      "family": "DWS_02",
+      "family_name": "WEEKLY_VALUE_AREA_SWEEP_FADE",
+      "tf": 720,
+      "params": {
+        "w1_win": 8,
+        "sweep_k": 0.05,
+        "use_chop": false,
+        "dir_mode": "long_only",
+        "exit_mode": "tp_stale",
+        "sl_m": 1.6,
+        "tp_m": 3.2,
+        "max_hold": 18,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 2.51,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.59,
+        "worst_dd_pct": 0.99,
+        "worst_calmar": 1.61,
+        "min_trades_per_yr": 1.6,
+        "avg_trades_per_yr": 2.4,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.59%<4.00%",
+          "min_era_ann=1.52%<2.50%",
+          "min_tpy=1.6<9.5",
+          "subs=3/4(min=0.00)",
+          "dir(L:17t/3.30,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 5,
+        "trades_per_yr": 1.6,
+        "wr": 60.0,
+        "pf": 5.92,
+        "net": 422.6,
+        "ann_pips": 136.5,
+        "max_dd": 82.5,
+        "t": 1.58,
+        "ex3": -85.9,
+        "ann_return_pct": 1.52,
+        "total_return_pct": 4.7,
+        "max_dd_pct": 0.92,
+        "calmar": 1.65,
+        "avg_lot": 0.1,
+        "max_lot_used": 0.12
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 12,
+        "trades_per_yr": 3.1,
+        "wr": 66.7,
+        "pf": 2.64,
+        "net": 568.0,
+        "ann_pips": 147.7,
+        "max_dd": 88.6,
+        "t": 1.48,
+        "ex3": 66.1,
+        "ann_return_pct": 1.64,
+        "total_return_pct": 6.32,
+        "max_dd_pct": 0.99,
+        "calmar": 1.66,
+        "avg_lot": 0.108,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 17,
+        "trades_per_yr": 2.4,
+        "wr": 64.7,
+        "pf": 3.3,
+        "net": 990.6,
+        "ann_pips": 142.7,
+        "max_dd": 88.6,
+        "t": 2.17,
+        "ex3": 475.0,
+        "ann_return_pct": 1.59,
+        "total_return_pct": 11.02,
+        "max_dd_pct": 0.99,
+        "calmar": 1.61,
+        "avg_lot": 0.106,
+        "max_lot_used": 0.13
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_02_M720_0081",
+      "symbol": "GBPNZD",
+      "family": "DWS_02",
+      "family_name": "WEEKLY_VALUE_AREA_SWEEP_FADE",
+      "tf": 720,
+      "params": {
+        "w1_win": 8,
+        "sweep_k": 0.05,
+        "use_chop": true,
+        "dir_mode": "both",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.6,
+        "tp_m": 3.4,
+        "max_hold": 18,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 2.46,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.67,
+        "worst_dd_pct": 2.85,
+        "worst_calmar": 0.94,
+        "min_trades_per_yr": 4.8,
+        "avg_trades_per_yr": 6.3,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.67%<4.00%",
+          "min_tpy=4.8<9.5",
+          "subs=3/4(min=0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 15,
+        "trades_per_yr": 4.8,
+        "wr": 60.0,
+        "pf": 2.66,
+        "net": 698.9,
+        "ann_pips": 225.7,
+        "max_dd": 167.7,
+        "t": 1.7,
+        "ex3": 170.3,
+        "ann_return_pct": 2.51,
+        "total_return_pct": 7.77,
+        "max_dd_pct": 1.86,
+        "calmar": 1.35,
+        "avg_lot": 0.092,
+        "max_lot_used": 0.12
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 30,
+        "trades_per_yr": 7.8,
+        "wr": 63.3,
+        "pf": 2.02,
+        "net": 967.0,
+        "ann_pips": 251.4,
+        "max_dd": 256.4,
+        "t": 1.76,
+        "ex3": 425.3,
+        "ann_return_pct": 2.8,
+        "total_return_pct": 10.75,
+        "max_dd_pct": 2.85,
+        "calmar": 0.98,
+        "avg_lot": 0.108,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 45,
+        "trades_per_yr": 6.5,
+        "wr": 62.2,
+        "pf": 2.22,
+        "net": 1665.8,
+        "ann_pips": 240.0,
+        "max_dd": 256.4,
+        "t": 2.45,
+        "ex3": 1110.7,
+        "ann_return_pct": 2.67,
+        "total_return_pct": 18.52,
+        "max_dd_pct": 2.85,
+        "calmar": 0.94,
+        "avg_lot": 0.102,
+        "max_lot_used": 0.13
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_02_M720_REF04",
+      "symbol": "GBPNZD",
+      "family": "DWS_02",
+      "family_name": "WEEKLY_VALUE_AREA_SWEEP_FADE",
+      "tf": 720,
+      "params": {
+        "w1_win": 8,
+        "sweep_k": 0.05,
+        "use_chop": true,
+        "dir_mode": "both",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.6,
+        "tp_m": 3.4,
+        "max_hold": 20,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 2.28,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.59,
+        "worst_dd_pct": 2.85,
+        "worst_calmar": 0.91,
+        "min_trades_per_yr": 4.8,
+        "avg_trades_per_yr": 6.3,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.59%<4.00%",
+          "min_era_ann=2.33%<2.50%",
+          "min_tpy=4.8<9.5",
+          "subs=3/4(min=0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 15,
+        "trades_per_yr": 4.8,
+        "wr": 60.0,
+        "pf": 2.38,
+        "net": 648.3,
+        "ann_pips": 209.4,
+        "max_dd": 167.7,
+        "t": 1.54,
+        "ex3": 119.8,
+        "ann_return_pct": 2.33,
+        "total_return_pct": 7.21,
+        "max_dd_pct": 1.86,
+        "calmar": 1.25,
+        "avg_lot": 0.092,
+        "max_lot_used": 0.12
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 30,
+        "trades_per_yr": 7.8,
+        "wr": 63.3,
+        "pf": 2.02,
+        "net": 967.0,
+        "ann_pips": 251.4,
+        "max_dd": 256.4,
+        "t": 1.76,
+        "ex3": 425.3,
+        "ann_return_pct": 2.8,
+        "total_return_pct": 10.75,
+        "max_dd_pct": 2.85,
+        "calmar": 0.98,
+        "avg_lot": 0.108,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 45,
+        "trades_per_yr": 6.5,
+        "wr": 62.2,
+        "pf": 2.14,
+        "net": 1615.3,
+        "ann_pips": 232.7,
+        "max_dd": 256.4,
+        "t": 2.36,
+        "ex3": 1060.2,
+        "ann_return_pct": 2.59,
+        "total_return_pct": 17.96,
+        "max_dd_pct": 2.85,
+        "calmar": 0.91,
+        "avg_lot": 0.102,
+        "max_lot_used": 0.13
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_02_M1440_0066",
+      "symbol": "GBPNZD",
+      "family": "DWS_02",
+      "family_name": "WEEKLY_VALUE_AREA_SWEEP_FADE",
+      "tf": 1440,
+      "params": {
+        "w1_win": 6,
+        "sweep_k": 0.25,
+        "use_chop": true,
+        "dir_mode": "long_only",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.6,
+        "tp_m": 3.4,
+        "max_hold": 9,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 2.23,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.06,
+        "worst_dd_pct": 0.5,
+        "worst_calmar": 2.12,
+        "min_trades_per_yr": 1.6,
+        "avg_trades_per_yr": 1.9,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.06%<4.00%",
+          "min_era_ann=0.82%<2.50%",
+          "min_tpy=1.6<9.5",
+          "subs=3/4(min=0.00)",
+          "dir(L:13t/15.65,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 7,
+        "trades_per_yr": 2.3,
+        "wr": 85.7,
+        "pf": 9.39,
+        "net": 378.1,
+        "ann_pips": 122.1,
+        "max_dd": 45.1,
+        "t": 2.05,
+        "ex3": 61.7,
+        "ann_return_pct": 1.36,
+        "total_return_pct": 4.21,
+        "max_dd_pct": 0.5,
+        "calmar": 2.72,
+        "avg_lot": 0.073,
+        "max_lot_used": 0.09
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 6,
+        "trades_per_yr": 1.6,
+        "wr": 100.0,
+        "pf": 99.0,
+        "net": 282.6,
+        "ann_pips": 73.5,
+        "max_dd": 0.0,
+        "t": 4.62,
+        "ex3": 88.7,
+        "ann_return_pct": 0.82,
+        "total_return_pct": 3.14,
+        "max_dd_pct": 0.0,
+        "calmar": 4.1,
+        "avg_lot": 0.078,
+        "max_lot_used": 0.09
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 13,
+        "trades_per_yr": 1.9,
+        "wr": 92.3,
+        "pf": 15.65,
+        "net": 660.7,
+        "ann_pips": 95.2,
+        "max_dd": 45.1,
+        "t": 3.53,
+        "ex3": 331.4,
+        "ann_return_pct": 1.06,
+        "total_return_pct": 7.35,
+        "max_dd_pct": 0.5,
+        "calmar": 2.12,
+        "avg_lot": 0.075,
+        "max_lot_used": 0.09
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_01_M720_REF02",
+      "symbol": "GBPNZD",
+      "family": "DWS_01",
+      "family_name": "DAILY_BB_ZSCORE_RANGE_FADE",
+      "tf": 720,
+      "params": {
+        "bb_p": 24,
+        "z_th": 1.75,
+        "adx_max": 26.0,
+        "chop_min": 42.0,
+        "dir_mode": "long_only",
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.8,
+        "tp_m": 4.2,
+        "max_hold": 24,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 2.22,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.1,
+        "worst_dd_pct": 1.96,
+        "worst_calmar": 1.07,
+        "min_trades_per_yr": 3.2,
+        "avg_trades_per_yr": 3.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.10%<4.00%",
+          "min_era_ann=2.04%<2.50%",
+          "min_tpy=3.2<9.5",
+          "subs=3/4(min=0.00)",
+          "dir(L:27t/3.18,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 10,
+        "trades_per_yr": 3.2,
+        "wr": 60.0,
+        "pf": 3.45,
+        "net": 567.6,
+        "ann_pips": 183.3,
+        "max_dd": 86.2,
+        "t": 1.56,
+        "ex3": -37.4,
+        "ann_return_pct": 2.04,
+        "total_return_pct": 6.31,
+        "max_dd_pct": 0.96,
+        "calmar": 2.12,
+        "avg_lot": 0.087,
+        "max_lot_used": 0.12
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 17,
+        "trades_per_yr": 4.4,
+        "wr": 64.7,
+        "pf": 3.02,
+        "net": 741.6,
+        "ann_pips": 192.8,
+        "max_dd": 175.8,
+        "t": 1.84,
+        "ex3": 149.1,
+        "ann_return_pct": 2.14,
+        "total_return_pct": 8.25,
+        "max_dd_pct": 1.96,
+        "calmar": 1.09,
+        "avg_lot": 0.099,
+        "max_lot_used": 0.12
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 27,
+        "trades_per_yr": 3.9,
+        "wr": 63.0,
+        "pf": 3.18,
+        "net": 1309.3,
+        "ann_pips": 188.6,
+        "max_dd": 175.8,
+        "t": 2.46,
+        "ex3": 695.1,
+        "ann_return_pct": 2.1,
+        "total_return_pct": 14.56,
+        "max_dd_pct": 1.96,
+        "calmar": 1.07,
+        "avg_lot": 0.094,
+        "max_lot_used": 0.12
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_02_M720_REF13",
+      "symbol": "GBPNZD",
+      "family": "DWS_02",
+      "family_name": "WEEKLY_VALUE_AREA_SWEEP_FADE",
+      "tf": 720,
+      "params": {
+        "w1_win": 8,
+        "sweep_k": 0.05,
+        "use_chop": true,
+        "dir_mode": "long_only",
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.5,
+        "tp_m": 3.6,
+        "max_hold": 20,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 2.14,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.46,
+        "worst_dd_pct": 1.0,
+        "worst_calmar": 1.46,
+        "min_trades_per_yr": 1.6,
+        "avg_trades_per_yr": 2.2,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.46%<4.00%",
+          "min_era_ann=1.42%<2.50%",
+          "min_tpy=1.6<9.5",
+          "subs=3/4(min=0.00)",
+          "dir(L:16t/4.16,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 5,
+        "trades_per_yr": 1.6,
+        "wr": 60.0,
+        "pf": 5.64,
+        "net": 419.6,
+        "ann_pips": 135.5,
+        "max_dd": 90.0,
+        "t": 1.44,
+        "ex3": -90.4,
+        "ann_return_pct": 1.51,
+        "total_return_pct": 4.67,
+        "max_dd_pct": 1.0,
+        "calmar": 1.51,
+        "avg_lot": 0.11,
+        "max_lot_used": 0.13
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 11,
+        "trades_per_yr": 2.9,
+        "wr": 54.5,
+        "pf": 3.48,
+        "net": 491.0,
+        "ann_pips": 127.7,
+        "max_dd": 84.6,
+        "t": 1.48,
+        "ex3": -12.2,
+        "ann_return_pct": 1.42,
+        "total_return_pct": 5.46,
+        "max_dd_pct": 0.94,
+        "calmar": 1.51,
+        "avg_lot": 0.116,
+        "max_lot_used": 0.14
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 16,
+        "trades_per_yr": 2.3,
+        "wr": 56.2,
+        "pf": 4.16,
+        "net": 910.6,
+        "ann_pips": 131.2,
+        "max_dd": 90.0,
+        "t": 2.12,
+        "ex3": 275.9,
+        "ann_return_pct": 1.46,
+        "total_return_pct": 10.13,
+        "max_dd_pct": 1.0,
+        "calmar": 1.46,
+        "avg_lot": 0.114,
+        "max_lot_used": 0.14
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_02_M720_REF07",
+      "symbol": "GBPNZD",
+      "family": "DWS_02",
+      "family_name": "WEEKLY_VALUE_AREA_SWEEP_FADE",
+      "tf": 720,
+      "params": {
+        "w1_win": 8,
+        "sweep_k": 0.05,
+        "use_chop": false,
+        "dir_mode": "long_only",
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.5,
+        "tp_m": 3.6,
+        "max_hold": 20,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 2.05,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.66,
+        "worst_dd_pct": 1.31,
+        "worst_calmar": 1.27,
+        "min_trades_per_yr": 1.6,
+        "avg_trades_per_yr": 2.5,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.66%<4.00%",
+          "min_era_ann=1.52%<2.50%",
+          "min_tpy=1.6<9.5",
+          "subs=3/4(min=0.00)",
+          "dir(L:18t/3.81,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 5,
+        "trades_per_yr": 1.6,
+        "wr": 60.0,
+        "pf": 5.83,
+        "net": 422.5,
+        "ann_pips": 136.5,
+        "max_dd": 87.0,
+        "t": 1.46,
+        "ex3": -87.5,
+        "ann_return_pct": 1.52,
+        "total_return_pct": 4.7,
+        "max_dd_pct": 0.97,
+        "calmar": 1.57,
+        "avg_lot": 0.11,
+        "max_lot_used": 0.13
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 13,
+        "trades_per_yr": 3.4,
+        "wr": 53.8,
+        "pf": 3.18,
+        "net": 612.3,
+        "ann_pips": 159.2,
+        "max_dd": 118.0,
+        "t": 1.57,
+        "ex3": -13.1,
+        "ann_return_pct": 1.77,
+        "total_return_pct": 6.81,
+        "max_dd_pct": 1.31,
+        "calmar": 1.35,
+        "avg_lot": 0.116,
+        "max_lot_used": 0.14
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 18,
+        "trades_per_yr": 2.6,
+        "wr": 55.6,
+        "pf": 3.81,
+        "net": 1034.8,
+        "ann_pips": 149.1,
+        "max_dd": 118.0,
+        "t": 2.18,
+        "ex3": 400.1,
+        "ann_return_pct": 1.66,
+        "total_return_pct": 11.51,
+        "max_dd_pct": 1.31,
+        "calmar": 1.27,
+        "avg_lot": 0.114,
+        "max_lot_used": 0.14
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_02_M720_REF17",
+      "symbol": "GBPNZD",
+      "family": "DWS_02",
+      "family_name": "WEEKLY_VALUE_AREA_SWEEP_FADE",
+      "tf": 720,
+      "params": {
+        "w1_win": 8,
+        "sweep_k": 0.05,
+        "use_chop": true,
+        "dir_mode": "long_only",
+        "exit_mode": "tp_stale",
+        "sl_m": 1.6,
+        "tp_m": 3.2,
+        "max_hold": 18,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 2.03,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.46,
+        "worst_dd_pct": 0.99,
+        "worst_calmar": 1.47,
+        "min_trades_per_yr": 1.6,
+        "avg_trades_per_yr": 2.1,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.46%<4.00%",
+          "min_era_ann=1.42%<2.50%",
+          "min_tpy=1.6<9.5",
+          "subs=3/4(min=0.00)",
+          "dir(L:15t/3.63,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 5,
+        "trades_per_yr": 1.6,
+        "wr": 60.0,
+        "pf": 5.74,
+        "net": 419.8,
+        "ann_pips": 135.6,
+        "max_dd": 85.3,
+        "t": 1.56,
+        "ex3": -88.6,
+        "ann_return_pct": 1.51,
+        "total_return_pct": 4.67,
+        "max_dd_pct": 0.95,
+        "calmar": 1.59,
+        "avg_lot": 0.1,
+        "max_lot_used": 0.12
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 10,
+        "trades_per_yr": 2.6,
+        "wr": 70.0,
+        "pf": 2.91,
+        "net": 491.4,
+        "ann_pips": 127.8,
+        "max_dd": 88.6,
+        "t": 1.46,
+        "ex3": -10.3,
+        "ann_return_pct": 1.42,
+        "total_return_pct": 5.46,
+        "max_dd_pct": 0.99,
+        "calmar": 1.43,
+        "avg_lot": 0.108,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 15,
+        "trades_per_yr": 2.2,
+        "wr": 66.7,
+        "pf": 3.63,
+        "net": 911.2,
+        "ann_pips": 131.3,
+        "max_dd": 88.6,
+        "t": 2.17,
+        "ex3": 395.6,
+        "ann_return_pct": 1.46,
+        "total_return_pct": 10.13,
+        "max_dd_pct": 0.99,
+        "calmar": 1.47,
+        "avg_lot": 0.105,
+        "max_lot_used": 0.13
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_02_M720_0094",
+      "symbol": "GBPNZD",
+      "family": "DWS_02",
+      "family_name": "WEEKLY_VALUE_AREA_SWEEP_FADE",
+      "tf": 720,
+      "params": {
+        "w1_win": 8,
+        "sweep_k": 0.25,
+        "use_chop": false,
+        "dir_mode": "long_only",
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.7,
+        "tp_m": 3.8,
+        "max_hold": 24,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 1.82,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.65,
+        "worst_dd_pct": 0.98,
+        "worst_calmar": 1.68,
+        "min_trades_per_yr": 1.6,
+        "avg_trades_per_yr": 1.9,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.65%<4.00%",
+          "min_era_ann=1.33%<2.50%",
+          "min_tpy=1.6<9.5",
+          "subs=3/4(min=0.00)",
+          "dir(L:14t/6.42,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 5,
+        "trades_per_yr": 1.6,
+        "wr": 60.0,
+        "pf": 5.21,
+        "net": 370.9,
+        "ann_pips": 119.8,
+        "max_dd": 87.7,
+        "t": 1.38,
+        "ex3": -88.0,
+        "ann_return_pct": 1.33,
+        "total_return_pct": 4.12,
+        "max_dd_pct": 0.97,
+        "calmar": 1.37,
+        "avg_lot": 0.098,
+        "max_lot_used": 0.13
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 9,
+        "trades_per_yr": 2.3,
+        "wr": 66.7,
+        "pf": 7.45,
+        "net": 659.6,
+        "ann_pips": 171.5,
+        "max_dd": 88.5,
+        "t": 2.18,
+        "ex3": 85.4,
+        "ann_return_pct": 1.91,
+        "total_return_pct": 7.34,
+        "max_dd_pct": 0.98,
+        "calmar": 1.95,
+        "avg_lot": 0.104,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 14,
+        "trades_per_yr": 2.0,
+        "wr": 64.3,
+        "pf": 6.42,
+        "net": 1030.5,
+        "ann_pips": 148.4,
+        "max_dd": 88.5,
+        "t": 2.66,
+        "ex3": 452.9,
+        "ann_return_pct": 1.65,
+        "total_return_pct": 11.46,
+        "max_dd_pct": 0.98,
+        "calmar": 1.68,
+        "avg_lot": 0.102,
+        "max_lot_used": 0.13
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_02_M720_0077",
+      "symbol": "GBPNZD",
+      "family": "DWS_02",
+      "family_name": "WEEKLY_VALUE_AREA_SWEEP_FADE",
+      "tf": 720,
+      "params": {
+        "w1_win": 8,
+        "sweep_k": 0.05,
+        "use_chop": false,
+        "dir_mode": "long_only",
+        "exit_mode": "tp_stale",
+        "sl_m": 1.6,
+        "tp_m": 3.2,
+        "max_hold": 16,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 1.8,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.52,
+        "worst_dd_pct": 1.24,
+        "worst_calmar": 1.23,
+        "min_trades_per_yr": 1.6,
+        "avg_trades_per_yr": 2.5,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.52%<4.00%",
+          "min_era_ann=1.33%<2.50%",
+          "min_tpy=1.6<9.5",
+          "subs=3/4(min=0.00)",
+          "dir(L:18t/3.04,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 5,
+        "trades_per_yr": 1.6,
+        "wr": 60.0,
+        "pf": 4.88,
+        "net": 370.6,
+        "ann_pips": 119.7,
+        "max_dd": 82.5,
+        "t": 1.44,
+        "ex3": -95.4,
+        "ann_return_pct": 1.33,
+        "total_return_pct": 4.12,
+        "max_dd_pct": 0.92,
+        "calmar": 1.45,
+        "avg_lot": 0.1,
+        "max_lot_used": 0.12
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 13,
+        "trades_per_yr": 3.4,
+        "wr": 61.5,
+        "pf": 2.56,
+        "net": 581.3,
+        "ann_pips": 151.1,
+        "max_dd": 111.7,
+        "t": 1.47,
+        "ex3": 79.4,
+        "ann_return_pct": 1.68,
+        "total_return_pct": 6.46,
+        "max_dd_pct": 1.24,
+        "calmar": 1.35,
+        "avg_lot": 0.108,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 18,
+        "trades_per_yr": 2.6,
+        "wr": 61.1,
+        "pf": 3.04,
+        "net": 951.8,
+        "ann_pips": 137.1,
+        "max_dd": 111.7,
+        "t": 2.06,
+        "ex3": 441.7,
+        "ann_return_pct": 1.52,
+        "total_return_pct": 10.58,
+        "max_dd_pct": 1.24,
+        "calmar": 1.23,
+        "avg_lot": 0.106,
+        "max_lot_used": 0.13
+      }
+    }
+  ],
+  "top_comp_diagnostic": [
+    {
+      "candidate_id": "GBPNZD_DWSC_TR_M720_01_05_0205",
+      "symbol": "GBPNZD",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_TR_M720",
+      "tf": 720,
+      "enable_trail": true,
+      "components": [
+        {
+          "family": "DWS_01",
+          "tf": 720,
+          "params": {
+            "bb_p": 24,
+            "z_th": 1.75,
+            "adx_max": 26.0,
+            "chop_min": 42.0,
+            "dir_mode": "long_only",
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.8,
+            "tp_m": 4.2,
+            "max_hold": 24,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_05",
+          "tf": 720,
+          "params": {
+            "kc_key": "18",
+            "regime": "tr_only",
+            "er_th": 0.26,
+            "dir_mode": "short_only",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.7,
+            "tp_m": 4.2,
+            "max_hold": 24,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "SWING_DISC_STRICT",
+      "swing_disc_score": 4.16,
+      "disc_score": 0.0,
+      "diag_score": 2.53,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.76,
+        "worst_dd_pct": 2.79,
+        "worst_calmar": 0.99,
+        "min_trades_per_yr": 5.2,
+        "avg_trades_per_yr": 5.7,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.76%<4.00%",
+          "min_era_ann=2.46%<2.50%",
+          "min_tpy=5.2<9.5"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 16,
+        "trades_per_yr": 5.2,
+        "wr": 56.2,
+        "pf": 2.78,
+        "net": 874.5,
+        "ann_pips": 282.4,
+        "max_dd": 250.9,
+        "t": 1.75,
+        "ex3": 230.8,
+        "ann_return_pct": 3.14,
+        "total_return_pct": 9.72,
+        "max_dd_pct": 2.79,
+        "calmar": 1.13,
+        "avg_lot": 0.087,
+        "max_lot_used": 0.12
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 24,
+        "trades_per_yr": 6.2,
+        "wr": 62.5,
+        "pf": 2.82,
+        "net": 850.5,
+        "ann_pips": 221.1,
+        "max_dd": 213.8,
+        "t": 2.07,
+        "ex3": 306.1,
+        "ann_return_pct": 2.46,
+        "total_return_pct": 9.46,
+        "max_dd_pct": 2.38,
+        "calmar": 1.03,
+        "avg_lot": 0.1,
+        "max_lot_used": 0.12
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 40,
+        "trades_per_yr": 5.8,
+        "wr": 60.0,
+        "pf": 2.8,
+        "net": 1725.0,
+        "ann_pips": 248.5,
+        "max_dd": 250.9,
+        "t": 2.69,
+        "ex3": 1081.3,
+        "ann_return_pct": 2.76,
+        "total_return_pct": 19.18,
+        "max_dd_pct": 2.79,
+        "calmar": 0.99,
+        "avg_lot": 0.095,
+        "max_lot_used": 0.12
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWSC_NT_M720_02_06_0003",
+      "symbol": "GBPNZD",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_NT_M720",
+      "tf": 720,
+      "enable_trail": false,
+      "components": [
+        {
+          "family": "DWS_02",
+          "tf": 720,
+          "params": {
+            "w1_win": 8,
+            "sweep_k": 0.05,
+            "use_chop": false,
+            "dir_mode": "long_only",
+            "exit_mode": "tp_stale",
+            "sl_m": 1.6,
+            "tp_m": 3.2,
+            "max_hold": 18,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_06",
+          "tf": 720,
+          "params": {
+            "pb_mode": "ema20_pb",
+            "w1_ema": 5,
+            "dir_mode": "long_only",
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.5,
+            "tp_m": 3.6,
+            "max_hold": 20,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "SWING_DISC_STRICT",
+      "swing_disc_score": 4.03,
+      "disc_score": 0.0,
+      "diag_score": 2.75,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.92,
+        "worst_dd_pct": 3.1,
+        "worst_calmar": 0.94,
+        "min_trades_per_yr": 7.1,
+        "avg_trades_per_yr": 7.6,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.92%<4.00%",
+          "min_tpy=7.1<9.5",
+          "dir(L:53t/1.98,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 22,
+        "trades_per_yr": 7.1,
+        "wr": 40.9,
+        "pf": 2.0,
+        "net": 815.3,
+        "ann_pips": 263.3,
+        "max_dd": 278.4,
+        "t": 1.37,
+        "ex3": 192.0,
+        "ann_return_pct": 2.93,
+        "total_return_pct": 9.07,
+        "max_dd_pct": 3.1,
+        "calmar": 0.95,
+        "avg_lot": 0.095,
+        "max_lot_used": 0.13
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 31,
+        "trades_per_yr": 8.1,
+        "wr": 58.1,
+        "pf": 1.96,
+        "net": 1004.7,
+        "ann_pips": 261.2,
+        "max_dd": 262.0,
+        "t": 1.62,
+        "ex3": 394.9,
+        "ann_return_pct": 2.9,
+        "total_return_pct": 11.17,
+        "max_dd_pct": 2.91,
+        "calmar": 1.0,
+        "avg_lot": 0.112,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 53,
+        "trades_per_yr": 7.6,
+        "wr": 50.9,
+        "pf": 1.98,
+        "net": 1820.1,
+        "ann_pips": 262.2,
+        "max_dd": 278.4,
+        "t": 2.14,
+        "ex3": 1188.9,
+        "ann_return_pct": 2.92,
+        "total_return_pct": 20.24,
+        "max_dd_pct": 3.1,
+        "calmar": 0.94,
+        "avg_lot": 0.105,
+        "max_lot_used": 0.13
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWSC_TR_M720_02_04_0012",
+      "symbol": "GBPNZD",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_TR_M720",
+      "tf": 720,
+      "enable_trail": true,
+      "components": [
+        {
+          "family": "DWS_02",
+          "tf": 720,
+          "params": {
+            "w1_win": 8,
+            "sweep_k": 0.05,
+            "use_chop": false,
+            "dir_mode": "long_only",
+            "exit_mode": "tp_stale",
+            "sl_m": 1.6,
+            "tp_m": 3.2,
+            "max_hold": 18,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_04",
+          "tf": 720,
+          "params": {
+            "w1_ema": 8,
+            "st_th": 0.65,
+            "conf_mode": "ha_flip",
+            "dir_mode": "short_only",
+            "exit_mode": "ind_exit",
+            "sl_m": 1.7,
+            "tp_m": 3.6,
+            "max_hold": 20,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "SWING_DISC_STRICT",
+      "swing_disc_score": 4.02,
+      "disc_score": 0.0,
+      "diag_score": 2.67,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.5,
+        "worst_dd_pct": 1.95,
+        "worst_calmar": 1.28,
+        "min_trades_per_yr": 5.8,
+        "avg_trades_per_yr": 6.5,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.50%<4.00%",
+          "min_era_ann=2.28%<2.50%",
+          "min_tpy=5.8<9.5"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 18,
+        "trades_per_yr": 5.8,
+        "wr": 55.6,
+        "pf": 2.32,
+        "net": 770.3,
+        "ann_pips": 248.8,
+        "max_dd": 126.5,
+        "t": 1.62,
+        "ex3": 239.7,
+        "ann_return_pct": 2.77,
+        "total_return_pct": 8.57,
+        "max_dd_pct": 1.41,
+        "calmar": 1.96,
+        "avg_lot": 0.088,
+        "max_lot_used": 0.12
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 28,
+        "trades_per_yr": 7.3,
+        "wr": 53.6,
+        "pf": 2.0,
+        "net": 788.9,
+        "ann_pips": 205.1,
+        "max_dd": 175.5,
+        "t": 1.56,
+        "ex3": 278.6,
+        "ann_return_pct": 2.28,
+        "total_return_pct": 8.77,
+        "max_dd_pct": 1.95,
+        "calmar": 1.17,
+        "avg_lot": 0.104,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 46,
+        "trades_per_yr": 6.6,
+        "wr": 54.3,
+        "pf": 2.14,
+        "net": 1559.1,
+        "ann_pips": 224.6,
+        "max_dd": 175.5,
+        "t": 2.27,
+        "ex3": 1026.3,
+        "ann_return_pct": 2.5,
+        "total_return_pct": 17.34,
+        "max_dd_pct": 1.95,
+        "calmar": 1.28,
+        "avg_lot": 0.098,
+        "max_lot_used": 0.13
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWSC_TR_M720_02_06_0003",
+      "symbol": "GBPNZD",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_TR_M720",
+      "tf": 720,
+      "enable_trail": true,
+      "components": [
+        {
+          "family": "DWS_02",
+          "tf": 720,
+          "params": {
+            "w1_win": 8,
+            "sweep_k": 0.05,
+            "use_chop": false,
+            "dir_mode": "long_only",
+            "exit_mode": "tp_stale",
+            "sl_m": 1.6,
+            "tp_m": 3.2,
+            "max_hold": 18,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_06",
+          "tf": 720,
+          "params": {
+            "pb_mode": "ema20_pb",
+            "w1_ema": 5,
+            "dir_mode": "long_only",
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.5,
+            "tp_m": 3.6,
+            "max_hold": 20,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "SWING_DISC_STRICT",
+      "swing_disc_score": 3.79,
+      "disc_score": 0.0,
+      "diag_score": 2.57,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.99,
+        "worst_dd_pct": 3.1,
+        "worst_calmar": 0.96,
+        "min_trades_per_yr": 7.1,
+        "avg_trades_per_yr": 7.7,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.99%<4.00%",
+          "min_tpy=7.1<9.5",
+          "dir(L:54t/2.01,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 22,
+        "trades_per_yr": 7.1,
+        "wr": 40.9,
+        "pf": 1.93,
+        "net": 784.4,
+        "ann_pips": 253.3,
+        "max_dd": 278.4,
+        "t": 1.31,
+        "ex3": 161.1,
+        "ann_return_pct": 2.82,
+        "total_return_pct": 8.72,
+        "max_dd_pct": 3.1,
+        "calmar": 0.91,
+        "avg_lot": 0.095,
+        "max_lot_used": 0.13
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 32,
+        "trades_per_yr": 8.3,
+        "wr": 53.1,
+        "pf": 2.08,
+        "net": 1084.6,
+        "ann_pips": 282.0,
+        "max_dd": 274.7,
+        "t": 1.73,
+        "ex3": 474.8,
+        "ann_return_pct": 3.14,
+        "total_return_pct": 12.06,
+        "max_dd_pct": 3.05,
+        "calmar": 1.03,
+        "avg_lot": 0.112,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 54,
+        "trades_per_yr": 7.8,
+        "wr": 48.1,
+        "pf": 2.01,
+        "net": 1869.0,
+        "ann_pips": 269.2,
+        "max_dd": 278.4,
+        "t": 2.18,
+        "ex3": 1237.9,
+        "ann_return_pct": 2.99,
+        "total_return_pct": 20.78,
+        "max_dd_pct": 3.1,
+        "calmar": 0.96,
+        "avg_lot": 0.105,
+        "max_lot_used": 0.13
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWSC_NT_M720_06_04_0304",
+      "symbol": "GBPNZD",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_NT_M720",
+      "tf": 720,
+      "enable_trail": false,
+      "components": [
+        {
+          "family": "DWS_06",
+          "tf": 720,
+          "params": {
+            "pb_mode": "ema20_pb",
+            "w1_ema": 5,
+            "dir_mode": "long_only",
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.5,
+            "tp_m": 3.6,
+            "max_hold": 20,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_04",
+          "tf": 1440,
+          "params": {
+            "w1_ema": 8,
+            "st_th": 1.05,
+            "conf_mode": "candle_turn",
+            "dir_mode": "short_only",
+            "exit_mode": "ind_exit",
+            "sl_m": 1.6,
+            "tp_m": 3.4,
+            "max_hold": 10,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "SWING_DISC_STRICT",
+      "swing_disc_score": 3.32,
+      "disc_score": 0.0,
+      "diag_score": 2.26,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.43,
+        "worst_dd_pct": 2.23,
+        "worst_calmar": 1.09,
+        "min_trades_per_yr": 6.0,
+        "avg_trades_per_yr": 6.4,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.43%<4.00%",
+          "min_era_ann=2.19%<2.50%",
+          "min_tpy=6.0<9.5"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 21,
+        "trades_per_yr": 6.8,
+        "wr": 47.6,
+        "pf": 2.14,
+        "net": 759.1,
+        "ann_pips": 245.2,
+        "max_dd": 200.4,
+        "t": 1.41,
+        "ex3": 135.8,
+        "ann_return_pct": 2.73,
+        "total_return_pct": 8.44,
+        "max_dd_pct": 2.23,
+        "calmar": 1.22,
+        "avg_lot": 0.084,
+        "max_lot_used": 0.13
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 23,
+        "trades_per_yr": 6.0,
+        "wr": 60.9,
+        "pf": 2.22,
+        "net": 758.5,
+        "ann_pips": 197.2,
+        "max_dd": 191.1,
+        "t": 1.64,
+        "ex3": 187.4,
+        "ann_return_pct": 2.19,
+        "total_return_pct": 8.43,
+        "max_dd_pct": 2.12,
+        "calmar": 1.03,
+        "avg_lot": 0.095,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 44,
+        "trades_per_yr": 6.3,
+        "wr": 54.5,
+        "pf": 2.18,
+        "net": 1517.6,
+        "ann_pips": 218.6,
+        "max_dd": 200.4,
+        "t": 2.17,
+        "ex3": 886.4,
+        "ann_return_pct": 2.43,
+        "total_return_pct": 16.88,
+        "max_dd_pct": 2.23,
+        "calmar": 1.09,
+        "avg_lot": 0.09,
+        "max_lot_used": 0.13
+      }
+    }
+  ],
+  "finalists": [
+    {
+      "candidate_id": "GBPNZD_DWSC_TR_M720_01_05_0205",
+      "symbol": "GBPNZD",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_TR_M720",
+      "tf": 720,
+      "enable_trail": true,
+      "components": [
+        {
+          "family": "DWS_01",
+          "tf": 720,
+          "params": {
+            "bb_p": 24,
+            "z_th": 1.75,
+            "adx_max": 26.0,
+            "chop_min": 42.0,
+            "dir_mode": "long_only",
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.8,
+            "tp_m": 4.2,
+            "max_hold": 24,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_05",
+          "tf": 720,
+          "params": {
+            "kc_key": "18",
+            "regime": "tr_only",
+            "er_th": 0.26,
+            "dir_mode": "short_only",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.7,
+            "tp_m": 4.2,
+            "max_hold": 24,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "SWING_DISC_STRICT",
+      "swing_disc_score": 4.16,
+      "disc_score": 0.0,
+      "diag_score": 2.53,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.76,
+        "worst_dd_pct": 2.79,
+        "worst_calmar": 0.99,
+        "min_trades_per_yr": 5.2,
+        "avg_trades_per_yr": 5.7,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.76%<4.00%",
+          "min_era_ann=2.46%<2.50%",
+          "min_tpy=5.2<9.5"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 16,
+        "trades_per_yr": 5.2,
+        "wr": 56.2,
+        "pf": 2.78,
+        "net": 874.5,
+        "ann_pips": 282.4,
+        "max_dd": 250.9,
+        "t": 1.75,
+        "ex3": 230.8,
+        "ann_return_pct": 3.14,
+        "total_return_pct": 9.72,
+        "max_dd_pct": 2.79,
+        "calmar": 1.13,
+        "avg_lot": 0.087,
+        "max_lot_used": 0.12
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 24,
+        "trades_per_yr": 6.2,
+        "wr": 62.5,
+        "pf": 2.82,
+        "net": 850.5,
+        "ann_pips": 221.1,
+        "max_dd": 213.8,
+        "t": 2.07,
+        "ex3": 306.1,
+        "ann_return_pct": 2.46,
+        "total_return_pct": 9.46,
+        "max_dd_pct": 2.38,
+        "calmar": 1.03,
+        "avg_lot": 0.1,
+        "max_lot_used": 0.12
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 40,
+        "trades_per_yr": 5.8,
+        "wr": 60.0,
+        "pf": 2.8,
+        "net": 1725.0,
+        "ann_pips": 248.5,
+        "max_dd": 250.9,
+        "t": 2.69,
+        "ex3": 1081.3,
+        "ann_return_pct": 2.76,
+        "total_return_pct": 19.18,
+        "max_dd_pct": 2.79,
+        "calmar": 0.99,
+        "avg_lot": 0.095,
+        "max_lot_used": 0.12
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 18,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 12,
+        "trades_per_yr": 6.2,
+        "wr": 41.7,
+        "pf": 1.17,
+        "net": 85.6,
+        "ann_pips": 44.5,
+        "max_dd": 271.5,
+        "t": 0.22,
+        "ex3": -412.1,
+        "ann_return_pct": 0.49,
+        "total_return_pct": 0.95,
+        "max_dd_pct": 3.02,
+        "calmar": 0.16,
+        "avg_lot": 0.079,
+        "max_lot_used": 0.1
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 12,
+        "trades_per_yr": 6.2,
+        "wr": 41.7,
+        "pf": 1.15,
+        "net": 78.4,
+        "ann_pips": 40.8,
+        "max_dd": 273.4,
+        "t": 0.2,
+        "ex3": -415.4,
+        "ann_return_pct": 0.45,
+        "total_return_pct": 0.87,
+        "max_dd_pct": 3.04,
+        "calmar": 0.15,
+        "avg_lot": 0.079,
+        "max_lot_used": 0.1
+      },
+      "holdout_15_19_ts": [
+        1473328800137,
+        1474365600464,
+        1484042400293,
+        1495792800005,
+        1497434400064,
+        1508320800180,
+        1513245600136,
+        1515664800128,
+        1518429600034,
+        1522922400149,
+        1527156000238,
+        1527501600843
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 14,
+        "trades_per_yr": 7.3,
+        "wr": 50.0,
+        "pf": 0.71,
+        "net": -115.8,
+        "ann_pips": -60.2,
+        "max_dd": 284.9,
+        "t": -0.52,
+        "ex3": -310.3,
+        "ann_return_pct": -0.67,
+        "total_return_pct": -1.29,
+        "max_dd_pct": 3.17,
+        "calmar": 0.0,
+        "avg_lot": 0.094,
+        "max_lot_used": 0.11
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 14,
+        "trades_per_yr": 7.3,
+        "wr": 42.9,
+        "pf": 0.62,
+        "net": -162.0,
+        "ann_pips": -84.2,
+        "max_dd": 319.8,
+        "t": -0.72,
+        "ex3": -354.1,
+        "ann_return_pct": -0.94,
+        "total_return_pct": -1.8,
+        "max_dd_pct": 3.56,
+        "calmar": 0.0,
+        "avg_lot": 0.094,
+        "max_lot_used": 0.11
+      },
+      "holdout_21_26_ts": [
+        1671012000029,
+        1675418400057,
+        1686823200081,
+        1688637600168,
+        1693389600112,
+        1693821600077,
+        1694772000092,
+        1707300000032,
+        1707732000163,
+        1713866400115,
+        1714989600219,
+        1723024800278,
+        1725012000063,
+        1727258400209
+      ],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": -0.09,
+        "worst_dd_pct": 3.17,
+        "worst_calmar": 0.0,
+        "min_trades_per_yr": 6.2,
+        "avg_trades_per_yr": 6.8,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=-0.09%<5.00%",
+          "min_era_ann=-0.67%<3.00%",
+          "min_calmar=0.00<0.80",
+          "min_pf=0.71<1.12",
+          "min_tr=12<30",
+          "stress_13x_neg"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": -0.09,
+        "min_era_ann_return_pct": -0.67,
+        "worst_dd_pct": 3.17,
+        "worst_calmar": 0.0,
+        "min_pf": 0.71,
+        "min_trades": 12,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=-0.09%<5.00%",
+          "min_era_ann=-0.67%<3.00%",
+          "worst_calmar=0.00<0.80",
+          "min_pf=0.71<1.15",
+          "min_tr=12<15",
+          "stress_both_pos=False"
+        ]
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWSC_NT_M720_02_06_0003",
+      "symbol": "GBPNZD",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_NT_M720",
+      "tf": 720,
+      "enable_trail": false,
+      "components": [
+        {
+          "family": "DWS_02",
+          "tf": 720,
+          "params": {
+            "w1_win": 8,
+            "sweep_k": 0.05,
+            "use_chop": false,
+            "dir_mode": "long_only",
+            "exit_mode": "tp_stale",
+            "sl_m": 1.6,
+            "tp_m": 3.2,
+            "max_hold": 18,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_06",
+          "tf": 720,
+          "params": {
+            "pb_mode": "ema20_pb",
+            "w1_ema": 5,
+            "dir_mode": "long_only",
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.5,
+            "tp_m": 3.6,
+            "max_hold": 20,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "SWING_DISC_STRICT",
+      "swing_disc_score": 4.03,
+      "disc_score": 0.0,
+      "diag_score": 2.75,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.92,
+        "worst_dd_pct": 3.1,
+        "worst_calmar": 0.94,
+        "min_trades_per_yr": 7.1,
+        "avg_trades_per_yr": 7.6,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.92%<4.00%",
+          "min_tpy=7.1<9.5",
+          "dir(L:53t/1.98,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 22,
+        "trades_per_yr": 7.1,
+        "wr": 40.9,
+        "pf": 2.0,
+        "net": 815.3,
+        "ann_pips": 263.3,
+        "max_dd": 278.4,
+        "t": 1.37,
+        "ex3": 192.0,
+        "ann_return_pct": 2.93,
+        "total_return_pct": 9.07,
+        "max_dd_pct": 3.1,
+        "calmar": 0.95,
+        "avg_lot": 0.095,
+        "max_lot_used": 0.13
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 31,
+        "trades_per_yr": 8.1,
+        "wr": 58.1,
+        "pf": 1.96,
+        "net": 1004.7,
+        "ann_pips": 261.2,
+        "max_dd": 262.0,
+        "t": 1.62,
+        "ex3": 394.9,
+        "ann_return_pct": 2.9,
+        "total_return_pct": 11.17,
+        "max_dd_pct": 2.91,
+        "calmar": 1.0,
+        "avg_lot": 0.112,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 53,
+        "trades_per_yr": 7.6,
+        "wr": 50.9,
+        "pf": 1.98,
+        "net": 1820.1,
+        "ann_pips": 262.2,
+        "max_dd": 278.4,
+        "t": 2.14,
+        "ex3": 1188.9,
+        "ann_return_pct": 2.92,
+        "total_return_pct": 20.24,
+        "max_dd_pct": 3.1,
+        "calmar": 0.94,
+        "avg_lot": 0.105,
+        "max_lot_used": 0.13
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 40,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 15,
+        "trades_per_yr": 7.8,
+        "wr": 73.3,
+        "pf": 3.45,
+        "net": 681.6,
+        "ann_pips": 354.4,
+        "max_dd": 176.1,
+        "t": 1.76,
+        "ex3": 106.3,
+        "ann_return_pct": 3.94,
+        "total_return_pct": 7.58,
+        "max_dd_pct": 1.96,
+        "calmar": 2.01,
+        "avg_lot": 0.092,
+        "max_lot_used": 0.11
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 15,
+        "trades_per_yr": 7.8,
+        "wr": 73.3,
+        "pf": 3.42,
+        "net": 674.8,
+        "ann_pips": 350.9,
+        "max_dd": 176.4,
+        "t": 1.74,
+        "ex3": 99.1,
+        "ann_return_pct": 3.9,
+        "total_return_pct": 7.5,
+        "max_dd_pct": 1.96,
+        "calmar": 1.99,
+        "avg_lot": 0.092,
+        "max_lot_used": 0.11
+      },
+      "holdout_15_19_ts": [
+        1470909600658,
+        1478253600065,
+        1488362400092,
+        1490090400069,
+        1490868000027,
+        1498600800286,
+        1501149600521,
+        1502704800285,
+        1505210400062,
+        1505988000269,
+        1506333600116,
+        1508407200195,
+        1516096800014,
+        1526292000729,
+        1528970400276
+      ],
+      "holdout_15_19_tr": [
+        [
+          1472032800028,
+          0.512
+        ],
+        [
+          1478613822150,
+          -0.9614
+        ],
+        [
+          1488398511448,
+          -0.9965
+        ],
+        [
+          1490738400125,
+          0.4669
+        ],
+        [
+          1491559201343,
+          0.646
+        ],
+        [
+          1498856355213,
+          0.5478
+        ],
+        [
+          1501660192210,
+          1.9053
+        ],
+        [
+          1502906436412,
+          -0.9646
+        ],
+        [
+          1505407384081,
+          2.1907
+        ],
+        [
+          1506287086384,
+          0.076
+        ],
+        [
+          1507543201234,
+          -0.1651
+        ],
+        [
+          1508923389290,
+          2.3007
+        ],
+        [
+          1516830332864,
+          1.8138
+        ],
+        [
+          1526637600092,
+          0.061
+        ],
+        [
+          1529096341048,
+          0.1461
+        ]
+      ],
+      "holdout_15_19_stress_tr": [
+        [
+          1472032800028,
+          0.5064
+        ],
+        [
+          1478556296822,
+          -0.9699
+        ],
+        [
+          1488398510892,
+          -0.9916
+        ],
+        [
+          1490738400125,
+          0.4577
+        ],
+        [
+          1491559201343,
+          0.6373
+        ],
+        [
+          1498856355213,
+          0.5297
+        ],
+        [
+          1501660350364,
+          1.9056
+        ],
+        [
+          1502906434223,
+          -0.9701
+        ],
+        [
+          1505407561195,
+          2.1912
+        ],
+        [
+          1506287086384,
+          0.0568
+        ],
+        [
+          1507543201234,
+          -0.1707
+        ],
+        [
+          1508923450259,
+          2.3046
+        ],
+        [
+          1516830342448,
+          1.8395
+        ],
+        [
+          1526637600092,
+          0.0518
+        ],
+        [
+          1529096341048,
+          0.125
+        ]
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 22,
+        "trades_per_yr": 11.4,
+        "wr": 40.9,
+        "pf": 1.21,
+        "net": 165.2,
+        "ann_pips": 85.9,
+        "max_dd": 318.8,
+        "t": 0.36,
+        "ex3": -422.1,
+        "ann_return_pct": 0.96,
+        "total_return_pct": 1.84,
+        "max_dd_pct": 3.54,
+        "calmar": 0.27,
+        "avg_lot": 0.121,
+        "max_lot_used": 0.18
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 21,
+        "trades_per_yr": 10.9,
+        "wr": 52.4,
+        "pf": 1.64,
+        "net": 433.4,
+        "ann_pips": 225.3,
+        "max_dd": 256.1,
+        "t": 0.91,
+        "ex3": -151.7,
+        "ann_return_pct": 2.51,
+        "total_return_pct": 4.82,
+        "max_dd_pct": 2.85,
+        "calmar": 0.88,
+        "avg_lot": 0.12,
+        "max_lot_used": 0.18
+      },
+      "holdout_21_26_ts": [
+        1671012000029,
+        1678874400140,
+        1686132000081,
+        1686650400574,
+        1690884000214,
+        1692871200072,
+        1693908000007,
+        1696413600077,
+        1696932000083,
+        1698228000178,
+        1700647200206,
+        1712138400179,
+        1713175200649,
+        1714039200201,
+        1714989600219,
+        1715594400176,
+        1717495200193,
+        1718359200091,
+        1720432800051,
+        1725271200404,
+        1728900000627,
+        1730455200281
+      ],
+      "holdout_21_26_tr": [
+        [
+          1671227784255,
+          -0.9484
+        ],
+        [
+          1679565600705,
+          0.3887
+        ],
+        [
+          1686607216355,
+          -0.2821
+        ],
+        [
+          1687341600177,
+          0.6849
+        ],
+        [
+          1692093490172,
+          2.2688
+        ],
+        [
+          1693335576908,
+          -0.9677
+        ],
+        [
+          1694072002325,
+          -0.9131
+        ],
+        [
+          1696799040573,
+          -0.6907
+        ],
+        [
+          1697493999158,
+          1.9594
+        ],
+        [
+          1698876000549,
+          -0.2677
+        ],
+        [
+          1701219623360,
+          -0.9481
+        ],
+        [
+          1712208663397,
+          -0.9624
+        ],
+        [
+          1713348000163,
+          0.8191
+        ],
+        [
+          1714600811047,
+          0.902
+        ],
+        [
+          1715205601786,
+          -0.6293
+        ],
+        [
+          1715792410789,
+          -0.9724
+        ],
+        [
+          1717711201422,
+          -0.8195
+        ],
+        [
+          1719482400071,
+          -0.0546
+        ],
+        [
+          1720635166474,
+          2.3016
+        ],
+        [
+          1726221600202,
+          1.0267
+        ],
+        [
+          1729072800133,
+          -0.1549
+        ],
+        [
+          1730494759452,
+          0.0959
+        ]
+      ],
+      "holdout_21_26_stress_tr": [
+        [
+          1671227772152,
+          -0.9519
+        ],
+        [
+          1679565600705,
+          0.3796
+        ],
+        [
+          1686564000214,
+          0.0767
+        ],
+        [
+          1687341600177,
+          0.6753
+        ],
+        [
+          1692093600669,
+          2.2475
+        ],
+        [
+          1693335307565,
+          -0.9668
+        ],
+        [
+          1694071994659,
+          -0.911
+        ],
+        [
+          1696799040573,
+          -0.7235
+        ],
+        [
+          1697494000336,
+          1.956
+        ],
+        [
+          1698876000549,
+          -0.2903
+        ],
+        [
+          1701219623054,
+          -0.9497
+        ],
+        [
+          1712208659920,
+          -0.9623
+        ],
+        [
+          1713348000163,
+          0.8083
+        ],
+        [
+          1714600811047,
+          0.8823
+        ],
+        [
+          1715205601786,
+          -0.6486
+        ],
+        [
+          1715792409775,
+          -0.9731
+        ],
+        [
+          1720009295870,
+          1.9424
+        ],
+        [
+          1720635686690,
+          2.3021
+        ],
+        [
+          1726221600202,
+          1.0163
+        ],
+        [
+          1729072800133,
+          -0.165
+        ],
+        [
+          1730494759452,
+          0.0745
+        ]
+      ],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": 2.45,
+        "worst_dd_pct": 3.54,
+        "worst_calmar": 0.69,
+        "min_trades_per_yr": 7.8,
+        "avg_trades_per_yr": 9.6,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.45%<5.00%",
+          "min_era_ann=0.96%<3.00%",
+          "min_calmar=0.27<0.80",
+          "min_tr=15<30"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": 2.45,
+        "min_era_ann_return_pct": 0.96,
+        "worst_dd_pct": 3.54,
+        "worst_calmar": 0.69,
+        "min_pf": 1.21,
+        "min_trades": 15,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.45%<5.00%",
+          "min_era_ann=0.96%<3.00%",
+          "worst_calmar=0.69<0.80"
+        ]
+      },
+      "rendered_code": "#!/usr/bin/env python3\n\"\"\"Standalone Causal NY-Close Daily/Weekly Swing Strategy: GBPNZD_DWSC_NT_M720_02_06_0003 (GBPNZD)\"\"\"\nfrom __future__ import annotations\n\nfrom typing import Any, Dict, List, Optional, Tuple\nimport numpy as np\nfrom tick_engine.core.causal_bars import build_causal_time_bars\nfrom tick_engine.core.config import PIP_SIZES, PIP_VALUES_USD\nfrom ta_edge_sop.four_frontiers.daily_weekly_swing_fx_miner import (\n    build_dws_ctx_from_m15,\n    compute_dws_composite_signals,\n    compute_dws_signals,\n    precompute_dws_indicators,\n)\n\nCOMPONENTS: List[Dict[str, Any]] = [{'family': 'DWS_02', 'tf': 720, 'params': {'w1_win': 8, 'sweep_k': 0.05, 'use_chop': False, 'dir_mode': 'long_only', 'exit_mode': 'tp_stale', 'sl_m': 1.6, 'tp_m': 3.2, 'max_hold': 18, 'roll_flat': -1, 'sizing_mode': 'atr_norm', 'target_risk_usd': 95.0}}, {'family': 'DWS_06', 'tf': 720, 'params': {'pb_mode': 'ema20_pb', 'w1_ema': 5, 'dir_mode': 'long_only', 'exit_mode': 'be_ratchet', 'sl_m': 1.5, 'tp_m': 3.6, 'max_hold': 20, 'roll_flat': -1, 'sizing_mode': 'atr_norm', 'target_risk_usd': 95.0}}]\nENABLE_TRAIL = False\n\n\nclass DwsSwingStrategy:\n    name = 'GBPNZD_DWSC_NT_M720_02_06_0003'\n    tf_min = 720\n    max_spread = 6.0\n    sizing_mode = \"atr_norm\"\n    target_risk_usd = 95.0\n    min_lot = 0.01\n    max_lot = 0.5\n    rollover_flat = -1\n\n    def __init__(self, symbol: str = \"GBPNZD\", asset: Optional[str] = None, pip_size: Optional[float] = None, **kwargs):\n        self.symbol = (asset or symbol or \"GBPNZD\").upper()\n        self.pip_size = float(pip_size if pip_size is not None else PIP_SIZES.get(self.symbol, 0.0001))\n\n    def compute_lots(self, sl_pips: float) -> float:\n        pv = float(PIP_VALUES_USD.get(self.symbol, 10.0))\n        return float(np.round(np.clip(self.target_risk_usd / (max(float(sl_pips), 25.0) * pv), self.min_lot, self.max_lot), 2))\n\n    def generate_signals(self, ticks: np.ndarray) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:\n        n_ticks = len(ticks)\n        sigs = np.zeros(n_ticks, dtype=np.int8)\n        sl_arr = np.zeros(n_ticks, dtype=np.float64)\n        tp_arr = np.zeros(n_ticks, dtype=np.float64)\n        if n_ticks == 0:\n            return sigs, sl_arr, tp_arr\n        ps = self.pip_size\n        last_tick_ts = int(ticks[\"timestamp\"][-1])\n        m15_bars = build_causal_time_bars(ticks, timeframe_min=15, pip_size=ps)\n        if m15_bars.empty:\n            return sigs, sl_arr, tp_arr\n        ctx = build_dws_ctx_from_m15(m15_bars, self.symbol, self.tf_min, ps, last_tick_ts=last_tick_ts)\n        if ctx is None or int(ctx[\"n\"]) < 12:\n            return sigs, sl_arr, tp_arr\n        bms = ctx[\"cm\"]\n        tf_map: Dict[int, Tuple[Dict[str, Any], Dict[str, Any]]] = {}\n        for comp in COMPONENTS:\n            c_tf = int(comp[\"tf\"])\n            if c_tf not in tf_map:\n                c_ctx = ctx if c_tf == self.tf_min else build_dws_ctx_from_m15(\n                    m15_bars, self.symbol, c_tf, ps, last_tick_ts=last_tick_ts\n                )\n                if c_ctx is None:\n                    return sigs, sl_arr, tp_arr\n                tf_map[c_tf] = (c_ctx, precompute_dws_indicators(c_ctx))\n        bar_sigs, bar_sl, bar_tp = compute_dws_composite_signals(\n            ctx, COMPONENTS, self.max_spread, tf_map=tf_map,\n            enable_trail=ENABLE_TRAIL, allow_last_entry=True\n        )\n        tick_ts = ticks[\"timestamp\"]\n        t_bid = ticks[\"bid\"]\n        t_ask = ticks[\"ask\"]\n        for bi in np.where(bar_sigs != 0)[0]:\n            ti = int(np.searchsorted(tick_ts, bms[bi], side=\"left\"))\n            if 0 <= ti < n_ticks:\n                bs = bar_sigs[bi]\n                if bs == 2 or ((t_ask[ti] - t_bid[ti]) / ps <= self.max_spread):\n                    sigs[ti] = bs\n                    sl_arr[ti] = bar_sl[bi]\n                    tp_arr[ti] = bar_tp[bi]\n        return sigs, sl_arr, tp_arr\n\n\nStrategy = DwsSwingStrategy\n"
+    },
+    {
+      "candidate_id": "GBPNZD_DWSC_TR_M720_04_04_0407",
+      "symbol": "GBPNZD",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_TR_M720",
+      "tf": 720,
+      "enable_trail": true,
+      "components": [
+        {
+          "family": "DWS_04",
+          "tf": 1440,
+          "params": {
+            "w1_ema": 8,
+            "st_th": 1.05,
+            "conf_mode": "candle_turn",
+            "dir_mode": "short_only",
+            "exit_mode": "ind_exit",
+            "sl_m": 1.6,
+            "tp_m": 3.4,
+            "max_hold": 10,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_04",
+          "tf": 720,
+          "params": {
+            "w1_ema": 8,
+            "st_th": 0.65,
+            "conf_mode": "candle_turn",
+            "dir_mode": "long_only",
+            "exit_mode": "ind_exit",
+            "sl_m": 1.7,
+            "tp_m": 3.6,
+            "max_hold": 20,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "SWING_DISC_STRICT",
+      "swing_disc_score": 1.34,
+      "disc_score": 0.0,
+      "diag_score": 0.94,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.16,
+        "worst_dd_pct": 5.05,
+        "worst_calmar": 0.43,
+        "min_trades_per_yr": 7.0,
+        "avg_trades_per_yr": 8.0,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.16%<4.00%",
+          "min_era_ann=2.13%<2.50%",
+          "min_cal=0.44<0.70",
+          "min_tpy=7.0<9.5"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 28,
+        "trades_per_yr": 9.0,
+        "wr": 46.4,
+        "pf": 1.71,
+        "net": 612.1,
+        "ann_pips": 197.7,
+        "max_dd": 454.5,
+        "t": 1.2,
+        "ex3": 55.8,
+        "ann_return_pct": 2.2,
+        "total_return_pct": 6.81,
+        "max_dd_pct": 5.05,
+        "calmar": 0.44,
+        "avg_lot": 0.076,
+        "max_lot_used": 0.12
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 27,
+        "trades_per_yr": 7.0,
+        "wr": 63.0,
+        "pf": 2.04,
+        "net": 735.6,
+        "ann_pips": 191.3,
+        "max_dd": 245.4,
+        "t": 1.74,
+        "ex3": 355.3,
+        "ann_return_pct": 2.13,
+        "total_return_pct": 8.18,
+        "max_dd_pct": 2.73,
+        "calmar": 0.78,
+        "avg_lot": 0.095,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 55,
+        "trades_per_yr": 7.9,
+        "wr": 54.5,
+        "pf": 1.86,
+        "net": 1347.7,
+        "ann_pips": 194.1,
+        "max_dd": 454.5,
+        "t": 2.05,
+        "ex3": 791.5,
+        "ann_return_pct": 2.16,
+        "total_return_pct": 14.99,
+        "max_dd_pct": 5.05,
+        "calmar": 0.43,
+        "avg_lot": 0.085,
+        "max_lot_used": 0.13
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 33,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 11,
+        "trades_per_yr": 5.7,
+        "wr": 54.5,
+        "pf": 0.92,
+        "net": -26.1,
+        "ann_pips": -13.6,
+        "max_dd": 171.2,
+        "t": -0.1,
+        "ex3": -329.1,
+        "ann_return_pct": -0.15,
+        "total_return_pct": -0.29,
+        "max_dd_pct": 1.9,
+        "calmar": 0.0,
+        "avg_lot": 0.077,
+        "max_lot_used": 0.1
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 11,
+        "trades_per_yr": 5.7,
+        "wr": 45.5,
+        "pf": 0.91,
+        "net": -32.3,
+        "ann_pips": -16.8,
+        "max_dd": 173.3,
+        "t": -0.12,
+        "ex3": -333.3,
+        "ann_return_pct": -0.19,
+        "total_return_pct": -0.36,
+        "max_dd_pct": 1.93,
+        "calmar": 0.0,
+        "avg_lot": 0.077,
+        "max_lot_used": 0.1
+      },
+      "holdout_15_19_ts": [
+        1470909600658,
+        1476784800208,
+        1478599200347,
+        1478858400035,
+        1484042400293,
+        1500890400120,
+        1508796000130,
+        1515751200062,
+        1527588000256,
+        1527760800705,
+        1529056800041
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 7,
+        "trades_per_yr": 3.6,
+        "wr": 71.4,
+        "pf": 2.2,
+        "net": 206.1,
+        "ann_pips": 107.2,
+        "max_dd": 172.4,
+        "t": 0.82,
+        "ex3": -124.2,
+        "ann_return_pct": 1.19,
+        "total_return_pct": 2.29,
+        "max_dd_pct": 1.92,
+        "calmar": 0.62,
+        "avg_lot": 0.117,
+        "max_lot_used": 0.15
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 7,
+        "trades_per_yr": 3.6,
+        "wr": 71.4,
+        "pf": 2.11,
+        "net": 192.0,
+        "ann_pips": 99.8,
+        "max_dd": 173.2,
+        "t": 0.77,
+        "ex3": -127.9,
+        "ann_return_pct": 1.11,
+        "total_return_pct": 2.14,
+        "max_dd_pct": 1.93,
+        "calmar": 0.58,
+        "avg_lot": 0.117,
+        "max_lot_used": 0.15
+      },
+      "holdout_21_26_ts": [
+        1675418400057,
+        1696932000083,
+        1702029600146,
+        1715335200141,
+        1715853600191,
+        1717495200193,
+        1718359200091
+      ],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": 0.52,
+        "worst_dd_pct": 1.92,
+        "worst_calmar": 0.27,
+        "min_trades_per_yr": 3.6,
+        "avg_trades_per_yr": 4.7,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.52%<5.00%",
+          "min_era_ann=-0.15%<3.00%",
+          "min_calmar=0.00<0.80",
+          "min_pf=0.92<1.12",
+          "min_tr=7<30",
+          "stress_13x_neg"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": 0.52,
+        "min_era_ann_return_pct": -0.15,
+        "worst_dd_pct": 1.92,
+        "worst_calmar": 0.27,
+        "min_pf": 0.92,
+        "min_trades": 7,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.52%<5.00%",
+          "min_era_ann=-0.15%<3.00%",
+          "worst_calmar=0.27<0.80",
+          "min_pf=0.92<1.15",
+          "min_tr=7<15",
+          "stress_both_pos=False"
+        ]
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_02_M1440_0066",
+      "symbol": "GBPNZD",
+      "family": "DWS_02",
+      "family_name": "WEEKLY_VALUE_AREA_SWEEP_FADE",
+      "tf": 1440,
+      "params": {
+        "w1_win": 6,
+        "sweep_k": 0.25,
+        "use_chop": true,
+        "dir_mode": "long_only",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.6,
+        "tp_m": 3.4,
+        "max_hold": 9,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 2.23,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.06,
+        "worst_dd_pct": 0.5,
+        "worst_calmar": 2.12,
+        "min_trades_per_yr": 1.6,
+        "avg_trades_per_yr": 1.9,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.06%<4.00%",
+          "min_era_ann=0.82%<2.50%",
+          "min_tpy=1.6<9.5",
+          "subs=3/4(min=0.00)",
+          "dir(L:13t/15.65,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 7,
+        "trades_per_yr": 2.3,
+        "wr": 85.7,
+        "pf": 9.39,
+        "net": 378.1,
+        "ann_pips": 122.1,
+        "max_dd": 45.1,
+        "t": 2.05,
+        "ex3": 61.7,
+        "ann_return_pct": 1.36,
+        "total_return_pct": 4.21,
+        "max_dd_pct": 0.5,
+        "calmar": 2.72,
+        "avg_lot": 0.073,
+        "max_lot_used": 0.09
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 6,
+        "trades_per_yr": 1.6,
+        "wr": 100.0,
+        "pf": 99.0,
+        "net": 282.6,
+        "ann_pips": 73.5,
+        "max_dd": 0.0,
+        "t": 4.62,
+        "ex3": 88.7,
+        "ann_return_pct": 0.82,
+        "total_return_pct": 3.14,
+        "max_dd_pct": 0.0,
+        "calmar": 4.1,
+        "avg_lot": 0.078,
+        "max_lot_used": 0.09
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 13,
+        "trades_per_yr": 1.9,
+        "wr": 92.3,
+        "pf": 15.65,
+        "net": 660.7,
+        "ann_pips": 95.2,
+        "max_dd": 45.1,
+        "t": 3.53,
+        "ex3": 331.4,
+        "ann_return_pct": 1.06,
+        "total_return_pct": 7.35,
+        "max_dd_pct": 0.5,
+        "calmar": 2.12,
+        "avg_lot": 0.075,
+        "max_lot_used": 0.09
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 8,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 0,
+        "trades_per_yr": 0.0,
+        "wr": 0.0,
+        "pf": 0.0,
+        "net": 0.0,
+        "ann_pips": 0.0,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 0.0,
+        "ann_return_pct": 0.0,
+        "total_return_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "calmar": 0.0,
+        "avg_lot": 0.0,
+        "max_lot_used": 0.0
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 0,
+        "trades_per_yr": 0.0,
+        "wr": 0.0,
+        "pf": 0.0,
+        "net": 0.0,
+        "ann_pips": 0.0,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 0.0,
+        "ann_return_pct": 0.0,
+        "total_return_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "calmar": 0.0,
+        "avg_lot": 0.0,
+        "max_lot_used": 0.0
+      },
+      "holdout_15_19_ts": [],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 0,
+        "trades_per_yr": 0.0,
+        "wr": 0.0,
+        "pf": 0.0,
+        "net": 0.0,
+        "ann_pips": 0.0,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 0.0,
+        "ann_return_pct": 0.0,
+        "total_return_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "calmar": 0.0,
+        "avg_lot": 0.0,
+        "max_lot_used": 0.0
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 0,
+        "trades_per_yr": 0.0,
+        "wr": 0.0,
+        "pf": 0.0,
+        "net": 0.0,
+        "ann_pips": 0.0,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 0.0,
+        "ann_return_pct": 0.0,
+        "total_return_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "calmar": 0.0,
+        "avg_lot": 0.0,
+        "max_lot_used": 0.0
+      },
+      "holdout_21_26_ts": [],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": 0.0,
+        "worst_dd_pct": 0.0,
+        "worst_calmar": 0.0,
+        "min_trades_per_yr": 0.0,
+        "avg_trades_per_yr": 0.0,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.00%<5.00%",
+          "min_era_ann=0.00%<3.00%",
+          "min_calmar=0.00<0.80",
+          "min_pf=0.00<1.12",
+          "min_tr=0<30",
+          "stress_13x_neg"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": 0.0,
+        "min_era_ann_return_pct": 0.0,
+        "worst_dd_pct": 0.0,
+        "worst_calmar": 0.0,
+        "min_pf": 0.0,
+        "min_trades": 0,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.00%<5.00%",
+          "min_era_ann=0.00%<3.00%",
+          "worst_calmar=0.00<0.80",
+          "min_pf=0.00<1.15",
+          "min_tr=0<15",
+          "stress_both_pos=False"
+        ]
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_02_M720_0064",
+      "symbol": "GBPNZD",
+      "family": "DWS_02",
+      "family_name": "WEEKLY_VALUE_AREA_SWEEP_FADE",
+      "tf": 720,
+      "params": {
+        "w1_win": 6,
+        "sweep_k": 0.25,
+        "use_chop": true,
+        "dir_mode": "both",
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.7,
+        "tp_m": 3.8,
+        "max_hold": 24,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.42,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.4,
+        "worst_dd_pct": 3.89,
+        "worst_calmar": 0.36,
+        "min_trades_per_yr": 5.2,
+        "avg_trades_per_yr": 5.6,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.40%<4.00%",
+          "min_era_ann=1.28%<2.50%",
+          "min_cal=0.33<0.70",
+          "min_tpy=5.2<9.5",
+          "subs=3/4(min=0.00)",
+          "t=1.35(15:0.87,21:1.01)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 16,
+        "trades_per_yr": 5.2,
+        "wr": 56.2,
+        "pf": 1.68,
+        "net": 357.1,
+        "ann_pips": 115.3,
+        "max_dd": 349.8,
+        "t": 0.87,
+        "ex3": -195.3,
+        "ann_return_pct": 1.28,
+        "total_return_pct": 3.97,
+        "max_dd_pct": 3.89,
+        "calmar": 0.33,
+        "avg_lot": 0.094,
+        "max_lot_used": 0.13
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 23,
+        "trades_per_yr": 6.0,
+        "wr": 52.2,
+        "pf": 1.72,
+        "net": 516.9,
+        "ann_pips": 134.4,
+        "max_dd": 282.9,
+        "t": 1.01,
+        "ex3": -67.3,
+        "ann_return_pct": 1.49,
+        "total_return_pct": 5.75,
+        "max_dd_pct": 3.15,
+        "calmar": 0.47,
+        "avg_lot": 0.102,
+        "max_lot_used": 0.13
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 39,
+        "trades_per_yr": 5.6,
+        "wr": 53.8,
+        "pf": 1.71,
+        "net": 874.0,
+        "ann_pips": 125.9,
+        "max_dd": 349.8,
+        "t": 1.35,
+        "ex3": 289.8,
+        "ann_return_pct": 1.4,
+        "total_return_pct": 9.72,
+        "max_dd_pct": 3.89,
+        "calmar": 0.36,
+        "avg_lot": 0.099,
+        "max_lot_used": 0.13
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 9,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 17,
+        "trades_per_yr": 8.8,
+        "wr": 47.1,
+        "pf": 1.07,
+        "net": 50.9,
+        "ann_pips": 26.5,
+        "max_dd": 581.2,
+        "t": 0.13,
+        "ex3": -410.1,
+        "ann_return_pct": 0.29,
+        "total_return_pct": 0.57,
+        "max_dd_pct": 6.46,
+        "calmar": 0.04,
+        "avg_lot": 0.083,
+        "max_lot_used": 0.11
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 17,
+        "trades_per_yr": 8.8,
+        "wr": 47.1,
+        "pf": 1.06,
+        "net": 43.3,
+        "ann_pips": 22.5,
+        "max_dd": 584.4,
+        "t": 0.11,
+        "ex3": -416.0,
+        "ann_return_pct": 0.25,
+        "total_return_pct": 0.48,
+        "max_dd_pct": 6.5,
+        "calmar": 0.04,
+        "avg_lot": 0.083,
+        "max_lot_used": 0.11
+      },
+      "holdout_15_19_ts": [
+        1473328800137,
+        1477303200040,
+        1488794400038,
+        1489658400190,
+        1490781600115,
+        1491256800100,
+        1492077600157,
+        1498600800286,
+        1500372000292,
+        1505124000209,
+        1506506400084,
+        1509660000052,
+        1512986400558,
+        1516096800014,
+        1518170400330,
+        1524823200098,
+        1526378400144
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 22,
+        "trades_per_yr": 11.4,
+        "wr": 40.9,
+        "pf": 0.81,
+        "net": -182.8,
+        "ann_pips": -95.1,
+        "max_dd": 607.8,
+        "t": -0.42,
+        "ex3": -644.1,
+        "ann_return_pct": -1.06,
+        "total_return_pct": -2.03,
+        "max_dd_pct": 6.76,
+        "calmar": 0.0,
+        "avg_lot": 0.107,
+        "max_lot_used": 0.15
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 21,
+        "trades_per_yr": 10.9,
+        "wr": 42.9,
+        "pf": 0.88,
+        "net": -106.4,
+        "ann_pips": -55.3,
+        "max_dd": 527.1,
+        "t": -0.25,
+        "ex3": -567.0,
+        "ann_return_pct": -0.62,
+        "total_return_pct": -1.18,
+        "max_dd_pct": 5.86,
+        "calmar": 0.0,
+        "avg_lot": 0.107,
+        "max_lot_used": 0.15
+      },
+      "holdout_21_26_ts": [
+        1671012000029,
+        1679565600705,
+        1682935200113,
+        1687341600177,
+        1687773600007,
+        1691056800242,
+        1692784800152,
+        1695031200094,
+        1696327200125,
+        1696932000083,
+        1698832800132,
+        1701770400048,
+        1702288800015,
+        1705399200195,
+        1708682402123,
+        1713348000163,
+        1714644000403,
+        1716199200434,
+        1717495200193,
+        1718359200091,
+        1720087201660,
+        1729591200108
+      ],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": -0.38,
+        "worst_dd_pct": 6.76,
+        "worst_calmar": 0.0,
+        "min_trades_per_yr": 8.8,
+        "avg_trades_per_yr": 10.1,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=-0.38%<5.00%",
+          "min_era_ann=-1.06%<3.00%",
+          "min_calmar=0.00<0.80",
+          "min_pf=0.81<1.12",
+          "min_tr=17<30",
+          "stress_13x_neg"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": -0.38,
+        "min_era_ann_return_pct": -1.06,
+        "worst_dd_pct": 6.76,
+        "worst_calmar": 0.0,
+        "min_pf": 0.81,
+        "min_trades": 17,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=-0.38%<5.00%",
+          "min_era_ann=-1.06%<3.00%",
+          "worst_calmar=0.00<0.80",
+          "min_pf=0.81<1.15",
+          "stress_both_pos=False"
+        ]
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_03_M720_0128",
+      "symbol": "GBPNZD",
+      "family": "DWS_03",
+      "family_name": "CONNORS_RSI_MULTIDAY_PULLBACK",
+      "tf": 720,
+      "params": {
+        "mode": "stoch_rsi",
+        "rsi_p": 2,
+        "ema_tr": 40,
+        "r_th": 18.0,
+        "dir_mode": "both",
+        "exit_mode": "tp_time",
+        "sl_m": 1.6,
+        "tp_m": 2.8,
+        "max_hold": 12,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.16,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.89,
+        "worst_dd_pct": 4.12,
+        "worst_calmar": 0.22,
+        "min_trades_per_yr": 7.8,
+        "avg_trades_per_yr": 8.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.89%<4.00%",
+          "min_era_ann=0.81%<2.50%",
+          "min_cal=0.20<0.70",
+          "min_tpy=7.8<9.5",
+          "t=0.74(15:0.40,21:0.66)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 30,
+        "trades_per_yr": 9.7,
+        "wr": 46.7,
+        "pf": 1.18,
+        "net": 226.7,
+        "ann_pips": 73.2,
+        "max_dd": 370.6,
+        "t": 0.4,
+        "ex3": -240.8,
+        "ann_return_pct": 0.81,
+        "total_return_pct": 2.52,
+        "max_dd_pct": 4.12,
+        "calmar": 0.2,
+        "avg_lot": 0.096,
+        "max_lot_used": 0.13
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 30,
+        "trades_per_yr": 7.8,
+        "wr": 53.3,
+        "pf": 1.32,
+        "net": 327.6,
+        "ann_pips": 85.2,
+        "max_dd": 257.3,
+        "t": 0.66,
+        "ex3": -125.7,
+        "ann_return_pct": 0.95,
+        "total_return_pct": 3.64,
+        "max_dd_pct": 2.86,
+        "calmar": 0.33,
+        "avg_lot": 0.109,
+        "max_lot_used": 0.14
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 60,
+        "trades_per_yr": 8.6,
+        "wr": 50.0,
+        "pf": 1.24,
+        "net": 554.3,
+        "ann_pips": 79.8,
+        "max_dd": 370.6,
+        "t": 0.74,
+        "ex3": 86.8,
+        "ann_return_pct": 0.89,
+        "total_return_pct": 6.16,
+        "max_dd_pct": 4.12,
+        "calmar": 0.22,
+        "avg_lot": 0.102,
+        "max_lot_used": 0.14
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 41,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 28,
+        "trades_per_yr": 14.6,
+        "wr": 42.9,
+        "pf": 1.05,
+        "net": 57.0,
+        "ann_pips": 29.6,
+        "max_dd": 702.0,
+        "t": 0.12,
+        "ex3": -427.0,
+        "ann_return_pct": 0.33,
+        "total_return_pct": 0.63,
+        "max_dd_pct": 7.81,
+        "calmar": 0.04,
+        "avg_lot": 0.087,
+        "max_lot_used": 0.11
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 28,
+        "trades_per_yr": 14.6,
+        "wr": 42.9,
+        "pf": 1.04,
+        "net": 44.2,
+        "ann_pips": 23.0,
+        "max_dd": 707.0,
+        "t": 0.09,
+        "ex3": -436.2,
+        "ann_return_pct": 0.26,
+        "total_return_pct": 0.49,
+        "max_dd_pct": 7.86,
+        "calmar": 0.03,
+        "avg_lot": 0.087,
+        "max_lot_used": 0.11
+      },
+      "holdout_15_19_ts": [
+        1470304800164,
+        1472119200320,
+        1475748000614,
+        1476352800307,
+        1477389600532,
+        1480413600011,
+        1484820000359,
+        1487844000071,
+        1489399200293,
+        1490868000027,
+        1496311200285,
+        1497607200156,
+        1499162400254,
+        1501063200064,
+        1502100000146,
+        1502834400220,
+        1505988000269,
+        1509357600223,
+        1509962400030,
+        1511344800622,
+        1516010400498,
+        1516788000127,
+        1517220000081,
+        1519207200195,
+        1521108000063,
+        1524218400924,
+        1525860000297,
+        1528106400341
+      ],
+      "holdout_15_19_tr": [
+        [
+          1470817810447,
+          1.5839
+        ],
+        [
+          1472731854573,
+          -0.9662
+        ],
+        [
+          1475795232815,
+          1.5754
+        ],
+        [
+          1477044000193,
+          0.5744
+        ],
+        [
+          1478080800244,
+          0.8619
+        ],
+        [
+          1480938878200,
+          1.5618
+        ],
+        [
+          1485336438565,
+          -0.9233
+        ],
+        [
+          1488535200057,
+          0.4112
+        ],
+        [
+          1490090400069,
+          0.3824
+        ],
+        [
+          1491559201343,
+          0.646
+        ],
+        [
+          1496955846270,
+          2.1296
+        ],
+        [
+          1498471200191,
+          0.6031
+        ],
+        [
+          1499853600285,
+          -0.0541
+        ],
+        [
+          1501592296967,
+          -0.9603
+        ],
+        [
+          1502791200072,
+          -0.1157
+        ],
+        [
+          1502906450122,
+          -0.9989
+        ],
+        [
+          1506679200231,
+          0.3027
+        ],
+        [
+          1509624159493,
+          -0.9413
+        ],
+        [
+          1510226934268,
+          -0.9786
+        ],
+        [
+          1511849440812,
+          -0.9182
+        ],
+        [
+          1516642711902,
+          -0.9529
+        ],
+        [
+          1516830456799,
+          1.6689
+        ],
+        [
+          1517911200134,
+          -0.6261
+        ],
+        [
+          1519391171471,
+          -0.9459
+        ],
+        [
+          1521171891811,
+          -0.9542
+        ],
+        [
+          1525082400191,
+          -0.2559
+        ],
+        [
+          1525901159044,
+          -0.9279
+        ],
+        [
+          1528797600412,
+          -0.148
+        ]
+      ],
+      "holdout_15_19_stress_tr": [
+        [
+          1470817821546,
+          1.5835
+        ],
+        [
+          1472731846118,
+          -0.9617
+        ],
+        [
+          1475795232815,
+          1.5697
+        ],
+        [
+          1477044000193,
+          0.5695
+        ],
+        [
+          1478080800244,
+          0.855
+        ],
+        [
+          1480938889642,
+          1.5594
+        ],
+        [
+          1485336423069,
+          -0.923
+        ],
+        [
+          1488535200057,
+          0.4033
+        ],
+        [
+          1490090400069,
+          0.3733
+        ],
+        [
+          1491559201343,
+          0.6373
+        ],
+        [
+          1496955846270,
+          2.0905
+        ],
+        [
+          1498471200191,
+          0.596
+        ],
+        [
+          1499853600285,
+          -0.0615
+        ],
+        [
+          1501592296615,
+          -0.957
+        ],
+        [
+          1502791200072,
+          -0.1233
+        ],
+        [
+          1502906449074,
+          -1.01
+        ],
+        [
+          1506679200231,
+          0.2984
+        ],
+        [
+          1509624157557,
+          -0.9398
+        ],
+        [
+          1510226933927,
+          -0.9803
+        ],
+        [
+          1511848689531,
+          -0.9183
+        ],
+        [
+          1516575544916,
+          -0.9603
+        ],
+        [
+          1516830461917,
+          1.6676
+        ],
+        [
+          1517911200134,
+          -0.6344
+        ],
+        [
+          1519391137142,
+          -0.9466
+        ],
+        [
+          1521171887761,
+          -0.9528
+        ],
+        [
+          1525082400191,
+          -0.2648
+        ],
+        [
+          1525901103835,
+          -0.9205
+        ],
+        [
+          1528797600412,
+          -0.1581
+        ]
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 25,
+        "trades_per_yr": 13.0,
+        "wr": 60.0,
+        "pf": 1.33,
+        "net": 254.7,
+        "ann_pips": 132.4,
+        "max_dd": 256.6,
+        "t": 0.59,
+        "ex3": -203.5,
+        "ann_return_pct": 1.47,
+        "total_return_pct": 2.83,
+        "max_dd_pct": 2.85,
+        "calmar": 0.52,
+        "avg_lot": 0.112,
+        "max_lot_used": 0.17
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 25,
+        "trades_per_yr": 13.0,
+        "wr": 60.0,
+        "pf": 1.31,
+        "net": 241.9,
+        "ann_pips": 125.8,
+        "max_dd": 256.0,
+        "t": 0.56,
+        "ex3": -215.2,
+        "ann_return_pct": 1.4,
+        "total_return_pct": 2.69,
+        "max_dd_pct": 2.85,
+        "calmar": 0.49,
+        "avg_lot": 0.112,
+        "max_lot_used": 0.17
+      },
+      "holdout_21_26_ts": [
+        1674813600026,
+        1678874400140,
+        1679652000039,
+        1681466400253,
+        1683108000148,
+        1686650400574,
+        1690884000214,
+        1692612000274,
+        1692871200072,
+        1698228000178,
+        1701856800069,
+        1704880800198,
+        1707386400204,
+        1711101600667,
+        1712052000102,
+        1715680800101,
+        1718013600168,
+        1720173600160,
+        1721296800081,
+        1723456800347,
+        1726221600202,
+        1727949600125,
+        1728640800380,
+        1730368800165,
+        1730455200281
+      ],
+      "holdout_21_26_tr": [
+        [
+          1675677600143,
+          -0.0541
+        ],
+        [
+          1679565600705,
+          0.3887
+        ],
+        [
+          1680516000193,
+          0.4618
+        ],
+        [
+          1681966222969,
+          1.714
+        ],
+        [
+          1683546188056,
+          -0.9197
+        ],
+        [
+          1687341600177,
+          0.6226
+        ],
+        [
+          1691575200124,
+          0.7574
+        ],
+        [
+          1692779400621,
+          -0.9942
+        ],
+        [
+          1693342776798,
+          -0.9375
+        ],
+        [
+          1698914444175,
+          -0.9218
+        ],
+        [
+          1702548000094,
+          0.7295
+        ],
+        [
+          1705474807696,
+          1.7219
+        ],
+        [
+          1707469340094,
+          -0.9742
+        ],
+        [
+          1711965600121,
+          0.9952
+        ],
+        [
+          1712204625044,
+          -0.9707
+        ],
+        [
+          1716372001005,
+          0.1532
+        ],
+        [
+          1718704800337,
+          0.0808
+        ],
+        [
+          1720598273429,
+          1.6586
+        ],
+        [
+          1721685720995,
+          1.6486
+        ],
+        [
+          1723600823970,
+          -0.9859
+        ],
+        [
+          1727085600207,
+          0.1755
+        ],
+        [
+          1728045001413,
+          -0.9297
+        ],
+        [
+          1729504800111,
+          0.2707
+        ],
+        [
+          1730394120611,
+          -0.9457
+        ],
+        [
+          1730494759452,
+          0.0872
+        ]
+      ],
+      "holdout_21_26_stress_tr": [
+        [
+          1675677600143,
+          -0.0622
+        ],
+        [
+          1679565600705,
+          0.3796
+        ],
+        [
+          1680516000193,
+          0.4533
+        ],
+        [
+          1681966238580,
+          1.7121
+        ],
+        [
+          1683545807438,
+          -0.9206
+        ],
+        [
+          1687341600177,
+          0.6139
+        ],
+        [
+          1691575200124,
+          0.7514
+        ],
+        [
+          1692779400468,
+          -0.9903
+        ],
+        [
+          1693338155579,
+          -0.9374
+        ],
+        [
+          1698914437750,
+          -0.9186
+        ],
+        [
+          1702548000094,
+          0.7206
+        ],
+        [
+          1705474808154,
+          1.712
+        ],
+        [
+          1707469340094,
+          -0.9832
+        ],
+        [
+          1711965600121,
+          0.9847
+        ],
+        [
+          1712204624841,
+          -0.9739
+        ],
+        [
+          1716372001005,
+          0.1417
+        ],
+        [
+          1718704800337,
+          0.0679
+        ],
+        [
+          1720598587114,
+          1.6591
+        ],
+        [
+          1721685725813,
+          1.6424
+        ],
+        [
+          1723600803451,
+          -0.9928
+        ],
+        [
+          1727085600207,
+          0.1639
+        ],
+        [
+          1728044995236,
+          -0.9169
+        ],
+        [
+          1729504800111,
+          0.2613
+        ],
+        [
+          1730394109147,
+          -0.9454
+        ],
+        [
+          1730494759452,
+          0.0678
+        ]
+      ],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": 0.9,
+        "worst_dd_pct": 7.81,
+        "worst_calmar": 0.12,
+        "min_trades_per_yr": 13.0,
+        "avg_trades_per_yr": 13.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.90%<5.00%",
+          "min_era_ann=0.33%<3.00%",
+          "min_calmar=0.04<0.80",
+          "min_pf=1.05<1.12",
+          "min_tr=25<30"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": 0.9,
+        "min_era_ann_return_pct": 0.33,
+        "worst_dd_pct": 7.81,
+        "worst_calmar": 0.12,
+        "min_pf": 1.05,
+        "min_trades": 25,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.90%<5.00%",
+          "min_era_ann=0.33%<3.00%",
+          "worst_calmar=0.12<0.80",
+          "min_pf=1.05<1.15"
+        ]
+      },
+      "rendered_code": "#!/usr/bin/env python3\n\"\"\"Standalone Causal NY-Close Daily/Weekly Swing Strategy: GBPNZD_DWS_03_M720_0128 (GBPNZD)\"\"\"\nfrom __future__ import annotations\n\nfrom typing import Any, Dict, List, Optional, Tuple\nimport numpy as np\nfrom tick_engine.core.causal_bars import build_causal_time_bars\nfrom tick_engine.core.config import PIP_SIZES, PIP_VALUES_USD\nfrom ta_edge_sop.four_frontiers.daily_weekly_swing_fx_miner import (\n    build_dws_ctx_from_m15,\n    compute_dws_composite_signals,\n    compute_dws_signals,\n    precompute_dws_indicators,\n)\n\nFAMILY = 'DWS_03'\nPARAMS: Dict[str, Any] = {'mode': 'stoch_rsi', 'rsi_p': 2, 'ema_tr': 40, 'r_th': 18.0, 'dir_mode': 'both', 'exit_mode': 'tp_time', 'sl_m': 1.6, 'tp_m': 2.8, 'max_hold': 12, 'roll_flat': -1, 'sizing_mode': 'atr_norm', 'target_risk_usd': 95.0}\n\n\nclass DwsSwingStrategy:\n    name = 'GBPNZD_DWS_03_M720_0128'\n    tf_min = 720\n    max_spread = 6.0\n    sizing_mode = \"atr_norm\"\n    target_risk_usd = 95.0\n    min_lot = 0.01\n    max_lot = 0.5\n    rollover_flat = -1\n\n    def __init__(self, symbol: str = \"GBPNZD\", asset: Optional[str] = None, pip_size: Optional[float] = None, **kwargs):\n        self.symbol = (asset or symbol or \"GBPNZD\").upper()\n        self.pip_size = float(pip_size if pip_size is not None else PIP_SIZES.get(self.symbol, 0.0001))\n\n    def compute_lots(self, sl_pips: float) -> float:\n        pv = float(PIP_VALUES_USD.get(self.symbol, 10.0))\n        return float(np.round(np.clip(self.target_risk_usd / (max(float(sl_pips), 25.0) * pv), self.min_lot, self.max_lot), 2))\n\n    def generate_signals(self, ticks: np.ndarray) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:\n        n_ticks = len(ticks)\n        sigs = np.zeros(n_ticks, dtype=np.int8)\n        sl_arr = np.zeros(n_ticks, dtype=np.float64)\n        tp_arr = np.zeros(n_ticks, dtype=np.float64)\n        if n_ticks == 0:\n            return sigs, sl_arr, tp_arr\n        ps = self.pip_size\n        last_tick_ts = int(ticks[\"timestamp\"][-1])\n        m15_bars = build_causal_time_bars(ticks, timeframe_min=15, pip_size=ps)\n        if m15_bars.empty:\n            return sigs, sl_arr, tp_arr\n        ctx = build_dws_ctx_from_m15(m15_bars, self.symbol, self.tf_min, ps, last_tick_ts=last_tick_ts)\n        if ctx is None or int(ctx[\"n\"]) < 12:\n            return sigs, sl_arr, tp_arr\n        bms = ctx[\"cm\"]\n        ind = precompute_dws_indicators(ctx)\n        bar_sigs, bar_sl, bar_tp, _ = compute_dws_signals(\n            FAMILY, ind, PARAMS, self.max_spread, allow_last_entry=True\n        )\n        tick_ts = ticks[\"timestamp\"]\n        t_bid = ticks[\"bid\"]\n        t_ask = ticks[\"ask\"]\n        for bi in np.where(bar_sigs != 0)[0]:\n            ti = int(np.searchsorted(tick_ts, bms[bi], side=\"left\"))\n            if 0 <= ti < n_ticks:\n                bs = bar_sigs[bi]\n                if bs == 2 or ((t_ask[ti] - t_bid[ti]) / ps <= self.max_spread):\n                    sigs[ti] = bs\n                    sl_arr[ti] = bar_sl[bi]\n                    tp_arr[ti] = bar_tp[bi]\n        return sigs, sl_arr, tp_arr\n\n\nStrategy = DwsSwingStrategy\n"
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_05_M1440_0067",
+      "symbol": "GBPNZD",
+      "family": "DWS_05",
+      "family_name": "ADAPTIVE_CHOP_KELTNER_SWING",
+      "tf": 1440,
+      "params": {
+        "kc_key": "18",
+        "regime": "dual",
+        "er_th": 0.34,
+        "dir_mode": "long_only",
+        "exit_mode": "chandelier_22",
+        "sl_m": 1.7,
+        "tp_m": 4.2,
+        "max_hold": 12,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 2,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.11,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.44,
+        "worst_dd_pct": 1.81,
+        "worst_calmar": 0.24,
+        "min_trades_per_yr": 1.6,
+        "avg_trades_per_yr": 1.9,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.44%<4.00%",
+          "min_era_ann=0.43%<2.50%",
+          "min_cal=0.25<0.70",
+          "min_tpy=1.6<9.5",
+          "subs=2/4(min=0.00)",
+          "ex3<=0",
+          "t=0.88(15:0.49,21:0.74)",
+          "dir(L:13t/1.85,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 7,
+        "trades_per_yr": 2.3,
+        "wr": 42.9,
+        "pf": 1.57,
+        "net": 125.4,
+        "ann_pips": 40.5,
+        "max_dd": 163.1,
+        "t": 0.49,
+        "ex3": -221.0,
+        "ann_return_pct": 0.45,
+        "total_return_pct": 1.39,
+        "max_dd_pct": 1.81,
+        "calmar": 0.25,
+        "avg_lot": 0.064,
+        "max_lot_used": 0.08
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 6,
+        "trades_per_yr": 1.6,
+        "wr": 66.7,
+        "pf": 2.48,
+        "net": 150.4,
+        "ann_pips": 39.1,
+        "max_dd": 101.6,
+        "t": 0.74,
+        "ex3": -95.6,
+        "ann_return_pct": 0.43,
+        "total_return_pct": 1.67,
+        "max_dd_pct": 1.13,
+        "calmar": 0.38,
+        "avg_lot": 0.072,
+        "max_lot_used": 0.08
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 13,
+        "trades_per_yr": 1.9,
+        "wr": 53.8,
+        "pf": 1.85,
+        "net": 275.8,
+        "ann_pips": 39.7,
+        "max_dd": 163.1,
+        "t": 0.88,
+        "ex3": -149.1,
+        "ann_return_pct": 0.44,
+        "total_return_pct": 3.07,
+        "max_dd_pct": 1.81,
+        "calmar": 0.24,
+        "avg_lot": 0.068,
+        "max_lot_used": 0.08
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 16,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 1,
+        "trades_per_yr": 0.5,
+        "wr": 100.0,
+        "pf": 99.0,
+        "net": 27.4,
+        "ann_pips": 14.2,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 27.4,
+        "ann_return_pct": 0.16,
+        "total_return_pct": 0.3,
+        "max_dd_pct": 0.0,
+        "calmar": 0.8,
+        "avg_lot": 0.05,
+        "max_lot_used": 0.05
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 1,
+        "trades_per_yr": 0.5,
+        "wr": 100.0,
+        "pf": 99.0,
+        "net": 26.5,
+        "ann_pips": 13.8,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 26.5,
+        "ann_return_pct": 0.15,
+        "total_return_pct": 0.29,
+        "max_dd_pct": 0.0,
+        "calmar": 0.75,
+        "avg_lot": 0.05,
+        "max_lot_used": 0.05
+      },
+      "holdout_15_19_ts": [
+        1498600800286
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 0,
+        "trades_per_yr": 0.0,
+        "wr": 0.0,
+        "pf": 0.0,
+        "net": 0.0,
+        "ann_pips": 0.0,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 0.0,
+        "ann_return_pct": 0.0,
+        "total_return_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "calmar": 0.0,
+        "avg_lot": 0.0,
+        "max_lot_used": 0.0
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 0,
+        "trades_per_yr": 0.0,
+        "wr": 0.0,
+        "pf": 0.0,
+        "net": 0.0,
+        "ann_pips": 0.0,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 0.0,
+        "ann_return_pct": 0.0,
+        "total_return_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "calmar": 0.0,
+        "avg_lot": 0.0,
+        "max_lot_used": 0.0
+      },
+      "holdout_21_26_ts": [],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": 0.08,
+        "worst_dd_pct": 0.0,
+        "worst_calmar": 0.4,
+        "min_trades_per_yr": 0.0,
+        "avg_trades_per_yr": 0.2,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.08%<5.00%",
+          "min_era_ann=0.00%<3.00%",
+          "min_calmar=0.00<0.80",
+          "min_pf=0.00<1.12",
+          "min_tr=0<30",
+          "stress_13x_neg"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": 0.08,
+        "min_era_ann_return_pct": 0.0,
+        "worst_dd_pct": 0.0,
+        "worst_calmar": 0.4,
+        "min_pf": 0.0,
+        "min_trades": 0,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.08%<5.00%",
+          "min_era_ann=0.00%<3.00%",
+          "worst_calmar=0.40<0.80",
+          "min_pf=0.00<1.15",
+          "min_tr=0<15",
+          "stress_both_pos=False"
+        ]
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_04_M720_0006",
+      "symbol": "GBPNZD",
+      "family": "DWS_04",
+      "family_name": "WEEKLY_ATR_STRETCH_REVERSAL",
+      "tf": 720,
+      "params": {
+        "w1_ema": 5,
+        "st_th": 0.65,
+        "conf_mode": "ha_flip",
+        "dir_mode": "short_only",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.7,
+        "tp_m": 3.6,
+        "max_hold": 20,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.04,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.75,
+        "worst_dd_pct": 2.89,
+        "worst_calmar": 0.26,
+        "min_trades_per_yr": 3.6,
+        "avg_trades_per_yr": 3.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.75%<4.00%",
+          "min_era_ann=0.36%<2.50%",
+          "min_cal=0.12<0.70",
+          "min_tpy=3.6<9.5",
+          "subs=3/4(min=0.00)",
+          "t=0.98(15:0.96,21:0.38)",
+          "dir(L:0t/0.00,S:26t/1.50)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 12,
+        "trades_per_yr": 3.9,
+        "wr": 58.3,
+        "pf": 1.81,
+        "net": 341.9,
+        "ann_pips": 110.4,
+        "max_dd": 172.3,
+        "t": 0.96,
+        "ex3": -63.4,
+        "ann_return_pct": 1.23,
+        "total_return_pct": 3.8,
+        "max_dd_pct": 1.92,
+        "calmar": 0.64,
+        "avg_lot": 0.083,
+        "max_lot_used": 0.11
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 14,
+        "trades_per_yr": 3.6,
+        "wr": 57.1,
+        "pf": 1.25,
+        "net": 125.1,
+        "ann_pips": 32.5,
+        "max_dd": 259.9,
+        "t": 0.38,
+        "ex3": -217.1,
+        "ann_return_pct": 0.36,
+        "total_return_pct": 1.39,
+        "max_dd_pct": 2.89,
+        "calmar": 0.12,
+        "avg_lot": 0.099,
+        "max_lot_used": 0.12
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 26,
+        "trades_per_yr": 3.7,
+        "wr": 57.7,
+        "pf": 1.5,
+        "net": 467.0,
+        "ann_pips": 67.3,
+        "max_dd": 259.9,
+        "t": 0.98,
+        "ex3": 61.7,
+        "ann_return_pct": 0.75,
+        "total_return_pct": 5.19,
+        "max_dd_pct": 2.89,
+        "calmar": 0.26,
+        "avg_lot": 0.092,
+        "max_lot_used": 0.12
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 16,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 14,
+        "trades_per_yr": 7.3,
+        "wr": 57.1,
+        "pf": 1.2,
+        "net": 103.7,
+        "ann_pips": 53.9,
+        "max_dd": 237.4,
+        "t": 0.3,
+        "ex3": -266.3,
+        "ann_return_pct": 0.6,
+        "total_return_pct": 1.15,
+        "max_dd_pct": 2.64,
+        "calmar": 0.23,
+        "avg_lot": 0.087,
+        "max_lot_used": 0.11
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 14,
+        "trades_per_yr": 7.3,
+        "wr": 57.1,
+        "pf": 1.19,
+        "net": 97.5,
+        "ann_pips": 50.7,
+        "max_dd": 239.7,
+        "t": 0.29,
+        "ex3": -270.1,
+        "ann_return_pct": 0.56,
+        "total_return_pct": 1.08,
+        "max_dd_pct": 2.67,
+        "calmar": 0.21,
+        "avg_lot": 0.087,
+        "max_lot_used": 0.11
+      },
+      "holdout_15_19_ts": [
+        1480068000369,
+        1491256800100,
+        1492077600157,
+        1495447200050,
+        1504864800057,
+        1505815200146,
+        1507802400153,
+        1509098400278,
+        1509530400022,
+        1521799200008,
+        1524045600282,
+        1524823200098,
+        1526032800009,
+        1526637600092
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 10,
+        "trades_per_yr": 5.2,
+        "wr": 40.0,
+        "pf": 0.78,
+        "net": -94.4,
+        "ann_pips": -49.1,
+        "max_dd": 173.1,
+        "t": -0.33,
+        "ex3": -430.4,
+        "ann_return_pct": -0.55,
+        "total_return_pct": -1.05,
+        "max_dd_pct": 1.92,
+        "calmar": 0.0,
+        "avg_lot": 0.103,
+        "max_lot_used": 0.15
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 10,
+        "trades_per_yr": 5.2,
+        "wr": 30.0,
+        "pf": 0.75,
+        "net": -107.3,
+        "ann_pips": -55.8,
+        "max_dd": 173.3,
+        "t": -0.38,
+        "ex3": -434.4,
+        "ann_return_pct": -0.62,
+        "total_return_pct": -1.19,
+        "max_dd_pct": 1.93,
+        "calmar": 0.0,
+        "avg_lot": 0.103,
+        "max_lot_used": 0.15
+      },
+      "holdout_21_26_ts": [
+        1679565600705,
+        1682416800078,
+        1682935200113,
+        1685700001159,
+        1692698400010,
+        1700042400242,
+        1711015200192,
+        1714644000403,
+        1720087201660,
+        1729591200108
+      ],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": 0.03,
+        "worst_dd_pct": 2.64,
+        "worst_calmar": 0.01,
+        "min_trades_per_yr": 5.2,
+        "avg_trades_per_yr": 6.2,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.03%<5.00%",
+          "min_era_ann=-0.55%<3.00%",
+          "min_calmar=0.00<0.80",
+          "min_pf=0.78<1.12",
+          "min_tr=10<30",
+          "stress_13x_neg"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": 0.03,
+        "min_era_ann_return_pct": -0.55,
+        "worst_dd_pct": 2.64,
+        "worst_calmar": 0.01,
+        "min_pf": 0.78,
+        "min_trades": 10,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.03%<5.00%",
+          "min_era_ann=-0.55%<3.00%",
+          "worst_calmar=0.01<0.80",
+          "min_pf=0.78<1.15",
+          "min_tr=10<15",
+          "stress_both_pos=False"
+        ]
+      }
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_05_M720_0036",
+      "symbol": "GBPNZD",
+      "family": "DWS_05",
+      "family_name": "ADAPTIVE_CHOP_KELTNER_SWING",
+      "tf": 720,
+      "params": {
+        "kc_key": "13",
+        "regime": "tr_only",
+        "er_th": 0.26,
+        "dir_mode": "both",
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.6,
+        "tp_m": 3.6,
+        "max_hold": 20,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 2,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.04,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.36,
+        "worst_dd_pct": 2.3,
+        "worst_calmar": 0.16,
+        "min_trades_per_yr": 2.6,
+        "avg_trades_per_yr": 2.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.36%<4.00%",
+          "min_era_ann=0.27%<2.50%",
+          "min_cal=0.15<0.70",
+          "min_tpy=2.6<9.5",
+          "subs=2/4(min=0.00)",
+          "ex3<=0",
+          "t=0.56(15:0.48,21:0.30)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 9,
+        "trades_per_yr": 2.9,
+        "wr": 55.6,
+        "pf": 1.55,
+        "net": 130.2,
+        "ann_pips": 42.1,
+        "max_dd": 206.9,
+        "t": 0.48,
+        "ex3": -205.7,
+        "ann_return_pct": 0.47,
+        "total_return_pct": 1.45,
+        "max_dd_pct": 2.3,
+        "calmar": 0.2,
+        "avg_lot": 0.091,
+        "max_lot_used": 0.11
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 10,
+        "trades_per_yr": 2.6,
+        "wr": 50.0,
+        "pf": 1.26,
+        "net": 91.8,
+        "ann_pips": 23.9,
+        "max_dd": 166.1,
+        "t": 0.3,
+        "ex3": -274.2,
+        "ann_return_pct": 0.27,
+        "total_return_pct": 1.02,
+        "max_dd_pct": 1.85,
+        "calmar": 0.15,
+        "avg_lot": 0.107,
+        "max_lot_used": 0.12
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 19,
+        "trades_per_yr": 2.7,
+        "wr": 52.6,
+        "pf": 1.38,
+        "net": 222.0,
+        "ann_pips": 32.0,
+        "max_dd": 206.9,
+        "t": 0.56,
+        "ex3": -254.1,
+        "ann_return_pct": 0.36,
+        "total_return_pct": 2.47,
+        "max_dd_pct": 2.3,
+        "calmar": 0.16,
+        "avg_lot": 0.099,
+        "max_lot_used": 0.12
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 15,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 3,
+        "trades_per_yr": 1.6,
+        "wr": 33.3,
+        "pf": 1.8,
+        "net": 85.3,
+        "ann_pips": 44.4,
+        "max_dd": 106.8,
+        "t": 0.34,
+        "ex3": 85.3,
+        "ann_return_pct": 0.49,
+        "total_return_pct": 0.95,
+        "max_dd_pct": 1.19,
+        "calmar": 0.41,
+        "avg_lot": 0.087,
+        "max_lot_used": 0.1
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 3,
+        "trades_per_yr": 1.6,
+        "wr": 33.3,
+        "pf": 1.79,
+        "net": 84.4,
+        "ann_pips": 43.9,
+        "max_dd": 107.3,
+        "t": 0.34,
+        "ex3": 84.4,
+        "ann_return_pct": 0.49,
+        "total_return_pct": 0.94,
+        "max_dd_pct": 1.19,
+        "calmar": 0.41,
+        "avg_lot": 0.087,
+        "max_lot_used": 0.1
+      },
+      "holdout_15_19_ts": [
+        1496311200285,
+        1501668000012,
+        1509357600223
+      ],
+      "holdout_15_19_tr": [
+        [
+          1496955846671,
+          2.1358
+        ],
+        [
+          1501771733907,
+          -0.9486
+        ],
+        [
+          1509616800043,
+          -0.2385
+        ]
+      ],
+      "holdout_15_19_stress_tr": [
+        [
+          1496968228477,
+          2.1316
+        ],
+        [
+          1501771141723,
+          -0.9486
+        ],
+        [
+          1509616800043,
+          -0.245
+        ]
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 5,
+        "trades_per_yr": 2.6,
+        "wr": 40.0,
+        "pf": 2.02,
+        "net": 107.4,
+        "ann_pips": 55.9,
+        "max_dd": 105.7,
+        "t": 0.46,
+        "ex3": -103.1,
+        "ann_return_pct": 0.62,
+        "total_return_pct": 1.19,
+        "max_dd_pct": 1.18,
+        "calmar": 0.53,
+        "avg_lot": 0.124,
+        "max_lot_used": 0.16
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 4,
+        "trades_per_yr": 2.1,
+        "wr": 50.0,
+        "pf": 1.99,
+        "net": 107.9,
+        "ann_pips": 56.1,
+        "max_dd": 108.6,
+        "t": 0.44,
+        "ex3": -90.0,
+        "ann_return_pct": 0.62,
+        "total_return_pct": 1.2,
+        "max_dd_pct": 1.21,
+        "calmar": 0.51,
+        "avg_lot": 0.12,
+        "max_lot_used": 0.16
+      },
+      "holdout_21_26_ts": [
+        1703584800242,
+        1709546405467,
+        1719914400086,
+        1720605601194,
+        1728468000479
+      ],
+      "holdout_21_26_tr": [
+        [
+          1704309004410,
+          -1.002
+        ],
+        [
+          1709762641810,
+          -0.1449
+        ],
+        [
+          1720562480089,
+          -0.0286
+        ],
+        [
+          1721091267766,
+          2.1521
+        ],
+        [
+          1729677600091,
+          0.2178
+        ]
+      ],
+      "holdout_21_26_stress_tr": [
+        [
+          1704290399679,
+          -1.0012
+        ],
+        [
+          1709762641810,
+          -0.2064
+        ],
+        [
+          1720632256537,
+          2.1993
+        ],
+        [
+          1729677600091,
+          0.2086
+        ]
+      ],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": 0.56,
+        "worst_dd_pct": 1.19,
+        "worst_calmar": 0.47,
+        "min_trades_per_yr": 1.6,
+        "avg_trades_per_yr": 2.1,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.56%<5.00%",
+          "min_era_ann=0.49%<3.00%",
+          "min_calmar=0.41<0.80",
+          "min_tr=3<30"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": 0.56,
+        "min_era_ann_return_pct": 0.49,
+        "worst_dd_pct": 1.19,
+        "worst_calmar": 0.47,
+        "min_pf": 1.8,
+        "min_trades": 3,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.56%<5.00%",
+          "min_era_ann=0.49%<3.00%",
+          "worst_calmar=0.47<0.80",
+          "min_tr=3<15"
+        ]
+      },
+      "rendered_code": "#!/usr/bin/env python3\n\"\"\"Standalone Causal NY-Close Daily/Weekly Swing Strategy: GBPNZD_DWS_05_M720_0036 (GBPNZD)\"\"\"\nfrom __future__ import annotations\n\nfrom typing import Any, Dict, List, Optional, Tuple\nimport numpy as np\nfrom tick_engine.core.causal_bars import build_causal_time_bars\nfrom tick_engine.core.config import PIP_SIZES, PIP_VALUES_USD\nfrom ta_edge_sop.four_frontiers.daily_weekly_swing_fx_miner import (\n    build_dws_ctx_from_m15,\n    compute_dws_composite_signals,\n    compute_dws_signals,\n    precompute_dws_indicators,\n)\n\nFAMILY = 'DWS_05'\nPARAMS: Dict[str, Any] = {'kc_key': '13', 'regime': 'tr_only', 'er_th': 0.26, 'dir_mode': 'both', 'exit_mode': 'be_ratchet', 'sl_m': 1.6, 'tp_m': 3.6, 'max_hold': 20, 'roll_flat': -1, 'sizing_mode': 'atr_norm', 'target_risk_usd': 95.0}\n\n\nclass DwsSwingStrategy:\n    name = 'GBPNZD_DWS_05_M720_0036'\n    tf_min = 720\n    max_spread = 6.0\n    sizing_mode = \"atr_norm\"\n    target_risk_usd = 95.0\n    min_lot = 0.01\n    max_lot = 0.5\n    rollover_flat = -1\n\n    def __init__(self, symbol: str = \"GBPNZD\", asset: Optional[str] = None, pip_size: Optional[float] = None, **kwargs):\n        self.symbol = (asset or symbol or \"GBPNZD\").upper()\n        self.pip_size = float(pip_size if pip_size is not None else PIP_SIZES.get(self.symbol, 0.0001))\n\n    def compute_lots(self, sl_pips: float) -> float:\n        pv = float(PIP_VALUES_USD.get(self.symbol, 10.0))\n        return float(np.round(np.clip(self.target_risk_usd / (max(float(sl_pips), 25.0) * pv), self.min_lot, self.max_lot), 2))\n\n    def generate_signals(self, ticks: np.ndarray) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:\n        n_ticks = len(ticks)\n        sigs = np.zeros(n_ticks, dtype=np.int8)\n        sl_arr = np.zeros(n_ticks, dtype=np.float64)\n        tp_arr = np.zeros(n_ticks, dtype=np.float64)\n        if n_ticks == 0:\n            return sigs, sl_arr, tp_arr\n        ps = self.pip_size\n        last_tick_ts = int(ticks[\"timestamp\"][-1])\n        m15_bars = build_causal_time_bars(ticks, timeframe_min=15, pip_size=ps)\n        if m15_bars.empty:\n            return sigs, sl_arr, tp_arr\n        ctx = build_dws_ctx_from_m15(m15_bars, self.symbol, self.tf_min, ps, last_tick_ts=last_tick_ts)\n        if ctx is None or int(ctx[\"n\"]) < 12:\n            return sigs, sl_arr, tp_arr\n        bms = ctx[\"cm\"]\n        ind = precompute_dws_indicators(ctx)\n        bar_sigs, bar_sl, bar_tp, _ = compute_dws_signals(\n            FAMILY, ind, PARAMS, self.max_spread, allow_last_entry=True\n        )\n        tick_ts = ticks[\"timestamp\"]\n        t_bid = ticks[\"bid\"]\n        t_ask = ticks[\"ask\"]\n        for bi in np.where(bar_sigs != 0)[0]:\n            ti = int(np.searchsorted(tick_ts, bms[bi], side=\"left\"))\n            if 0 <= ti < n_ticks:\n                bs = bar_sigs[bi]\n                if bs == 2 or ((t_ask[ti] - t_bid[ti]) / ps <= self.max_spread):\n                    sigs[ti] = bs\n                    sl_arr[ti] = bar_sl[bi]\n                    tp_arr[ti] = bar_tp[bi]\n        return sigs, sl_arr, tp_arr\n\n\nStrategy = DwsSwingStrategy\n"
+    },
+    {
+      "candidate_id": "GBPNZD_DWS_01_M1440_0075",
+      "symbol": "GBPNZD",
+      "family": "DWS_01",
+      "family_name": "DAILY_BB_ZSCORE_RANGE_FADE",
+      "tf": 1440,
+      "params": {
+        "bb_p": 24,
+        "z_th": 1.35,
+        "adx_max": 26.0,
+        "chop_min": 42.0,
+        "dir_mode": "long_only",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.6,
+        "tp_m": 3.2,
+        "max_hold": 8,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 6.0,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 2,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.01,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.29,
+        "worst_dd_pct": 2.42,
+        "worst_calmar": 0.12,
+        "min_trades_per_yr": 2.6,
+        "avg_trades_per_yr": 2.6,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.29%<4.00%",
+          "min_era_ann=0.11%<2.50%",
+          "min_cal=0.05<0.70",
+          "min_tpy=2.6<9.5",
+          "subs=2/4(min=0.00)",
+          "ex3<=0",
+          "t=0.63(15:0.69,21:0.18)",
+          "dir(L:18t/1.41,S:0t/0.00)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 8,
+        "trades_per_yr": 2.6,
+        "wr": 62.5,
+        "pf": 1.82,
+        "net": 141.2,
+        "ann_pips": 45.6,
+        "max_dd": 86.7,
+        "t": 0.69,
+        "ex3": -118.1,
+        "ann_return_pct": 0.51,
+        "total_return_pct": 1.57,
+        "max_dd_pct": 0.96,
+        "calmar": 0.53,
+        "avg_lot": 0.076,
+        "max_lot_used": 0.09
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 10,
+        "trades_per_yr": 2.6,
+        "wr": 60.0,
+        "pf": 1.14,
+        "net": 37.6,
+        "ann_pips": 9.8,
+        "max_dd": 217.3,
+        "t": 0.18,
+        "ex3": -155.9,
+        "ann_return_pct": 0.11,
+        "total_return_pct": 0.42,
+        "max_dd_pct": 2.42,
+        "calmar": 0.05,
+        "avg_lot": 0.076,
+        "max_lot_used": 0.09
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 18,
+        "trades_per_yr": 2.6,
+        "wr": 61.1,
+        "pf": 1.41,
+        "net": 178.8,
+        "ann_pips": 25.8,
+        "max_dd": 217.3,
+        "t": 0.63,
+        "ex3": -87.9,
+        "ann_return_pct": 0.29,
+        "total_return_pct": 1.99,
+        "max_dd_pct": 2.42,
+        "calmar": 0.12,
+        "avg_lot": 0.076,
+        "max_lot_used": 0.09
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 8,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 1,
+        "trades_per_yr": 0.5,
+        "wr": 100.0,
+        "pf": 99.0,
+        "net": 45.5,
+        "ann_pips": 23.7,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 45.5,
+        "ann_return_pct": 0.26,
+        "total_return_pct": 0.51,
+        "max_dd_pct": 0.0,
+        "calmar": 1.3,
+        "avg_lot": 0.06,
+        "max_lot_used": 0.06
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 1,
+        "trades_per_yr": 0.5,
+        "wr": 100.0,
+        "pf": 99.0,
+        "net": 44.8,
+        "ann_pips": 23.3,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 44.8,
+        "ann_return_pct": 0.26,
+        "total_return_pct": 0.5,
+        "max_dd_pct": 0.0,
+        "calmar": 1.3,
+        "avg_lot": 0.06,
+        "max_lot_used": 0.06
+      },
+      "holdout_15_19_ts": [
+        1500933600115
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 0,
+        "trades_per_yr": 0.0,
+        "wr": 0.0,
+        "pf": 0.0,
+        "net": 0.0,
+        "ann_pips": 0.0,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 0.0,
+        "ann_return_pct": 0.0,
+        "total_return_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "calmar": 0.0,
+        "avg_lot": 0.0,
+        "max_lot_used": 0.0
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 0,
+        "trades_per_yr": 0.0,
+        "wr": 0.0,
+        "pf": 0.0,
+        "net": 0.0,
+        "ann_pips": 0.0,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 0.0,
+        "ann_return_pct": 0.0,
+        "total_return_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "calmar": 0.0,
+        "avg_lot": 0.0,
+        "max_lot_used": 0.0
+      },
+      "holdout_21_26_ts": [],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": 0.13,
+        "worst_dd_pct": 0.0,
+        "worst_calmar": 0.65,
+        "min_trades_per_yr": 0.0,
+        "avg_trades_per_yr": 0.2,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.13%<5.00%",
+          "min_era_ann=0.00%<3.00%",
+          "min_calmar=0.00<0.80",
+          "min_pf=0.00<1.12",
+          "min_tr=0<30",
+          "stress_13x_neg"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": 0.13,
+        "min_era_ann_return_pct": 0.0,
+        "worst_dd_pct": 0.0,
+        "worst_calmar": 0.65,
+        "min_pf": 0.0,
+        "min_trades": 0,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.13%<5.00%",
+          "min_era_ann=0.00%<3.00%",
+          "worst_calmar=0.65<0.80",
+          "min_pf=0.00<1.15",
+          "min_tr=0<15",
+          "stress_both_pos=False"
+        ]
+      }
+    }
+  ]
+}

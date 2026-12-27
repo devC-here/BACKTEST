@@ -1,0 +1,288 @@
+{
+  "slot": "w10_gpu1_fx_s6_xau",
+  "accel": "gpu",
+  "status": "OK",
+  "errors": [],
+  "arch_id": "ARCH_00_BASELINE",
+  "symbols": [
+    "GBPJPY",
+    "GBPUSD",
+    "USDCHF",
+    "XAUUSD"
+  ],
+  "strategy_count": 13,
+  "expected_strategy_count": 13,
+  "fleet_total_strategies": 60,
+  "fleet_total_symbols": 15,
+  "feature_columns": [
+    "spread_to_atr_ratio",
+    "sl_to_atr_ratio",
+    "tp_to_sl_ratio",
+    "vol_regime_ratio",
+    "gk_vol_zscore",
+    "h1_er20",
+    "h4_er20",
+    "dir_htf_align",
+    "dir_d1_mom",
+    "dir_ofi_align",
+    "micro_jump_share",
+    "is_thin_hour",
+    "is_peak_session",
+    "fri_close_prox"
+  ],
+  "parquet_column_count": 41,
+  "ctx_build_count": 376,
+  "nonfinite_feature_counts": {
+    "spread_to_atr_ratio": 0,
+    "sl_to_atr_ratio": 0,
+    "tp_to_sl_ratio": 0,
+    "vol_regime_ratio": 6,
+    "gk_vol_zscore": 2,
+    "h1_er20": 0,
+    "h4_er20": 0,
+    "dir_htf_align": 22,
+    "dir_d1_mom": 0,
+    "dir_ofi_align": 0,
+    "micro_jump_share": 0,
+    "is_thin_hour": 0,
+    "is_peak_session": 0,
+    "fri_close_prox": 0
+  },
+  "trades_1x_count": 6879,
+  "trades_stress13x_count": 6865,
+  "total_rows": 13744,
+  "arch_counts": {
+    "ARCH_00_BASELINE": 13744
+  },
+  "per_strategy_counts": {
+    "GBPJPY_COMP_2X_TA_14M120_TA_23M120": {
+      "symbol": "GBPJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 259,
+      "signals_stress13x": 261,
+      "trades_1x": 241,
+      "trades_stress13x": 243
+    },
+    "GBPJPY_COMP_3X_SE_02M240_TA_03M120_TA_02M240": {
+      "symbol": "GBPJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 1079,
+      "signals_stress13x": 1090,
+      "trades_1x": 1012,
+      "trades_stress13x": 1026
+    },
+    "GBPJPY_COMP_3X_TA_01M120_SE_02M240_TA_01M240": {
+      "symbol": "GBPJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 1608,
+      "signals_stress13x": 1629,
+      "trades_1x": 1457,
+      "trades_stress13x": 1480
+    },
+    "GBPJPY_HYB2TR_MS09M120_TA14M120_13_14": {
+      "symbol": "GBPJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 450,
+      "signals_stress13x": 451,
+      "trades_1x": 424,
+      "trades_stress13x": 423
+    },
+    "GBPJPY_TA_03_M120_D30_RN": {
+      "symbol": "GBPJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 849,
+      "signals_stress13x": 856,
+      "trades_1x": 816,
+      "trades_stress13x": 824
+    },
+    "GBPUSD_MC3_MS04M60_MS04M120_MS01M120_2_5_12": {
+      "symbol": "GBPUSD",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 391,
+      "signals_stress13x": 413,
+      "trades_1x": 374,
+      "trades_stress13x": 395
+    },
+    "GBPUSD_MX_03_M120_REF018": {
+      "symbol": "GBPUSD",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 634,
+      "signals_stress13x": 636,
+      "trades_1x": 620,
+      "trades_stress13x": 624
+    },
+    "USDCHF_COMP_2X_QX_01M180_AX_03M240": {
+      "symbol": "USDCHF",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 201,
+      "signals_stress13x": 201,
+      "trades_1x": 200,
+      "trades_stress13x": 201
+    },
+    "USDCHF_MC3_MS05M60_MS05M120_MS01M240_2_8_10": {
+      "symbol": "USDCHF",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 277,
+      "signals_stress13x": 180,
+      "trades_1x": 268,
+      "trades_stress13x": 176
+    },
+    "USDCHF_TA_17_M180_D26_RAW": {
+      "symbol": "USDCHF",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 186,
+      "signals_stress13x": 186,
+      "trades_1x": 179,
+      "trades_stress13x": 179
+    },
+    "XAUUSD_C2_4X_HX_01M180_TA_01M60_SE_01M240": {
+      "symbol": "XAUUSD",
+      "asset_class": "metal",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 907,
+      "signals_stress13x": 913,
+      "trades_1x": 730,
+      "trades_stress13x": 734
+    },
+    "XAUUSD_RX_03_M240_REF021": {
+      "symbol": "XAUUSD",
+      "asset_class": "metal",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 219,
+      "signals_stress13x": 219,
+      "trades_1x": 182,
+      "trades_stress13x": 182
+    },
+    "XAUUSD_TA_03_M240_S15_010": {
+      "symbol": "XAUUSD",
+      "asset_class": "metal",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 448,
+      "signals_stress13x": 449,
+      "trades_1x": 376,
+      "trades_stress13x": 378
+    }
+  },
+  "symbol_era_spans": [
+    {
+      "symbol": "GBPJPY",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2015_2019",
+      "min_ts_ms": 1420412400274,
+      "max_ts_ms": 1577829585337,
+      "holdout_min_ts_ms": 1468792800119,
+      "holdout_max_ts_ms": 1529096386221,
+      "target_weeks_count": 261,
+      "holdout_weeks_count": 100,
+      "total_ticks": 157808449
+    },
+    {
+      "symbol": "GBPJPY",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2026",
+      "min_ts_ms": 1609711233325,
+      "max_ts_ms": 1790812797962,
+      "holdout_min_ts_ms": 1670192172793,
+      "holdout_max_ts_ms": 1730494796098,
+      "target_weeks_count": 300,
+      "holdout_weeks_count": 100,
+      "total_ticks": 242591950
+    },
+    {
+      "symbol": "GBPUSD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2015_2019",
+      "min_ts_ms": 1420419600516,
+      "max_ts_ms": 1577829584025,
+      "holdout_min_ts_ms": 1468789235220,
+      "holdout_max_ts_ms": 1529096396086,
+      "target_weeks_count": 261,
+      "holdout_weeks_count": 100,
+      "total_ticks": 117802484
+    },
+    {
+      "symbol": "GBPUSD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2026",
+      "min_ts_ms": 1609711200204,
+      "max_ts_ms": 1790812795542,
+      "holdout_min_ts_ms": 1670191440224,
+      "holdout_max_ts_ms": 1730494796956,
+      "target_weeks_count": 300,
+      "holdout_weeks_count": 100,
+      "total_ticks": 158224521
+    },
+    {
+      "symbol": "USDCHF",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2015_2019",
+      "min_ts_ms": 1420408803707,
+      "max_ts_ms": 1577829600563,
+      "holdout_min_ts_ms": 1468789211432,
+      "holdout_max_ts_ms": 1529096397095,
+      "target_weeks_count": 261,
+      "holdout_weeks_count": 100,
+      "total_ticks": 84844411
+    },
+    {
+      "symbol": "USDCHF",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2026",
+      "min_ts_ms": 1609711200227,
+      "max_ts_ms": 1790812790130,
+      "holdout_min_ts_ms": 1670191200113,
+      "holdout_max_ts_ms": 1730494799204,
+      "target_weeks_count": 300,
+      "holdout_weeks_count": 100,
+      "total_ticks": 101718251
+    },
+    {
+      "symbol": "XAUUSD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2015_2019",
+      "min_ts_ms": 1420412402373,
+      "max_ts_ms": 1578088796283,
+      "holdout_min_ts_ms": 1468792800277,
+      "holdout_max_ts_ms": 1529096280552,
+      "target_weeks_count": 261,
+      "holdout_weeks_count": 100,
+      "total_ticks": 190753847
+    },
+    {
+      "symbol": "XAUUSD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2026",
+      "min_ts_ms": 1609714800413,
+      "max_ts_ms": 1790974742926,
+      "holdout_min_ts_ms": 1670194800193,
+      "holdout_max_ts_ms": 1730494799082,
+      "target_weeks_count": 300,
+      "holdout_weeks_count": 100,
+      "total_ticks": 340724030
+    }
+  ],
+  "elapsed_sec": 4963.5
+}

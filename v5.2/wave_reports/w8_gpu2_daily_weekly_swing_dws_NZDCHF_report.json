@@ -1,0 +1,3094 @@
+{
+  "symbol": "NZDCHF",
+  "mode": "daily_weekly_swing",
+  "accelerator": "CPU:CPU (4 vCPUs)",
+  "families": [
+    "DWS_01",
+    "DWS_02",
+    "DWS_03",
+    "DWS_04",
+    "DWS_05",
+    "DWS_06"
+  ],
+  "timeframes": [
+    720,
+    1440
+  ],
+  "warmup_prev_weeks": 16,
+  "holdout_chunk_weeks": 50,
+  "tested_configs": 1452,
+  "disc_survivors_count": 0,
+  "asym_survivors_count": 0,
+  "comp_survivors_count": 1,
+  "holdout_finalists_count": 4,
+  "certified_count": 0,
+  "swing_viable_count": 0,
+  "best_holdout_comb_ann_pct": 0.03,
+  "elapsed_s": 119.8,
+  "top_disc_diagnostic": [
+    {
+      "candidate_id": "NZDCHF_DWS_06_M1440_0014",
+      "symbol": "NZDCHF",
+      "family": "DWS_06",
+      "family_name": "ASYM_WEEKLY_DRIFT_PULLBACK",
+      "tf": 1440,
+      "params": {
+        "pb_mode": "ema20_pb",
+        "w1_ema": 8,
+        "dir_mode": "short_only",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.7,
+        "tp_m": 4.0,
+        "max_hold": 12,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.21,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.72,
+        "worst_dd_pct": 2.51,
+        "worst_calmar": 0.29,
+        "min_trades_per_yr": 5.5,
+        "avg_trades_per_yr": 7.5,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.72%<4.00%",
+          "min_era_ann=0.69%<2.50%",
+          "min_cal=0.30<0.70",
+          "min_tpy=5.5<9.5",
+          "ex3<=0",
+          "t=0.63(15:0.45,21:0.44)",
+          "dir(L:0t/0.00,S:54t/1.23)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 17,
+        "trades_per_yr": 5.5,
+        "wr": 35.3,
+        "pf": 1.31,
+        "net": 87.1,
+        "ann_pips": 28.1,
+        "max_dd": 93.6,
+        "t": 0.45,
+        "ex3": -165.8,
+        "ann_return_pct": 0.69,
+        "total_return_pct": 2.13,
+        "max_dd_pct": 2.29,
+        "calmar": 0.3,
+        "avg_lot": 0.066,
+        "max_lot_used": 0.11
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 37,
+        "trades_per_yr": 9.6,
+        "wr": 40.5,
+        "pf": 1.19,
+        "net": 117.9,
+        "ann_pips": 30.7,
+        "max_dd": 102.5,
+        "t": 0.44,
+        "ex3": -152.3,
+        "ann_return_pct": 0.75,
+        "total_return_pct": 2.89,
+        "max_dd_pct": 2.51,
+        "calmar": 0.3,
+        "avg_lot": 0.103,
+        "max_lot_used": 0.17
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 54,
+        "trades_per_yr": 7.8,
+        "wr": 38.9,
+        "pf": 1.23,
+        "net": 205.1,
+        "ann_pips": 29.5,
+        "max_dd": 102.5,
+        "t": 0.63,
+        "ex3": -70.2,
+        "ann_return_pct": 0.72,
+        "total_return_pct": 5.02,
+        "max_dd_pct": 2.51,
+        "calmar": 0.29,
+        "avg_lot": 0.091,
+        "max_lot_used": 0.17
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWS_06_M1440_0012",
+      "symbol": "NZDCHF",
+      "family": "DWS_06",
+      "family_name": "ASYM_WEEKLY_DRIFT_PULLBACK",
+      "tf": 1440,
+      "params": {
+        "pb_mode": "ema20_pb",
+        "w1_ema": 8,
+        "dir_mode": "short_only",
+        "exit_mode": "chandelier_22",
+        "sl_m": 1.8,
+        "tp_m": 4.5,
+        "max_hold": 12,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.18,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.94,
+        "worst_dd_pct": 2.69,
+        "worst_calmar": 0.35,
+        "min_trades_per_yr": 4.8,
+        "avg_trades_per_yr": 6.4,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.94%<4.00%",
+          "min_era_ann=0.66%<2.50%",
+          "min_cal=0.27<0.70",
+          "min_tpy=4.8<9.5",
+          "ex3<=0",
+          "t=0.95(15:0.43,21:0.88)",
+          "dir(L:0t/0.00,S:46t/1.39)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 15,
+        "trades_per_yr": 4.8,
+        "wr": 46.7,
+        "pf": 1.3,
+        "net": 83.3,
+        "ann_pips": 26.9,
+        "max_dd": 101.5,
+        "t": 0.43,
+        "ex3": -159.6,
+        "ann_return_pct": 0.66,
+        "total_return_pct": 2.04,
+        "max_dd_pct": 2.49,
+        "calmar": 0.27,
+        "avg_lot": 0.065,
+        "max_lot_used": 0.1
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 31,
+        "trades_per_yr": 8.1,
+        "wr": 48.4,
+        "pf": 1.46,
+        "net": 182.5,
+        "ann_pips": 47.5,
+        "max_dd": 109.7,
+        "t": 0.88,
+        "ex3": -22.3,
+        "ann_return_pct": 1.16,
+        "total_return_pct": 4.47,
+        "max_dd_pct": 2.69,
+        "calmar": 0.43,
+        "avg_lot": 0.099,
+        "max_lot_used": 0.16
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 46,
+        "trades_per_yr": 6.6,
+        "wr": 47.8,
+        "pf": 1.39,
+        "net": 265.8,
+        "ann_pips": 38.3,
+        "max_dd": 109.7,
+        "t": 0.95,
+        "ex3": -7.1,
+        "ann_return_pct": 0.94,
+        "total_return_pct": 6.51,
+        "max_dd_pct": 2.69,
+        "calmar": 0.35,
+        "avg_lot": 0.088,
+        "max_lot_used": 0.16
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWS_05_M720_0100",
+      "symbol": "NZDCHF",
+      "family": "DWS_05",
+      "family_name": "ADAPTIVE_CHOP_KELTNER_SWING",
+      "tf": 720,
+      "params": {
+        "kc_key": "18",
+        "regime": "tr_only",
+        "er_th": 0.34,
+        "dir_mode": "both",
+        "exit_mode": "chandelier_22",
+        "sl_m": 1.7,
+        "tp_m": 4.2,
+        "max_hold": 24,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.12,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.13,
+        "worst_dd_pct": 2.72,
+        "worst_calmar": 0.42,
+        "min_trades_per_yr": 3.4,
+        "avg_trades_per_yr": 3.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.13%<4.00%",
+          "min_era_ann=0.58%<2.50%",
+          "min_cal=0.21<0.70",
+          "min_tpy=3.4<9.5",
+          "subs=3/4(min=0.02)",
+          "t=1.19(15:1.10,21:0.52)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 13,
+        "trades_per_yr": 4.2,
+        "wr": 53.8,
+        "pf": 2.1,
+        "net": 227.7,
+        "ann_pips": 73.5,
+        "max_dd": 80.1,
+        "t": 1.1,
+        "ex3": -64.1,
+        "ann_return_pct": 1.8,
+        "total_return_pct": 5.58,
+        "max_dd_pct": 1.96,
+        "calmar": 0.92,
+        "avg_lot": 0.113,
+        "max_lot_used": 0.17
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 13,
+        "trades_per_yr": 3.4,
+        "wr": 46.2,
+        "pf": 1.43,
+        "net": 91.7,
+        "ann_pips": 23.8,
+        "max_dd": 110.8,
+        "t": 0.52,
+        "ex3": -145.7,
+        "ann_return_pct": 0.58,
+        "total_return_pct": 2.25,
+        "max_dd_pct": 2.72,
+        "calmar": 0.21,
+        "avg_lot": 0.141,
+        "max_lot_used": 0.21
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 26,
+        "trades_per_yr": 3.7,
+        "wr": 50.0,
+        "pf": 1.76,
+        "net": 319.4,
+        "ann_pips": 46.0,
+        "max_dd": 110.8,
+        "t": 1.19,
+        "ex3": 26.8,
+        "ann_return_pct": 1.13,
+        "total_return_pct": 7.83,
+        "max_dd_pct": 2.72,
+        "calmar": 0.42,
+        "avg_lot": 0.127,
+        "max_lot_used": 0.21
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWS_05_M720_REF06",
+      "symbol": "NZDCHF",
+      "family": "DWS_05",
+      "family_name": "ADAPTIVE_CHOP_KELTNER_SWING",
+      "tf": 720,
+      "params": {
+        "kc_key": "18",
+        "regime": "tr_only",
+        "er_th": 0.34,
+        "dir_mode": "both",
+        "exit_mode": "tp_time",
+        "sl_m": 1.7,
+        "tp_m": 3.0,
+        "max_hold": 16,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 2,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.09,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.65,
+        "worst_dd_pct": 2.89,
+        "worst_calmar": 0.22,
+        "min_trades_per_yr": 3.4,
+        "avg_trades_per_yr": 4.0,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.65%<4.00%",
+          "min_era_ann=0.50%<2.50%",
+          "min_cal=0.17<0.70",
+          "min_tpy=3.4<9.5",
+          "subs=2/4(min=0.33)",
+          "ex3<=0",
+          "t=0.79(15:0.60,21:0.50)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 14,
+        "trades_per_yr": 4.5,
+        "wr": 57.1,
+        "pf": 1.45,
+        "net": 105.5,
+        "ann_pips": 34.1,
+        "max_dd": 116.2,
+        "t": 0.6,
+        "ex3": -103.6,
+        "ann_return_pct": 0.83,
+        "total_return_pct": 2.58,
+        "max_dd_pct": 2.85,
+        "calmar": 0.29,
+        "avg_lot": 0.11,
+        "max_lot_used": 0.17
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 13,
+        "trades_per_yr": 3.4,
+        "wr": 53.8,
+        "pf": 1.37,
+        "net": 78.4,
+        "ann_pips": 20.4,
+        "max_dd": 117.8,
+        "t": 0.5,
+        "ex3": -114.2,
+        "ann_return_pct": 0.5,
+        "total_return_pct": 1.92,
+        "max_dd_pct": 2.89,
+        "calmar": 0.17,
+        "avg_lot": 0.141,
+        "max_lot_used": 0.21
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 27,
+        "trades_per_yr": 3.9,
+        "wr": 55.6,
+        "pf": 1.41,
+        "net": 183.9,
+        "ann_pips": 26.5,
+        "max_dd": 117.8,
+        "t": 0.79,
+        "ex3": -25.3,
+        "ann_return_pct": 0.65,
+        "total_return_pct": 4.51,
+        "max_dd_pct": 2.89,
+        "calmar": 0.22,
+        "avg_lot": 0.125,
+        "max_lot_used": 0.21
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWS_05_M720_REF12",
+      "symbol": "NZDCHF",
+      "family": "DWS_05",
+      "family_name": "ADAPTIVE_CHOP_KELTNER_SWING",
+      "tf": 720,
+      "params": {
+        "kc_key": "18",
+        "regime": "tr_only",
+        "er_th": 0.34,
+        "dir_mode": "both",
+        "exit_mode": "tp_time",
+        "sl_m": 1.7,
+        "tp_m": 3.0,
+        "max_hold": 16,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 2,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.09,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.65,
+        "worst_dd_pct": 2.89,
+        "worst_calmar": 0.22,
+        "min_trades_per_yr": 3.4,
+        "avg_trades_per_yr": 4.0,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.65%<4.00%",
+          "min_era_ann=0.50%<2.50%",
+          "min_cal=0.17<0.70",
+          "min_tpy=3.4<9.5",
+          "subs=2/4(min=0.33)",
+          "ex3<=0",
+          "t=0.79(15:0.60,21:0.50)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 14,
+        "trades_per_yr": 4.5,
+        "wr": 57.1,
+        "pf": 1.45,
+        "net": 105.5,
+        "ann_pips": 34.1,
+        "max_dd": 116.2,
+        "t": 0.6,
+        "ex3": -103.6,
+        "ann_return_pct": 0.83,
+        "total_return_pct": 2.58,
+        "max_dd_pct": 2.85,
+        "calmar": 0.29,
+        "avg_lot": 0.11,
+        "max_lot_used": 0.17
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 13,
+        "trades_per_yr": 3.4,
+        "wr": 53.8,
+        "pf": 1.37,
+        "net": 78.4,
+        "ann_pips": 20.4,
+        "max_dd": 117.8,
+        "t": 0.5,
+        "ex3": -114.2,
+        "ann_return_pct": 0.5,
+        "total_return_pct": 1.92,
+        "max_dd_pct": 2.89,
+        "calmar": 0.17,
+        "avg_lot": 0.141,
+        "max_lot_used": 0.21
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 27,
+        "trades_per_yr": 3.9,
+        "wr": 55.6,
+        "pf": 1.41,
+        "net": 183.9,
+        "ann_pips": 26.5,
+        "max_dd": 117.8,
+        "t": 0.79,
+        "ex3": -25.3,
+        "ann_return_pct": 0.65,
+        "total_return_pct": 4.51,
+        "max_dd_pct": 2.89,
+        "calmar": 0.22,
+        "avg_lot": 0.125,
+        "max_lot_used": 0.21
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWS_06_M1440_0003",
+      "symbol": "NZDCHF",
+      "family": "DWS_06",
+      "family_name": "ASYM_WEEKLY_DRIFT_PULLBACK",
+      "tf": 1440,
+      "params": {
+        "pb_mode": "ema20_pb",
+        "w1_ema": 5,
+        "dir_mode": "short_only",
+        "exit_mode": "chandelier_22",
+        "sl_m": 1.8,
+        "tp_m": 4.5,
+        "max_hold": 12,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.07,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.02,
+        "worst_dd_pct": 2.69,
+        "worst_calmar": 0.38,
+        "min_trades_per_yr": 4.2,
+        "avg_trades_per_yr": 5.8,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=1.02%<4.00%",
+          "min_era_ann=0.43%<2.50%",
+          "min_cal=0.17<0.70",
+          "min_tpy=4.2<9.5",
+          "stress_13x_neg",
+          "t=1.10(15:0.30,21:1.20)",
+          "dir(L:0t/0.00,S:41t/1.51)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 13,
+        "trades_per_yr": 4.2,
+        "wr": 46.2,
+        "pf": 1.22,
+        "net": 54.0,
+        "ann_pips": 17.4,
+        "max_dd": 101.5,
+        "t": 0.3,
+        "ex3": -186.0,
+        "ann_return_pct": 0.43,
+        "total_return_pct": 1.32,
+        "max_dd_pct": 2.49,
+        "calmar": 0.17,
+        "avg_lot": 0.062,
+        "max_lot_used": 0.1
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 28,
+        "trades_per_yr": 7.3,
+        "wr": 50.0,
+        "pf": 1.73,
+        "net": 234.7,
+        "ann_pips": 61.0,
+        "max_dd": 109.7,
+        "t": 1.2,
+        "ex3": 32.3,
+        "ann_return_pct": 1.49,
+        "total_return_pct": 5.75,
+        "max_dd_pct": 2.69,
+        "calmar": 0.55,
+        "avg_lot": 0.101,
+        "max_lot_used": 0.16
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 41,
+        "trades_per_yr": 5.9,
+        "wr": 48.8,
+        "pf": 1.51,
+        "net": 288.7,
+        "ann_pips": 41.6,
+        "max_dd": 109.7,
+        "t": 1.1,
+        "ex3": 18.1,
+        "ann_return_pct": 1.02,
+        "total_return_pct": 7.07,
+        "max_dd_pct": 2.69,
+        "calmar": 0.38,
+        "avg_lot": 0.089,
+        "max_lot_used": 0.16
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWS_06_M1440_0005",
+      "symbol": "NZDCHF",
+      "family": "DWS_06",
+      "family_name": "ASYM_WEEKLY_DRIFT_PULLBACK",
+      "tf": 1440,
+      "params": {
+        "pb_mode": "ema20_pb",
+        "w1_ema": 5,
+        "dir_mode": "short_only",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.7,
+        "tp_m": 4.0,
+        "max_hold": 12,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.07,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.49,
+        "worst_dd_pct": 2.51,
+        "worst_calmar": 0.2,
+        "min_trades_per_yr": 4.5,
+        "avg_trades_per_yr": 6.2,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.49%<4.00%",
+          "min_era_ann=0.37%<2.50%",
+          "min_cal=0.20<0.70",
+          "min_tpy=4.5<9.5",
+          "ex3<=0",
+          "t=0.48(15:0.26,21:0.39)",
+          "dir(L:0t/0.00,S:44t/1.19)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 14,
+        "trades_per_yr": 4.5,
+        "wr": 35.7,
+        "pf": 1.19,
+        "net": 47.0,
+        "ann_pips": 15.2,
+        "max_dd": 76.8,
+        "t": 0.26,
+        "ex3": -201.9,
+        "ann_return_pct": 0.37,
+        "total_return_pct": 1.15,
+        "max_dd_pct": 1.88,
+        "calmar": 0.2,
+        "avg_lot": 0.064,
+        "max_lot_used": 0.11
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 30,
+        "trades_per_yr": 7.8,
+        "wr": 40.0,
+        "pf": 1.19,
+        "net": 92.0,
+        "ann_pips": 23.9,
+        "max_dd": 102.5,
+        "t": 0.39,
+        "ex3": -183.2,
+        "ann_return_pct": 0.59,
+        "total_return_pct": 2.26,
+        "max_dd_pct": 2.51,
+        "calmar": 0.24,
+        "avg_lot": 0.105,
+        "max_lot_used": 0.17
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 44,
+        "trades_per_yr": 6.3,
+        "wr": 38.6,
+        "pf": 1.19,
+        "net": 139.1,
+        "ann_pips": 20.0,
+        "max_dd": 102.5,
+        "t": 0.48,
+        "ex3": -141.1,
+        "ann_return_pct": 0.49,
+        "total_return_pct": 3.41,
+        "max_dd_pct": 2.51,
+        "calmar": 0.2,
+        "avg_lot": 0.092,
+        "max_lot_used": 0.17
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWS_05_M720_REF04",
+      "symbol": "NZDCHF",
+      "family": "DWS_05",
+      "family_name": "ADAPTIVE_CHOP_KELTNER_SWING",
+      "tf": 720,
+      "params": {
+        "kc_key": "18",
+        "regime": "tr_only",
+        "er_th": 0.34,
+        "dir_mode": "both",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.6,
+        "tp_m": 3.4,
+        "max_hold": 20,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 2,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.06,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.52,
+        "worst_dd_pct": 3.36,
+        "worst_calmar": 0.15,
+        "min_trades_per_yr": 3.4,
+        "avg_trades_per_yr": 4.0,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.52%<4.00%",
+          "min_era_ann=0.43%<2.50%",
+          "min_cal=0.13<0.70",
+          "min_tpy=3.4<9.5",
+          "subs=2/4(min=0.08)",
+          "ex3<=0",
+          "t=0.57(15:0.27,21:0.54)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 14,
+        "trades_per_yr": 4.5,
+        "wr": 35.7,
+        "pf": 1.19,
+        "net": 54.5,
+        "ann_pips": 17.6,
+        "max_dd": 137.1,
+        "t": 0.27,
+        "ex3": -191.7,
+        "ann_return_pct": 0.43,
+        "total_return_pct": 1.34,
+        "max_dd_pct": 3.36,
+        "calmar": 0.13,
+        "avg_lot": 0.115,
+        "max_lot_used": 0.18
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 13,
+        "trades_per_yr": 3.4,
+        "wr": 53.8,
+        "pf": 1.45,
+        "net": 91.4,
+        "ann_pips": 23.8,
+        "max_dd": 106.8,
+        "t": 0.54,
+        "ex3": -144.3,
+        "ann_return_pct": 0.58,
+        "total_return_pct": 2.24,
+        "max_dd_pct": 2.62,
+        "calmar": 0.22,
+        "avg_lot": 0.148,
+        "max_lot_used": 0.22
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 27,
+        "trades_per_yr": 3.9,
+        "wr": 44.4,
+        "pf": 1.29,
+        "net": 145.9,
+        "ann_pips": 21.0,
+        "max_dd": 137.1,
+        "t": 0.57,
+        "ex3": -106.5,
+        "ann_return_pct": 0.51,
+        "total_return_pct": 3.58,
+        "max_dd_pct": 3.36,
+        "calmar": 0.15,
+        "avg_lot": 0.131,
+        "max_lot_used": 0.22
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWS_05_M720_REF10",
+      "symbol": "NZDCHF",
+      "family": "DWS_05",
+      "family_name": "ADAPTIVE_CHOP_KELTNER_SWING",
+      "tf": 720,
+      "params": {
+        "kc_key": "18",
+        "regime": "tr_only",
+        "er_th": 0.34,
+        "dir_mode": "both",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.6,
+        "tp_m": 3.4,
+        "max_hold": 20,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 2,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.06,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.52,
+        "worst_dd_pct": 3.36,
+        "worst_calmar": 0.15,
+        "min_trades_per_yr": 3.4,
+        "avg_trades_per_yr": 4.0,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.52%<4.00%",
+          "min_era_ann=0.43%<2.50%",
+          "min_cal=0.13<0.70",
+          "min_tpy=3.4<9.5",
+          "subs=2/4(min=0.08)",
+          "ex3<=0",
+          "t=0.57(15:0.27,21:0.54)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 14,
+        "trades_per_yr": 4.5,
+        "wr": 35.7,
+        "pf": 1.19,
+        "net": 54.5,
+        "ann_pips": 17.6,
+        "max_dd": 137.1,
+        "t": 0.27,
+        "ex3": -191.7,
+        "ann_return_pct": 0.43,
+        "total_return_pct": 1.34,
+        "max_dd_pct": 3.36,
+        "calmar": 0.13,
+        "avg_lot": 0.115,
+        "max_lot_used": 0.18
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 13,
+        "trades_per_yr": 3.4,
+        "wr": 53.8,
+        "pf": 1.45,
+        "net": 91.4,
+        "ann_pips": 23.8,
+        "max_dd": 106.8,
+        "t": 0.54,
+        "ex3": -144.3,
+        "ann_return_pct": 0.58,
+        "total_return_pct": 2.24,
+        "max_dd_pct": 2.62,
+        "calmar": 0.22,
+        "avg_lot": 0.148,
+        "max_lot_used": 0.22
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 27,
+        "trades_per_yr": 3.9,
+        "wr": 44.4,
+        "pf": 1.29,
+        "net": 145.9,
+        "ann_pips": 21.0,
+        "max_dd": 137.1,
+        "t": 0.57,
+        "ex3": -106.5,
+        "ann_return_pct": 0.51,
+        "total_return_pct": 3.58,
+        "max_dd_pct": 3.36,
+        "calmar": 0.15,
+        "avg_lot": 0.131,
+        "max_lot_used": 0.22
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWS_04_M720_0015",
+      "symbol": "NZDCHF",
+      "family": "DWS_04",
+      "family_name": "WEEKLY_ATR_STRETCH_REVERSAL",
+      "tf": 720,
+      "params": {
+        "w1_ema": 5,
+        "st_th": 0.65,
+        "conf_mode": "candle_turn",
+        "dir_mode": "short_only",
+        "exit_mode": "ind_exit",
+        "sl_m": 1.7,
+        "tp_m": 3.6,
+        "max_hold": 20,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.05,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.33,
+        "worst_dd_pct": 3.96,
+        "worst_calmar": 0.34,
+        "min_trades_per_yr": 6.8,
+        "avg_trades_per_yr": 9.1,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.33%<4.00%",
+          "min_era_ann=0.42%<2.50%",
+          "min_cal=0.11<0.70",
+          "min_pf=1.08<1.12",
+          "min_tpy=6.8<9.5",
+          "t=1.13(15:0.21,21:1.54)",
+          "dir(L:0t/0.00,S:61t/1.36)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 35,
+        "trades_per_yr": 11.3,
+        "wr": 48.6,
+        "pf": 1.08,
+        "net": 53.0,
+        "ann_pips": 17.1,
+        "max_dd": 161.8,
+        "t": 0.21,
+        "ex3": -165.6,
+        "ann_return_pct": 0.42,
+        "total_return_pct": 1.3,
+        "max_dd_pct": 3.96,
+        "calmar": 0.11,
+        "avg_lot": 0.109,
+        "max_lot_used": 0.16
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 26,
+        "trades_per_yr": 6.8,
+        "wr": 61.5,
+        "pf": 1.91,
+        "net": 322.9,
+        "ann_pips": 84.0,
+        "max_dd": 117.2,
+        "t": 1.54,
+        "ex3": 133.8,
+        "ann_return_pct": 2.06,
+        "total_return_pct": 7.91,
+        "max_dd_pct": 2.87,
+        "calmar": 0.72,
+        "avg_lot": 0.16,
+        "max_lot_used": 0.25
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 61,
+        "trades_per_yr": 8.8,
+        "wr": 54.1,
+        "pf": 1.36,
+        "net": 375.9,
+        "ann_pips": 54.2,
+        "max_dd": 161.8,
+        "t": 1.13,
+        "ex3": 151.0,
+        "ann_return_pct": 1.33,
+        "total_return_pct": 9.21,
+        "max_dd_pct": 3.96,
+        "calmar": 0.34,
+        "avg_lot": 0.131,
+        "max_lot_used": 0.25
+      }
+    }
+  ],
+  "top_comp_diagnostic": [
+    {
+      "candidate_id": "NZDCHF_DWSC_TR_M720_05_04_0102",
+      "symbol": "NZDCHF",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_TR_M720",
+      "tf": 720,
+      "enable_trail": true,
+      "components": [
+        {
+          "family": "DWS_05",
+          "tf": 720,
+          "params": {
+            "kc_key": "18",
+            "regime": "tr_only",
+            "er_th": 0.34,
+            "dir_mode": "both",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.7,
+            "tp_m": 4.2,
+            "max_hold": 24,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_04",
+          "tf": 720,
+          "params": {
+            "w1_ema": 5,
+            "st_th": 0.65,
+            "conf_mode": "candle_turn",
+            "dir_mode": "short_only",
+            "exit_mode": "ind_exit",
+            "sl_m": 1.7,
+            "tp_m": 3.6,
+            "max_hold": 20,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "SWING_DISC_STRICT",
+      "swing_disc_score": 0.54,
+      "disc_score": 0.0,
+      "diag_score": 0.42,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.29,
+        "worst_dd_pct": 5.06,
+        "worst_calmar": 0.45,
+        "min_trades_per_yr": 9.9,
+        "avg_trades_per_yr": 11.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.29%<4.00%",
+          "min_era_ann=1.45%<2.50%",
+          "min_cal=0.29<0.70",
+          "t=1.64(15:0.61,21:1.80)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 42,
+        "trades_per_yr": 13.6,
+        "wr": 47.6,
+        "pf": 1.24,
+        "net": 182.9,
+        "ann_pips": 59.1,
+        "max_dd": 206.4,
+        "t": 0.61,
+        "ex3": -109.0,
+        "ann_return_pct": 1.45,
+        "total_return_pct": 4.48,
+        "max_dd_pct": 5.06,
+        "calmar": 0.29,
+        "avg_lot": 0.111,
+        "max_lot_used": 0.17
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 38,
+        "trades_per_yr": 9.9,
+        "wr": 57.9,
+        "pf": 1.97,
+        "net": 467.2,
+        "ann_pips": 121.5,
+        "max_dd": 135.8,
+        "t": 1.8,
+        "ex3": 229.8,
+        "ann_return_pct": 2.98,
+        "total_return_pct": 11.45,
+        "max_dd_pct": 3.33,
+        "calmar": 0.89,
+        "avg_lot": 0.156,
+        "max_lot_used": 0.25
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 80,
+        "trades_per_yr": 11.5,
+        "wr": 52.5,
+        "pf": 1.52,
+        "net": 650.1,
+        "ann_pips": 93.6,
+        "max_dd": 206.4,
+        "t": 1.64,
+        "ex3": 357.4,
+        "ann_return_pct": 2.29,
+        "total_return_pct": 15.93,
+        "max_dd_pct": 5.06,
+        "calmar": 0.45,
+        "avg_lot": 0.132,
+        "max_lot_used": 0.25
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWSC_TR_M720_06_05_0001",
+      "symbol": "NZDCHF",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_TR_M720",
+      "tf": 720,
+      "enable_trail": true,
+      "components": [
+        {
+          "family": "DWS_06",
+          "tf": 1440,
+          "params": {
+            "pb_mode": "ema20_pb",
+            "w1_ema": 8,
+            "dir_mode": "short_only",
+            "exit_mode": "ind_exit",
+            "sl_m": 1.7,
+            "tp_m": 4.0,
+            "max_hold": 12,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_05",
+          "tf": 720,
+          "params": {
+            "kc_key": "18",
+            "regime": "tr_only",
+            "er_th": 0.34,
+            "dir_mode": "both",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.7,
+            "tp_m": 4.2,
+            "max_hold": 24,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 1.23,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.97,
+        "worst_dd_pct": 3.1,
+        "worst_calmar": 0.64,
+        "min_trades_per_yr": 9.4,
+        "avg_trades_per_yr": 10.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.97%<4.00%",
+          "min_era_ann=1.78%<2.50%",
+          "min_cal=0.69<0.70",
+          "min_tpy=9.4<9.5",
+          "t=1.35(15:0.85,21:1.04)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 29,
+        "trades_per_yr": 9.4,
+        "wr": 41.4,
+        "pf": 1.47,
+        "net": 224.9,
+        "ann_pips": 72.6,
+        "max_dd": 104.9,
+        "t": 0.85,
+        "ex3": -60.6,
+        "ann_return_pct": 1.78,
+        "total_return_pct": 5.51,
+        "max_dd_pct": 2.57,
+        "calmar": 0.69,
+        "avg_lot": 0.086,
+        "max_lot_used": 0.17
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 47,
+        "trades_per_yr": 12.2,
+        "wr": 40.4,
+        "pf": 1.45,
+        "net": 334.7,
+        "ann_pips": 87.0,
+        "max_dd": 126.5,
+        "t": 1.04,
+        "ex3": 48.6,
+        "ann_return_pct": 2.13,
+        "total_return_pct": 8.2,
+        "max_dd_pct": 3.1,
+        "calmar": 0.69,
+        "avg_lot": 0.106,
+        "max_lot_used": 0.18
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 76,
+        "trades_per_yr": 10.9,
+        "wr": 40.8,
+        "pf": 1.46,
+        "net": 559.6,
+        "ann_pips": 80.6,
+        "max_dd": 126.5,
+        "t": 1.35,
+        "ex3": 269.8,
+        "ann_return_pct": 1.97,
+        "total_return_pct": 13.71,
+        "max_dd_pct": 3.1,
+        "calmar": 0.64,
+        "avg_lot": 0.098,
+        "max_lot_used": 0.18
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWSC_TR_M720_05_06_0103",
+      "symbol": "NZDCHF",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_TR_M720",
+      "tf": 720,
+      "enable_trail": true,
+      "components": [
+        {
+          "family": "DWS_05",
+          "tf": 720,
+          "params": {
+            "kc_key": "18",
+            "regime": "tr_only",
+            "er_th": 0.34,
+            "dir_mode": "both",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.7,
+            "tp_m": 4.2,
+            "max_hold": 24,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_06",
+          "tf": 720,
+          "params": {
+            "pb_mode": "ema20_pb",
+            "w1_ema": 5,
+            "dir_mode": "short_only",
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.6,
+            "tp_m": 3.8,
+            "max_hold": 22,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 1.1,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.24,
+        "worst_dd_pct": 4.29,
+        "worst_calmar": 0.52,
+        "min_trades_per_yr": 14.9,
+        "avg_trades_per_yr": 16.4,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.24%<4.00%",
+          "min_era_ann=2.12%<2.50%",
+          "min_cal=0.52<0.70",
+          "t=1.33(15:0.96,21:0.92)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 46,
+        "trades_per_yr": 14.9,
+        "wr": 43.5,
+        "pf": 1.43,
+        "net": 302.6,
+        "ann_pips": 97.7,
+        "max_dd": 175.0,
+        "t": 0.96,
+        "ex3": 10.7,
+        "ann_return_pct": 2.39,
+        "total_return_pct": 7.41,
+        "max_dd_pct": 4.29,
+        "calmar": 0.56,
+        "avg_lot": 0.107,
+        "max_lot_used": 0.17
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 69,
+        "trades_per_yr": 17.9,
+        "wr": 43.5,
+        "pf": 1.31,
+        "net": 332.3,
+        "ann_pips": 86.4,
+        "max_dd": 165.4,
+        "t": 0.92,
+        "ex3": 51.1,
+        "ann_return_pct": 2.12,
+        "total_return_pct": 8.14,
+        "max_dd_pct": 4.05,
+        "calmar": 0.52,
+        "avg_lot": 0.159,
+        "max_lot_used": 0.27
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 115,
+        "trades_per_yr": 16.6,
+        "wr": 43.5,
+        "pf": 1.36,
+        "net": 634.9,
+        "ann_pips": 91.5,
+        "max_dd": 175.0,
+        "t": 1.33,
+        "ex3": 342.2,
+        "ann_return_pct": 2.24,
+        "total_return_pct": 15.56,
+        "max_dd_pct": 4.29,
+        "calmar": 0.52,
+        "avg_lot": 0.138,
+        "max_lot_used": 0.27
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWSC_NT_M720_06_05_0001",
+      "symbol": "NZDCHF",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_NT_M720",
+      "tf": 720,
+      "enable_trail": false,
+      "components": [
+        {
+          "family": "DWS_06",
+          "tf": 1440,
+          "params": {
+            "pb_mode": "ema20_pb",
+            "w1_ema": 8,
+            "dir_mode": "short_only",
+            "exit_mode": "ind_exit",
+            "sl_m": 1.7,
+            "tp_m": 4.0,
+            "max_hold": 12,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_05",
+          "tf": 720,
+          "params": {
+            "kc_key": "18",
+            "regime": "tr_only",
+            "er_th": 0.34,
+            "dir_mode": "both",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.7,
+            "tp_m": 4.2,
+            "max_hold": 24,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.55,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.92,
+        "worst_dd_pct": 3.48,
+        "worst_calmar": 0.55,
+        "min_trades_per_yr": 9.0,
+        "avg_trades_per_yr": 10.2,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.92%<4.00%",
+          "min_era_ann=1.24%<2.50%",
+          "min_cal=0.44<0.70",
+          "min_tpy=9.0<9.5",
+          "t=1.28(15:0.58,21:1.17)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 28,
+        "trades_per_yr": 9.0,
+        "wr": 39.3,
+        "pf": 1.3,
+        "net": 157.2,
+        "ann_pips": 50.8,
+        "max_dd": 114.8,
+        "t": 0.58,
+        "ex3": -128.3,
+        "ann_return_pct": 1.24,
+        "total_return_pct": 3.85,
+        "max_dd_pct": 2.81,
+        "calmar": 0.44,
+        "avg_lot": 0.087,
+        "max_lot_used": 0.17
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 44,
+        "trades_per_yr": 11.4,
+        "wr": 43.2,
+        "pf": 1.51,
+        "net": 387.4,
+        "ann_pips": 100.7,
+        "max_dd": 142.1,
+        "t": 1.17,
+        "ex3": 100.1,
+        "ann_return_pct": 2.47,
+        "total_return_pct": 9.49,
+        "max_dd_pct": 3.48,
+        "calmar": 0.71,
+        "avg_lot": 0.108,
+        "max_lot_used": 0.18
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 72,
+        "trades_per_yr": 10.4,
+        "wr": 41.7,
+        "pf": 1.42,
+        "net": 544.6,
+        "ann_pips": 78.4,
+        "max_dd": 142.1,
+        "t": 1.28,
+        "ex3": 254.4,
+        "ann_return_pct": 1.92,
+        "total_return_pct": 13.34,
+        "max_dd_pct": 3.48,
+        "calmar": 0.55,
+        "avg_lot": 0.099,
+        "max_lot_used": 0.18
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWSC_NT_M720_05_06_0103",
+      "symbol": "NZDCHF",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_NT_M720",
+      "tf": 720,
+      "enable_trail": false,
+      "components": [
+        {
+          "family": "DWS_05",
+          "tf": 720,
+          "params": {
+            "kc_key": "18",
+            "regime": "tr_only",
+            "er_th": 0.34,
+            "dir_mode": "both",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.7,
+            "tp_m": 4.2,
+            "max_hold": 24,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_06",
+          "tf": 720,
+          "params": {
+            "pb_mode": "ema20_pb",
+            "w1_ema": 5,
+            "dir_mode": "short_only",
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.6,
+            "tp_m": 3.8,
+            "max_hold": 22,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.44,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.52,
+        "worst_dd_pct": 5.19,
+        "worst_calmar": 0.29,
+        "min_trades_per_yr": 14.5,
+        "avg_trades_per_yr": 16.1,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.52%<4.00%",
+          "min_era_ann=1.46%<2.50%",
+          "min_cal=0.30<0.70",
+          "t=0.88(15:0.62,21:0.62)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 45,
+        "trades_per_yr": 14.5,
+        "wr": 40.0,
+        "pf": 1.26,
+        "net": 200.0,
+        "ann_pips": 64.6,
+        "max_dd": 211.9,
+        "t": 0.62,
+        "ex3": -91.8,
+        "ann_return_pct": 1.58,
+        "total_return_pct": 4.9,
+        "max_dd_pct": 5.19,
+        "calmar": 0.3,
+        "avg_lot": 0.108,
+        "max_lot_used": 0.17
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 68,
+        "trades_per_yr": 17.7,
+        "wr": 42.6,
+        "pf": 1.2,
+        "net": 229.3,
+        "ann_pips": 59.6,
+        "max_dd": 167.5,
+        "t": 0.62,
+        "ex3": -55.7,
+        "ann_return_pct": 1.46,
+        "total_return_pct": 5.62,
+        "max_dd_pct": 4.1,
+        "calmar": 0.36,
+        "avg_lot": 0.16,
+        "max_lot_used": 0.27
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 113,
+        "trades_per_yr": 16.3,
+        "wr": 41.6,
+        "pf": 1.22,
+        "net": 429.4,
+        "ann_pips": 61.8,
+        "max_dd": 211.9,
+        "t": 0.88,
+        "ex3": 136.3,
+        "ann_return_pct": 1.52,
+        "total_return_pct": 10.52,
+        "max_dd_pct": 5.19,
+        "calmar": 0.29,
+        "avg_lot": 0.139,
+        "max_lot_used": 0.27
+      }
+    }
+  ],
+  "finalists": [
+    {
+      "candidate_id": "NZDCHF_DWSC_TR_M720_05_04_0102",
+      "symbol": "NZDCHF",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_TR_M720",
+      "tf": 720,
+      "enable_trail": true,
+      "components": [
+        {
+          "family": "DWS_05",
+          "tf": 720,
+          "params": {
+            "kc_key": "18",
+            "regime": "tr_only",
+            "er_th": 0.34,
+            "dir_mode": "both",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.7,
+            "tp_m": 4.2,
+            "max_hold": 24,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_04",
+          "tf": 720,
+          "params": {
+            "w1_ema": 5,
+            "st_th": 0.65,
+            "conf_mode": "candle_turn",
+            "dir_mode": "short_only",
+            "exit_mode": "ind_exit",
+            "sl_m": 1.7,
+            "tp_m": 3.6,
+            "max_hold": 20,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "SWING_DISC_STRICT",
+      "swing_disc_score": 0.54,
+      "disc_score": 0.0,
+      "diag_score": 0.42,
+      "disc_viability": {
+        "comb_ann_return_pct": 2.29,
+        "worst_dd_pct": 5.06,
+        "worst_calmar": 0.45,
+        "min_trades_per_yr": 9.9,
+        "avg_trades_per_yr": 11.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=2.29%<4.00%",
+          "min_era_ann=1.45%<2.50%",
+          "min_cal=0.29<0.70",
+          "t=1.64(15:0.61,21:1.80)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 42,
+        "trades_per_yr": 13.6,
+        "wr": 47.6,
+        "pf": 1.24,
+        "net": 182.9,
+        "ann_pips": 59.1,
+        "max_dd": 206.4,
+        "t": 0.61,
+        "ex3": -109.0,
+        "ann_return_pct": 1.45,
+        "total_return_pct": 4.48,
+        "max_dd_pct": 5.06,
+        "calmar": 0.29,
+        "avg_lot": 0.111,
+        "max_lot_used": 0.17
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 38,
+        "trades_per_yr": 9.9,
+        "wr": 57.9,
+        "pf": 1.97,
+        "net": 467.2,
+        "ann_pips": 121.5,
+        "max_dd": 135.8,
+        "t": 1.8,
+        "ex3": 229.8,
+        "ann_return_pct": 2.98,
+        "total_return_pct": 11.45,
+        "max_dd_pct": 3.33,
+        "calmar": 0.89,
+        "avg_lot": 0.156,
+        "max_lot_used": 0.25
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 80,
+        "trades_per_yr": 11.5,
+        "wr": 52.5,
+        "pf": 1.52,
+        "net": 650.1,
+        "ann_pips": 93.6,
+        "max_dd": 206.4,
+        "t": 1.64,
+        "ex3": 357.4,
+        "ann_return_pct": 2.29,
+        "total_return_pct": 15.93,
+        "max_dd_pct": 5.06,
+        "calmar": 0.45,
+        "avg_lot": 0.132,
+        "max_lot_used": 0.25
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 32,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 20,
+        "trades_per_yr": 10.4,
+        "wr": 35.0,
+        "pf": 0.71,
+        "net": -126.0,
+        "ann_pips": -65.5,
+        "max_dd": 188.7,
+        "t": -0.68,
+        "ex3": -320.2,
+        "ann_return_pct": -1.6,
+        "total_return_pct": -3.09,
+        "max_dd_pct": 4.62,
+        "calmar": 0.0,
+        "avg_lot": 0.106,
+        "max_lot_used": 0.13
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 20,
+        "trades_per_yr": 10.4,
+        "wr": 35.0,
+        "pf": 0.69,
+        "net": -132.9,
+        "ann_pips": -69.1,
+        "max_dd": 194.9,
+        "t": -0.72,
+        "ex3": -325.8,
+        "ann_return_pct": -1.69,
+        "total_return_pct": -3.26,
+        "max_dd_pct": 4.77,
+        "calmar": 0.0,
+        "avg_lot": 0.106,
+        "max_lot_used": 0.13
+      },
+      "holdout_15_19_ts": [
+        1470909600287,
+        1476871200130,
+        1480500000013,
+        1480932000699,
+        1484906400492,
+        1485424800113,
+        1488535200266,
+        1494453600061,
+        1495188000038,
+        1496959200088,
+        1498168800097,
+        1498557600158,
+        1501495202476,
+        1502272800270,
+        1505988000534,
+        1510912800100,
+        1513072800167,
+        1522922400204,
+        1524564000333,
+        1526421600194
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 14,
+        "trades_per_yr": 7.3,
+        "wr": 21.4,
+        "pf": 0.29,
+        "net": -251.2,
+        "ann_pips": -130.6,
+        "max_dd": 312.9,
+        "t": -2.17,
+        "ex3": -353.7,
+        "ann_return_pct": -3.2,
+        "total_return_pct": -6.16,
+        "max_dd_pct": 7.66,
+        "calmar": 0.0,
+        "avg_lot": 0.148,
+        "max_lot_used": 0.19
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 14,
+        "trades_per_yr": 7.3,
+        "wr": 21.4,
+        "pf": 0.23,
+        "net": -323.2,
+        "ann_pips": -168.1,
+        "max_dd": 347.3,
+        "t": -2.69,
+        "ex3": -422.4,
+        "ann_return_pct": -4.12,
+        "total_return_pct": -7.92,
+        "max_dd_pct": 8.51,
+        "calmar": 0.0,
+        "avg_lot": 0.148,
+        "max_lot_used": 0.19
+      },
+      "holdout_21_26_ts": [
+        1671616800058,
+        1674554400116,
+        1675677600656,
+        1683280801703,
+        1692093600667,
+        1695808800226,
+        1697018400047,
+        1698919200032,
+        1703757600106,
+        1707386400189,
+        1707732000814,
+        1716199200464,
+        1716372001152,
+        1717063200639
+      ],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": -2.4,
+        "worst_dd_pct": 7.66,
+        "worst_calmar": 0.0,
+        "min_trades_per_yr": 7.3,
+        "avg_trades_per_yr": 8.8,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=-2.40%<5.00%",
+          "min_era_ann=-3.20%<3.00%",
+          "min_calmar=0.00<0.80",
+          "min_pf=0.29<1.12",
+          "min_tr=14<30",
+          "stress_13x_neg"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": -2.4,
+        "min_era_ann_return_pct": -3.2,
+        "worst_dd_pct": 7.66,
+        "worst_calmar": 0.0,
+        "min_pf": 0.29,
+        "min_trades": 14,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=-2.40%<5.00%",
+          "min_era_ann=-3.20%<3.00%",
+          "worst_calmar=0.00<0.80",
+          "min_pf=0.29<1.15",
+          "min_tr=14<15",
+          "stress_both_pos=False"
+        ]
+      }
+    },
+    {
+      "candidate_id": "NZDCHF_DWSC_TR_M720_06_05_0001",
+      "symbol": "NZDCHF",
+      "family": "DWS_COMP",
+      "family_name": "DWS_COMPOSITE_2X_TR_M720",
+      "tf": 720,
+      "enable_trail": true,
+      "components": [
+        {
+          "family": "DWS_06",
+          "tf": 1440,
+          "params": {
+            "pb_mode": "ema20_pb",
+            "w1_ema": 8,
+            "dir_mode": "short_only",
+            "exit_mode": "ind_exit",
+            "sl_m": 1.7,
+            "tp_m": 4.0,
+            "max_hold": 12,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        },
+        {
+          "family": "DWS_05",
+          "tf": 720,
+          "params": {
+            "kc_key": "18",
+            "regime": "tr_only",
+            "er_th": 0.34,
+            "dir_mode": "both",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.7,
+            "tp_m": 4.2,
+            "max_hold": 24,
+            "roll_flat": -1,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 95.0
+          }
+        }
+      ],
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 1.23,
+      "disc_viability": {
+        "comb_ann_return_pct": 1.97,
+        "worst_dd_pct": 3.1,
+        "worst_calmar": 0.64,
+        "min_trades_per_yr": 9.4,
+        "avg_trades_per_yr": 10.8,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=1.97%<4.00%",
+          "min_era_ann=1.78%<2.50%",
+          "min_cal=0.69<0.70",
+          "min_tpy=9.4<9.5",
+          "t=1.35(15:0.85,21:1.04)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 29,
+        "trades_per_yr": 9.4,
+        "wr": 41.4,
+        "pf": 1.47,
+        "net": 224.9,
+        "ann_pips": 72.6,
+        "max_dd": 104.9,
+        "t": 0.85,
+        "ex3": -60.6,
+        "ann_return_pct": 1.78,
+        "total_return_pct": 5.51,
+        "max_dd_pct": 2.57,
+        "calmar": 0.69,
+        "avg_lot": 0.086,
+        "max_lot_used": 0.17
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 47,
+        "trades_per_yr": 12.2,
+        "wr": 40.4,
+        "pf": 1.45,
+        "net": 334.7,
+        "ann_pips": 87.0,
+        "max_dd": 126.5,
+        "t": 1.04,
+        "ex3": 48.6,
+        "ann_return_pct": 2.13,
+        "total_return_pct": 8.2,
+        "max_dd_pct": 3.1,
+        "calmar": 0.69,
+        "avg_lot": 0.106,
+        "max_lot_used": 0.18
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 76,
+        "trades_per_yr": 10.9,
+        "wr": 40.8,
+        "pf": 1.46,
+        "net": 559.6,
+        "ann_pips": 80.6,
+        "max_dd": 126.5,
+        "t": 1.35,
+        "ex3": 269.8,
+        "ann_return_pct": 1.97,
+        "total_return_pct": 13.71,
+        "max_dd_pct": 3.1,
+        "calmar": 0.64,
+        "avg_lot": 0.098,
+        "max_lot_used": 0.18
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 27,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 9,
+        "trades_per_yr": 4.7,
+        "wr": 22.2,
+        "pf": 0.57,
+        "net": -79.3,
+        "ann_pips": -41.2,
+        "max_dd": 135.9,
+        "t": -0.63,
+        "ex3": -176.3,
+        "ann_return_pct": -1.01,
+        "total_return_pct": -1.94,
+        "max_dd_pct": 3.33,
+        "calmar": 0.0,
+        "avg_lot": 0.103,
+        "max_lot_used": 0.13
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 9,
+        "trades_per_yr": 4.7,
+        "wr": 22.2,
+        "pf": 0.56,
+        "net": -82.5,
+        "ann_pips": -42.9,
+        "max_dd": 137.8,
+        "t": -0.66,
+        "ex3": -178.1,
+        "ann_return_pct": -1.05,
+        "total_return_pct": -2.02,
+        "max_dd_pct": 3.38,
+        "calmar": 0.0,
+        "avg_lot": 0.103,
+        "max_lot_used": 0.13
+      },
+      "holdout_15_19_ts": [
+        1472724000397,
+        1480500000013,
+        1488535200266,
+        1494453600061,
+        1495749600068,
+        1502272800270,
+        1513072800167,
+        1524564000333,
+        1526421600194
+      ],
+      "holdout_15_19_tr": [
+        [
+          1473627635284,
+          -0.2928
+        ],
+        [
+          1480587060328,
+          -0.9277
+        ],
+        [
+          1489673507254,
+          2.2472
+        ],
+        [
+          1495620000105,
+          0.3599
+        ],
+        [
+          1496181600071,
+          -0.8389
+        ],
+        [
+          1502748000239,
+          -0.3299
+        ],
+        [
+          1513720800102,
+          -0.2308
+        ],
+        [
+          1525347591146,
+          -0.9735
+        ],
+        [
+          1526522847401,
+          -0.956
+        ]
+      ],
+      "holdout_15_19_stress_tr": [
+        [
+          1473627635284,
+          -0.317
+        ],
+        [
+          1480586424943,
+          -0.9269
+        ],
+        [
+          1489673509469,
+          2.2464
+        ],
+        [
+          1495620000105,
+          0.3516
+        ],
+        [
+          1496181600071,
+          -0.8493
+        ],
+        [
+          1502748000239,
+          -0.3429
+        ],
+        [
+          1513720800102,
+          -0.2567
+        ],
+        [
+          1525342806161,
+          -0.9756
+        ],
+        [
+          1526522733973,
+          -0.9507
+        ]
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 8,
+        "trades_per_yr": 4.2,
+        "wr": 25.0,
+        "pf": 0.89,
+        "net": -15.3,
+        "ann_pips": -7.9,
+        "max_dd": 101.4,
+        "t": -0.12,
+        "ex3": -135.5,
+        "ann_return_pct": -0.19,
+        "total_return_pct": -0.37,
+        "max_dd_pct": 2.48,
+        "calmar": 0.0,
+        "avg_lot": 0.139,
+        "max_lot_used": 0.18
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 8,
+        "trades_per_yr": 4.2,
+        "wr": 25.0,
+        "pf": 0.68,
+        "net": -58.6,
+        "ann_pips": -30.5,
+        "max_dd": 108.0,
+        "t": -0.43,
+        "ex3": -177.9,
+        "ann_return_pct": -0.75,
+        "total_return_pct": -1.44,
+        "max_dd_pct": 2.65,
+        "calmar": 0.0,
+        "avg_lot": 0.139,
+        "max_lot_used": 0.18
+      },
+      "holdout_21_26_ts": [
+        1671616800058,
+        1675677600656,
+        1683280801703,
+        1695290400164,
+        1698919200032,
+        1703757600106,
+        1707904801759,
+        1716372001152
+      ],
+      "holdout_21_26_tr": [
+        [
+          1672999200102,
+          -0.1351
+        ],
+        [
+          1677060000226,
+          0.7582
+        ],
+        [
+          1683885600380,
+          -0.8207
+        ],
+        [
+          1695954753098,
+          2.3089
+        ],
+        [
+          1699351200096,
+          -0.12
+        ],
+        [
+          1703797638514,
+          -0.9251
+        ],
+        [
+          1709114401480,
+          -0.5043
+        ],
+        [
+          1717051030272,
+          -0.9356
+        ]
+      ],
+      "holdout_21_26_stress_tr": [
+        [
+          1672617048703,
+          -1.0146
+        ],
+        [
+          1677060000226,
+          0.7473
+        ],
+        [
+          1683885600380,
+          -0.8299
+        ],
+        [
+          1695954764093,
+          2.3066
+        ],
+        [
+          1699351200096,
+          -0.1317
+        ],
+        [
+          1703797530597,
+          -0.9253
+        ],
+        [
+          1709114401480,
+          -0.5172
+        ],
+        [
+          1716411901907,
+          -1.071
+        ]
+      ],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": -0.6,
+        "worst_dd_pct": 3.33,
+        "worst_calmar": 0.0,
+        "min_trades_per_yr": 4.2,
+        "avg_trades_per_yr": 4.5,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=-0.60%<5.00%",
+          "min_era_ann=-1.01%<3.00%",
+          "min_calmar=0.00<0.80",
+          "min_pf=0.57<1.12",
+          "min_tr=8<30",
+          "stress_13x_neg"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": -0.6,
+        "min_era_ann_return_pct": -1.01,
+        "worst_dd_pct": 3.33,
+        "worst_calmar": 0.0,
+        "min_pf": 0.57,
+        "min_trades": 8,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=-0.60%<5.00%",
+          "min_era_ann=-1.01%<3.00%",
+          "worst_calmar=0.00<0.80",
+          "min_pf=0.57<1.15",
+          "min_tr=8<15",
+          "stress_both_pos=False"
+        ]
+      },
+      "rendered_code": "#!/usr/bin/env python3\n\"\"\"Standalone Causal NY-Close Daily/Weekly Swing Strategy: NZDCHF_DWSC_TR_M720_06_05_0001 (NZDCHF)\"\"\"\nfrom __future__ import annotations\n\nfrom typing import Any, Dict, List, Optional, Tuple\nimport numpy as np\nfrom tick_engine.core.causal_bars import build_causal_time_bars\nfrom tick_engine.core.config import PIP_SIZES, PIP_VALUES_USD\nfrom ta_edge_sop.four_frontiers.daily_weekly_swing_fx_miner import (\n    build_dws_ctx_from_m15,\n    compute_dws_composite_signals,\n    compute_dws_signals,\n    precompute_dws_indicators,\n)\n\nCOMPONENTS: List[Dict[str, Any]] = [{'family': 'DWS_06', 'tf': 1440, 'params': {'pb_mode': 'ema20_pb', 'w1_ema': 8, 'dir_mode': 'short_only', 'exit_mode': 'ind_exit', 'sl_m': 1.7, 'tp_m': 4.0, 'max_hold': 12, 'roll_flat': -1, 'sizing_mode': 'atr_norm', 'target_risk_usd': 95.0}}, {'family': 'DWS_05', 'tf': 720, 'params': {'kc_key': '18', 'regime': 'tr_only', 'er_th': 0.34, 'dir_mode': 'both', 'exit_mode': 'chandelier_22', 'sl_m': 1.7, 'tp_m': 4.2, 'max_hold': 24, 'roll_flat': -1, 'sizing_mode': 'atr_norm', 'target_risk_usd': 95.0}}]\nENABLE_TRAIL = True\n\n\nclass DwsSwingStrategy:\n    name = 'NZDCHF_DWSC_TR_M720_06_05_0001'\n    tf_min = 720\n    max_spread = 3.5\n    sizing_mode = \"atr_norm\"\n    target_risk_usd = 95.0\n    min_lot = 0.01\n    max_lot = 0.5\n    rollover_flat = -1\n\n    def __init__(self, symbol: str = \"NZDCHF\", asset: Optional[str] = None, pip_size: Optional[float] = None, **kwargs):\n        self.symbol = (asset or symbol or \"NZDCHF\").upper()\n        self.pip_size = float(pip_size if pip_size is not None else PIP_SIZES.get(self.symbol, 0.0001))\n\n    def compute_lots(self, sl_pips: float) -> float:\n        pv = float(PIP_VALUES_USD.get(self.symbol, 10.0))\n        return float(np.round(np.clip(self.target_risk_usd / (max(float(sl_pips), 25.0) * pv), self.min_lot, self.max_lot), 2))\n\n    def generate_signals(self, ticks: np.ndarray) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:\n        n_ticks = len(ticks)\n        sigs = np.zeros(n_ticks, dtype=np.int8)\n        sl_arr = np.zeros(n_ticks, dtype=np.float64)\n        tp_arr = np.zeros(n_ticks, dtype=np.float64)\n        if n_ticks == 0:\n            return sigs, sl_arr, tp_arr\n        ps = self.pip_size\n        last_tick_ts = int(ticks[\"timestamp\"][-1])\n        m15_bars = build_causal_time_bars(ticks, timeframe_min=15, pip_size=ps)\n        if m15_bars.empty:\n            return sigs, sl_arr, tp_arr\n        ctx = build_dws_ctx_from_m15(m15_bars, self.symbol, self.tf_min, ps, last_tick_ts=last_tick_ts)\n        if ctx is None or int(ctx[\"n\"]) < 12:\n            return sigs, sl_arr, tp_arr\n        bms = ctx[\"cm\"]\n        tf_map: Dict[int, Tuple[Dict[str, Any], Dict[str, Any]]] = {}\n        for comp in COMPONENTS:\n            c_tf = int(comp[\"tf\"])\n            if c_tf not in tf_map:\n                c_ctx = ctx if c_tf == self.tf_min else build_dws_ctx_from_m15(\n                    m15_bars, self.symbol, c_tf, ps, last_tick_ts=last_tick_ts\n                )\n                if c_ctx is None:\n                    return sigs, sl_arr, tp_arr\n                tf_map[c_tf] = (c_ctx, precompute_dws_indicators(c_ctx))\n        bar_sigs, bar_sl, bar_tp = compute_dws_composite_signals(\n            ctx, COMPONENTS, self.max_spread, tf_map=tf_map,\n            enable_trail=ENABLE_TRAIL, allow_last_entry=True\n        )\n        tick_ts = ticks[\"timestamp\"]\n        t_bid = ticks[\"bid\"]\n        t_ask = ticks[\"ask\"]\n        for bi in np.where(bar_sigs != 0)[0]:\n            ti = int(np.searchsorted(tick_ts, bms[bi], side=\"left\"))\n            if 0 <= ti < n_ticks:\n                bs = bar_sigs[bi]\n                if bs == 2 or ((t_ask[ti] - t_bid[ti]) / ps <= self.max_spread):\n                    sigs[ti] = bs\n                    sl_arr[ti] = bar_sl[bi]\n                    tp_arr[ti] = bar_tp[bi]\n        return sigs, sl_arr, tp_arr\n\n\nStrategy = DwsSwingStrategy\n"
+    },
+    {
+      "candidate_id": "NZDCHF_DWS_06_M720_0004",
+      "symbol": "NZDCHF",
+      "family": "DWS_06",
+      "family_name": "ASYM_WEEKLY_DRIFT_PULLBACK",
+      "tf": 720,
+      "params": {
+        "pb_mode": "ema20_pb",
+        "w1_ema": 5,
+        "dir_mode": "short_only",
+        "exit_mode": "be_ratchet",
+        "sl_m": 1.6,
+        "tp_m": 3.8,
+        "max_hold": 22,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 3,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.04,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.55,
+        "worst_dd_pct": 5.57,
+        "worst_calmar": 0.1,
+        "min_trades_per_yr": 11.3,
+        "avg_trades_per_yr": 13.6,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.55%<4.00%",
+          "min_era_ann=0.39%<2.50%",
+          "min_cal=0.10<0.70",
+          "min_pf=1.06<1.12",
+          "ex3<=0",
+          "t=0.37(15:0.37,21:0.18)",
+          "dir(L:0t/0.00,S:96t/1.10)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 35,
+        "trades_per_yr": 11.3,
+        "wr": 40.0,
+        "pf": 1.17,
+        "net": 96.0,
+        "ann_pips": 31.0,
+        "max_dd": 227.4,
+        "t": 0.37,
+        "ex3": -177.3,
+        "ann_return_pct": 0.76,
+        "total_return_pct": 2.35,
+        "max_dd_pct": 5.57,
+        "calmar": 0.14,
+        "avg_lot": 0.105,
+        "max_lot_used": 0.17
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 61,
+        "trades_per_yr": 15.9,
+        "wr": 41.0,
+        "pf": 1.06,
+        "net": 61.1,
+        "ann_pips": 15.9,
+        "max_dd": 155.2,
+        "t": 0.18,
+        "ex3": -216.4,
+        "ann_return_pct": 0.39,
+        "total_return_pct": 1.5,
+        "max_dd_pct": 3.8,
+        "calmar": 0.1,
+        "avg_lot": 0.162,
+        "max_lot_used": 0.27
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 96,
+        "trades_per_yr": 13.8,
+        "wr": 40.6,
+        "pf": 1.1,
+        "net": 157.1,
+        "ann_pips": 22.6,
+        "max_dd": 227.4,
+        "t": 0.37,
+        "ex3": -120.5,
+        "ann_return_pct": 0.55,
+        "total_return_pct": 3.85,
+        "max_dd_pct": 5.57,
+        "calmar": 0.1,
+        "avg_lot": 0.141,
+        "max_lot_used": 0.27
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 19,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 17,
+        "trades_per_yr": 8.8,
+        "wr": 35.3,
+        "pf": 0.6,
+        "net": -136.7,
+        "ann_pips": -71.1,
+        "max_dd": 136.7,
+        "t": -0.88,
+        "ex3": -296.0,
+        "ann_return_pct": -1.74,
+        "total_return_pct": -3.35,
+        "max_dd_pct": 3.35,
+        "calmar": 0.0,
+        "avg_lot": 0.114,
+        "max_lot_used": 0.14
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 17,
+        "trades_per_yr": 8.8,
+        "wr": 35.3,
+        "pf": 0.57,
+        "net": -149.2,
+        "ann_pips": -77.6,
+        "max_dd": 149.2,
+        "t": -0.96,
+        "ex3": -307.4,
+        "ann_return_pct": -1.9,
+        "total_return_pct": -3.66,
+        "max_dd_pct": 3.66,
+        "calmar": 0.0,
+        "avg_lot": 0.114,
+        "max_lot_used": 0.14
+      },
+      "holdout_15_19_ts": [
+        1475056805234,
+        1489658400143,
+        1490090400233,
+        1491300000825,
+        1493719200509,
+        1495749600068,
+        1502791200319,
+        1504692000116,
+        1507240800079,
+        1509357600406,
+        1510567200601,
+        1517997600159,
+        1518429600560,
+        1526983200168,
+        1527156001150,
+        1527588000102,
+        1527760800218
+      ],
+      "holdout_15_19_tr": [
+        [
+          1475543145144,
+          -0.9289
+        ],
+        [
+          1489957234186,
+          -0.2059
+        ],
+        [
+          1490738400096,
+          0.8639
+        ],
+        [
+          1492117501392,
+          -0.9958
+        ],
+        [
+          1493978400214,
+          0.8404
+        ],
+        [
+          1495828057476,
+          -0.9504
+        ],
+        [
+          1503309601207,
+          -0.0476
+        ],
+        [
+          1505201181273,
+          -0.9277
+        ],
+        [
+          1507802404314,
+          0.2637
+        ],
+        [
+          1509521212098,
+          -0.9207
+        ],
+        [
+          1510906835424,
+          2.2001
+        ],
+        [
+          1518386643689,
+          0.4578
+        ],
+        [
+          1519124049430,
+          -0.9661
+        ],
+        [
+          1527112800042,
+          0.4214
+        ],
+        [
+          1527506848243,
+          -0.9809
+        ],
+        [
+          1527717600798,
+          -0.5194
+        ],
+        [
+          1528287323543,
+          -0.9522
+        ]
+      ],
+      "holdout_15_19_stress_tr": [
+        [
+          1475543144779,
+          -0.9318
+        ],
+        [
+          1489957234186,
+          -0.2454
+        ],
+        [
+          1490738400096,
+          0.8458
+        ],
+        [
+          1492117501392,
+          -1.0712
+        ],
+        [
+          1493978400214,
+          0.8297
+        ],
+        [
+          1495825184260,
+          -0.9505
+        ],
+        [
+          1503309601207,
+          -0.0569
+        ],
+        [
+          1505201163897,
+          -0.927
+        ],
+        [
+          1507802404314,
+          0.2511
+        ],
+        [
+          1509520745950,
+          -0.9205
+        ],
+        [
+          1510907255167,
+          2.2008
+        ],
+        [
+          1518386643689,
+          0.4159
+        ],
+        [
+          1519123875927,
+          -0.9672
+        ],
+        [
+          1527112800042,
+          0.3756
+        ],
+        [
+          1527506671587,
+          -0.9804
+        ],
+        [
+          1527717600798,
+          -0.5393
+        ],
+        [
+          1528146243119,
+          -0.9849
+        ]
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 15,
+        "trades_per_yr": 7.8,
+        "wr": 33.3,
+        "pf": 0.71,
+        "net": -100.4,
+        "ann_pips": -52.2,
+        "max_dd": 200.7,
+        "t": -0.55,
+        "ex3": -323.3,
+        "ann_return_pct": -1.28,
+        "total_return_pct": -2.46,
+        "max_dd_pct": 4.92,
+        "calmar": 0.0,
+        "avg_lot": 0.14,
+        "max_lot_used": 0.19
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 15,
+        "trades_per_yr": 7.8,
+        "wr": 20.0,
+        "pf": 0.41,
+        "net": -270.1,
+        "ann_pips": -140.5,
+        "max_dd": 278.5,
+        "t": -1.47,
+        "ex3": -455.1,
+        "ann_return_pct": -3.44,
+        "total_return_pct": -6.62,
+        "max_dd_pct": 6.82,
+        "calmar": 0.0,
+        "avg_lot": 0.14,
+        "max_lot_used": 0.19
+      },
+      "holdout_21_26_ts": [
+        1672135200402,
+        1676368800157,
+        1677492000139,
+        1678096800144,
+        1678960800066,
+        1682676000188,
+        1687773604187,
+        1689328800042,
+        1690279200022,
+        1692784800246,
+        1693908000174,
+        1713866400112,
+        1718186400882,
+        1723629601645,
+        1728986400349
+      ],
+      "holdout_21_26_tr": [
+        [
+          1673431200269,
+          -0.3198
+        ],
+        [
+          1677146400364,
+          -0.1263
+        ],
+        [
+          1677646894974,
+          -0.991
+        ],
+        [
+          1678459622867,
+          2.2993
+        ],
+        [
+          1679002126189,
+          -0.9203
+        ],
+        [
+          1682888640510,
+          -1.1067
+        ],
+        [
+          1688119201226,
+          0.4276
+        ],
+        [
+          1689967021401,
+          2.2101
+        ],
+        [
+          1690797600051,
+          0.033
+        ],
+        [
+          1692824642559,
+          -1.01
+        ],
+        [
+          1694034242685,
+          -0.9943
+        ],
+        [
+          1713906241417,
+          -1.002
+        ],
+        [
+          1718215199951,
+          -0.9852
+        ],
+        [
+          1724094000053,
+          -0.9253
+        ],
+        [
+          1730282400123,
+          0.9513
+        ]
+      ],
+      "holdout_21_26_stress_tr": [
+        [
+          1673215579366,
+          -0.9626
+        ],
+        [
+          1677146400364,
+          -0.1409
+        ],
+        [
+          1677645386322,
+          -0.9897
+        ],
+        [
+          1678459677228,
+          2.2988
+        ],
+        [
+          1679002126189,
+          -1.0472
+        ],
+        [
+          1682888640510,
+          -1.2931
+        ],
+        [
+          1688378400356,
+          -0.3404
+        ],
+        [
+          1689967091692,
+          2.2102
+        ],
+        [
+          1690797600051,
+          0.0225
+        ],
+        [
+          1692824641694,
+          -1.0953
+        ],
+        [
+          1694034242685,
+          -1.1674
+        ],
+        [
+          1713906241417,
+          -1.1453
+        ],
+        [
+          1718215199649,
+          -1.0418
+        ],
+        [
+          1724015400549,
+          -0.9855
+        ],
+        [
+          1729026378417,
+          -0.9409
+        ]
+      ],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": -1.51,
+        "worst_dd_pct": 4.92,
+        "worst_calmar": 0.0,
+        "min_trades_per_yr": 7.8,
+        "avg_trades_per_yr": 8.3,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=-1.51%<5.00%",
+          "min_era_ann=-1.74%<3.00%",
+          "min_calmar=0.00<0.80",
+          "min_pf=0.60<1.12",
+          "min_tr=15<30",
+          "stress_13x_neg"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": -1.51,
+        "min_era_ann_return_pct": -1.74,
+        "worst_dd_pct": 4.92,
+        "worst_calmar": 0.0,
+        "min_pf": 0.6,
+        "min_trades": 15,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=-1.51%<5.00%",
+          "min_era_ann=-1.74%<3.00%",
+          "worst_calmar=0.00<0.80",
+          "min_pf=0.60<1.15",
+          "stress_both_pos=False"
+        ]
+      },
+      "rendered_code": "#!/usr/bin/env python3\n\"\"\"Standalone Causal NY-Close Daily/Weekly Swing Strategy: NZDCHF_DWS_06_M720_0004 (NZDCHF)\"\"\"\nfrom __future__ import annotations\n\nfrom typing import Any, Dict, List, Optional, Tuple\nimport numpy as np\nfrom tick_engine.core.causal_bars import build_causal_time_bars\nfrom tick_engine.core.config import PIP_SIZES, PIP_VALUES_USD\nfrom ta_edge_sop.four_frontiers.daily_weekly_swing_fx_miner import (\n    build_dws_ctx_from_m15,\n    compute_dws_composite_signals,\n    compute_dws_signals,\n    precompute_dws_indicators,\n)\n\nFAMILY = 'DWS_06'\nPARAMS: Dict[str, Any] = {'pb_mode': 'ema20_pb', 'w1_ema': 5, 'dir_mode': 'short_only', 'exit_mode': 'be_ratchet', 'sl_m': 1.6, 'tp_m': 3.8, 'max_hold': 22, 'roll_flat': -1, 'sizing_mode': 'atr_norm', 'target_risk_usd': 95.0}\n\n\nclass DwsSwingStrategy:\n    name = 'NZDCHF_DWS_06_M720_0004'\n    tf_min = 720\n    max_spread = 3.5\n    sizing_mode = \"atr_norm\"\n    target_risk_usd = 95.0\n    min_lot = 0.01\n    max_lot = 0.5\n    rollover_flat = -1\n\n    def __init__(self, symbol: str = \"NZDCHF\", asset: Optional[str] = None, pip_size: Optional[float] = None, **kwargs):\n        self.symbol = (asset or symbol or \"NZDCHF\").upper()\n        self.pip_size = float(pip_size if pip_size is not None else PIP_SIZES.get(self.symbol, 0.0001))\n\n    def compute_lots(self, sl_pips: float) -> float:\n        pv = float(PIP_VALUES_USD.get(self.symbol, 10.0))\n        return float(np.round(np.clip(self.target_risk_usd / (max(float(sl_pips), 25.0) * pv), self.min_lot, self.max_lot), 2))\n\n    def generate_signals(self, ticks: np.ndarray) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:\n        n_ticks = len(ticks)\n        sigs = np.zeros(n_ticks, dtype=np.int8)\n        sl_arr = np.zeros(n_ticks, dtype=np.float64)\n        tp_arr = np.zeros(n_ticks, dtype=np.float64)\n        if n_ticks == 0:\n            return sigs, sl_arr, tp_arr\n        ps = self.pip_size\n        last_tick_ts = int(ticks[\"timestamp\"][-1])\n        m15_bars = build_causal_time_bars(ticks, timeframe_min=15, pip_size=ps)\n        if m15_bars.empty:\n            return sigs, sl_arr, tp_arr\n        ctx = build_dws_ctx_from_m15(m15_bars, self.symbol, self.tf_min, ps, last_tick_ts=last_tick_ts)\n        if ctx is None or int(ctx[\"n\"]) < 12:\n            return sigs, sl_arr, tp_arr\n        bms = ctx[\"cm\"]\n        ind = precompute_dws_indicators(ctx)\n        bar_sigs, bar_sl, bar_tp, _ = compute_dws_signals(\n            FAMILY, ind, PARAMS, self.max_spread, allow_last_entry=True\n        )\n        tick_ts = ticks[\"timestamp\"]\n        t_bid = ticks[\"bid\"]\n        t_ask = ticks[\"ask\"]\n        for bi in np.where(bar_sigs != 0)[0]:\n            ti = int(np.searchsorted(tick_ts, bms[bi], side=\"left\"))\n            if 0 <= ti < n_ticks:\n                bs = bar_sigs[bi]\n                if bs == 2 or ((t_ask[ti] - t_bid[ti]) / ps <= self.max_spread):\n                    sigs[ti] = bs\n                    sl_arr[ti] = bar_sl[bi]\n                    tp_arr[ti] = bar_tp[bi]\n        return sigs, sl_arr, tp_arr\n\n\nStrategy = DwsSwingStrategy\n"
+    },
+    {
+      "candidate_id": "NZDCHF_DWS_06_M1440_0024",
+      "symbol": "NZDCHF",
+      "family": "DWS_06",
+      "family_name": "ASYM_WEEKLY_DRIFT_PULLBACK",
+      "tf": 1440,
+      "params": {
+        "pb_mode": "rsi4_pb",
+        "w1_ema": 5,
+        "dir_mode": "both",
+        "exit_mode": "chandelier_22",
+        "sl_m": 1.8,
+        "tp_m": 4.5,
+        "max_hold": 12,
+        "roll_flat": -1,
+        "sizing_mode": "atr_norm",
+        "target_risk_usd": 95.0
+      },
+      "max_spread": 3.5,
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 95.0,
+      "min_lot": 0.01,
+      "max_lot": 0.5,
+      "pos_halves": 4,
+      "disc_tier": "REJECTED",
+      "swing_disc_tier": "REJECTED",
+      "swing_disc_score": 0.0,
+      "disc_score": 0.0,
+      "diag_score": 0.03,
+      "disc_viability": {
+        "comb_ann_return_pct": 0.53,
+        "worst_dd_pct": 4.09,
+        "worst_calmar": 0.13,
+        "min_trades_per_yr": 8.3,
+        "avg_trades_per_yr": 9.0,
+        "stress_both_pos": true,
+        "fail_reasons": [
+          "comb_ann=0.53%<4.00%",
+          "min_era_ann=0.36%<2.50%",
+          "min_cal=0.09<0.70",
+          "min_pf=1.10<1.12",
+          "min_tpy=8.3<9.5",
+          "ex3<=0",
+          "t=0.52(15:0.21,21:0.54)"
+        ]
+      },
+      "disc_15_19": {
+        "years": 3.0962,
+        "trades": 30,
+        "trades_per_yr": 9.7,
+        "wr": 50.0,
+        "pf": 1.1,
+        "net": 45.2,
+        "ann_pips": 14.6,
+        "max_dd": 166.9,
+        "t": 0.21,
+        "ex3": -186.5,
+        "ann_return_pct": 0.36,
+        "total_return_pct": 1.11,
+        "max_dd_pct": 4.09,
+        "calmar": 0.09,
+        "avg_lot": 0.067,
+        "max_lot_used": 0.1
+      },
+      "disc_21_26": {
+        "years": 3.8462,
+        "trades": 32,
+        "trades_per_yr": 8.3,
+        "wr": 43.8,
+        "pf": 1.26,
+        "net": 106.3,
+        "ann_pips": 27.6,
+        "max_dd": 119.7,
+        "t": 0.54,
+        "ex3": -105.1,
+        "ann_return_pct": 0.68,
+        "total_return_pct": 2.6,
+        "max_dd_pct": 2.93,
+        "calmar": 0.23,
+        "avg_lot": 0.098,
+        "max_lot_used": 0.15
+      },
+      "disc_combined": {
+        "years": 6.9423,
+        "trades": 62,
+        "trades_per_yr": 8.9,
+        "wr": 46.8,
+        "pf": 1.17,
+        "net": 151.5,
+        "ann_pips": 21.8,
+        "max_dd": 166.9,
+        "t": 0.52,
+        "ex3": -127.8,
+        "ann_return_pct": 0.53,
+        "total_return_pct": 3.71,
+        "max_dd_pct": 4.09,
+        "calmar": 0.13,
+        "avg_lot": 0.083,
+        "max_lot_used": 0.15
+      },
+      "smoke": {
+        "ok": true,
+        "emitted_signals": 16,
+        "tested_signals": 5,
+        "violations": 0
+      },
+      "holdout_15_19": {
+        "years": 1.9231,
+        "trades": 2,
+        "trades_per_yr": 1.0,
+        "wr": 100.0,
+        "pf": 99.0,
+        "net": 3.9,
+        "ann_pips": 2.0,
+        "max_dd": 0.0,
+        "t": 1.16,
+        "ex3": 3.9,
+        "ann_return_pct": 0.05,
+        "total_return_pct": 0.1,
+        "max_dd_pct": 0.0,
+        "calmar": 0.25,
+        "avg_lot": 0.065,
+        "max_lot_used": 0.07
+      },
+      "holdout_15_19_stress": {
+        "years": 1.9231,
+        "trades": 2,
+        "trades_per_yr": 1.0,
+        "wr": 50.0,
+        "pf": 2.51,
+        "net": 1.2,
+        "ann_pips": 0.6,
+        "max_dd": 0.8,
+        "t": 0.43,
+        "ex3": 1.2,
+        "ann_return_pct": 0.01,
+        "total_return_pct": 0.03,
+        "max_dd_pct": 0.02,
+        "calmar": 0.05,
+        "avg_lot": 0.065,
+        "max_lot_used": 0.07
+      },
+      "holdout_15_19_ts": [
+        1494453600061,
+        1498687200054
+      ],
+      "holdout_15_19_tr": [
+        [
+          1496005442931,
+          0.0887
+        ],
+        [
+          1498856398390,
+          0.0066
+        ]
+      ],
+      "holdout_15_19_stress_tr": [
+        [
+          1496005442931,
+          0.047
+        ],
+        [
+          1498856398390,
+          -0.0187
+        ]
+      ],
+      "holdout_21_26": {
+        "years": 1.9231,
+        "trades": 0,
+        "trades_per_yr": 0.0,
+        "wr": 0.0,
+        "pf": 0.0,
+        "net": 0.0,
+        "ann_pips": 0.0,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 0.0,
+        "ann_return_pct": 0.0,
+        "total_return_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "calmar": 0.0,
+        "avg_lot": 0.0,
+        "max_lot_used": 0.0
+      },
+      "holdout_21_26_stress": {
+        "years": 1.9231,
+        "trades": 0,
+        "trades_per_yr": 0.0,
+        "wr": 0.0,
+        "pf": 0.0,
+        "net": 0.0,
+        "ann_pips": 0.0,
+        "max_dd": 0.0,
+        "t": 0.0,
+        "ex3": 0.0,
+        "ann_return_pct": 0.0,
+        "total_return_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "calmar": 0.0,
+        "avg_lot": 0.0,
+        "max_lot_used": 0.0
+      },
+      "holdout_21_26_ts": [],
+      "holdout_21_26_tr": [],
+      "holdout_21_26_stress_tr": [],
+      "holdout_tier": "REJECTED",
+      "holdout_viability": {
+        "comb_ann_return_pct": 0.03,
+        "worst_dd_pct": 0.0,
+        "worst_calmar": 0.15,
+        "min_trades_per_yr": 0.0,
+        "avg_trades_per_yr": 0.5,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.03%<5.00%",
+          "min_era_ann=0.00%<3.00%",
+          "min_calmar=0.00<0.80",
+          "min_pf=0.00<1.12",
+          "min_tr=0<30",
+          "stress_13x_neg"
+        ]
+      },
+      "swing_tier": "REJECTED",
+      "swing_viability": {
+        "comb_ann_return_pct": 0.03,
+        "min_era_ann_return_pct": 0.0,
+        "worst_dd_pct": 0.0,
+        "worst_calmar": 0.15,
+        "min_pf": 0.0,
+        "min_trades": 0,
+        "stress_both_pos": false,
+        "fail_reasons": [
+          "comb_ann=0.03%<5.00%",
+          "min_era_ann=0.00%<3.00%",
+          "worst_calmar=0.15<0.80",
+          "min_pf=0.00<1.15",
+          "min_tr=0<15",
+          "stress_both_pos=False"
+        ]
+      },
+      "rendered_code": "#!/usr/bin/env python3\n\"\"\"Standalone Causal NY-Close Daily/Weekly Swing Strategy: NZDCHF_DWS_06_M1440_0024 (NZDCHF)\"\"\"\nfrom __future__ import annotations\n\nfrom typing import Any, Dict, List, Optional, Tuple\nimport numpy as np\nfrom tick_engine.core.causal_bars import build_causal_time_bars\nfrom tick_engine.core.config import PIP_SIZES, PIP_VALUES_USD\nfrom ta_edge_sop.four_frontiers.daily_weekly_swing_fx_miner import (\n    build_dws_ctx_from_m15,\n    compute_dws_composite_signals,\n    compute_dws_signals,\n    precompute_dws_indicators,\n)\n\nFAMILY = 'DWS_06'\nPARAMS: Dict[str, Any] = {'pb_mode': 'rsi4_pb', 'w1_ema': 5, 'dir_mode': 'both', 'exit_mode': 'chandelier_22', 'sl_m': 1.8, 'tp_m': 4.5, 'max_hold': 12, 'roll_flat': -1, 'sizing_mode': 'atr_norm', 'target_risk_usd': 95.0}\n\n\nclass DwsSwingStrategy:\n    name = 'NZDCHF_DWS_06_M1440_0024'\n    tf_min = 1440\n    max_spread = 3.5\n    sizing_mode = \"atr_norm\"\n    target_risk_usd = 95.0\n    min_lot = 0.01\n    max_lot = 0.5\n    rollover_flat = -1\n\n    def __init__(self, symbol: str = \"NZDCHF\", asset: Optional[str] = None, pip_size: Optional[float] = None, **kwargs):\n        self.symbol = (asset or symbol or \"NZDCHF\").upper()\n        self.pip_size = float(pip_size if pip_size is not None else PIP_SIZES.get(self.symbol, 0.0001))\n\n    def compute_lots(self, sl_pips: float) -> float:\n        pv = float(PIP_VALUES_USD.get(self.symbol, 10.0))\n        return float(np.round(np.clip(self.target_risk_usd / (max(float(sl_pips), 25.0) * pv), self.min_lot, self.max_lot), 2))\n\n    def generate_signals(self, ticks: np.ndarray) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:\n        n_ticks = len(ticks)\n        sigs = np.zeros(n_ticks, dtype=np.int8)\n        sl_arr = np.zeros(n_ticks, dtype=np.float64)\n        tp_arr = np.zeros(n_ticks, dtype=np.float64)\n        if n_ticks == 0:\n            return sigs, sl_arr, tp_arr\n        ps = self.pip_size\n        last_tick_ts = int(ticks[\"timestamp\"][-1])\n        m15_bars = build_causal_time_bars(ticks, timeframe_min=15, pip_size=ps)\n        if m15_bars.empty:\n            return sigs, sl_arr, tp_arr\n        ctx = build_dws_ctx_from_m15(m15_bars, self.symbol, self.tf_min, ps, last_tick_ts=last_tick_ts)\n        if ctx is None or int(ctx[\"n\"]) < 12:\n            return sigs, sl_arr, tp_arr\n        bms = ctx[\"cm\"]\n        ind = precompute_dws_indicators(ctx)\n        bar_sigs, bar_sl, bar_tp, _ = compute_dws_signals(\n            FAMILY, ind, PARAMS, self.max_spread, allow_last_entry=True\n        )\n        tick_ts = ticks[\"timestamp\"]\n        t_bid = ticks[\"bid\"]\n        t_ask = ticks[\"ask\"]\n        for bi in np.where(bar_sigs != 0)[0]:\n            ti = int(np.searchsorted(tick_ts, bms[bi], side=\"left\"))\n            if 0 <= ti < n_ticks:\n                bs = bar_sigs[bi]\n                if bs == 2 or ((t_ask[ti] - t_bid[ti]) / ps <= self.max_spread):\n                    sigs[ti] = bs\n                    sl_arr[ti] = bar_sl[bi]\n                    tp_arr[ti] = bar_tp[bi]\n        return sigs, sl_arr, tp_arr\n\n\nStrategy = DwsSwingStrategy\n"
+    }
+  ]
+}

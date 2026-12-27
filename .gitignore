@@ -56,3 +56,16 @@ data/
 *.csv
 *.parquet
 results/
+
+# Hardened security, secrets & binary ignores
+.kaggle_accounts/
+**/kaggle_accounts.py
+mt5_accounts.md
+**/mt5_accounts.md
+config/multi_account_secrets.json
+**/AZURE_VM_CREDENTIALS.md
+*.db*
+*.zip
+*.tar.gz
+*secret*
+*SECRET*

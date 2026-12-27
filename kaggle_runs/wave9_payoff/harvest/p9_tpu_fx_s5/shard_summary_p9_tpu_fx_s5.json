@@ -1,0 +1,197 @@
+{
+  "slot": "p9_tpu_fx_s5",
+  "accel": "tpu",
+  "status": "OK",
+  "errors": [],
+  "symbols": [
+    "EURJPY"
+  ],
+  "strategy_count": 14,
+  "expected_strategy_count": 14,
+  "fleet_total_strategies": 55,
+  "fleet_total_symbols": 14,
+  "trades_1x_count": 132411,
+  "trades_stress13x_count": 132110,
+  "total_rows": 264521,
+  "arch_counts": {
+    "ARCH_00_BASELINE": 26474,
+    "ARCH_01_SPLIT_50_50_BE": 26500,
+    "ARCH_02_SPLIT_50_50_TRAIL_EXT": 26358,
+    "ARCH_03_LADDER_3T_40_35_25": 26203,
+    "ARCH_04_PROP_SMOOTH_60_40": 26531,
+    "ARCH_05_FAT_TAIL_25_75_AUTOTRAIL": 26382,
+    "ARCH_06_ASYM_LEFT_TAIL_CUT": 26532,
+    "ARCH_07_FREEROLL_PYRAMID": 26524,
+    "ARCH_08_PROGRESSIVE_R_RATCHET": 26523,
+    "ARCH_09_LIMIT_RETRACE_2T": 26494
+  },
+  "per_strategy_counts": {
+    "EURJPY_COMP_2X_TA_14M120_SE_02M240": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 536,
+      "signals_stress13x": 537,
+      "trades_1x": 4998,
+      "trades_stress13x": 5008
+    },
+    "EURJPY_COMP_2X_TA_14M120_SW_05M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 406,
+      "signals_stress13x": 406,
+      "trades_1x": 3929,
+      "trades_stress13x": 3927
+    },
+    "EURJPY_COMP_2X_TA_14M120_TA_10M180": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 335,
+      "signals_stress13x": 336,
+      "trades_1x": 3210,
+      "trades_stress13x": 3220
+    },
+    "EURJPY_COMP_3X_SE_01M60_TA_01M180_TA_01M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 1715,
+      "signals_stress13x": 1724,
+      "trades_1x": 14751,
+      "trades_stress13x": 14831
+    },
+    "EURJPY_COMP_3X_SE_01M60_TA_01M240_TA_12M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "HIGH_FREQ_EXCEPTION",
+      "in_non_overlapping": true,
+      "signals_1x": 1366,
+      "signals_stress13x": 1373,
+      "trades_1x": 12097,
+      "trades_stress13x": 12145
+    },
+    "EURJPY_COMP_3X_SE_08M60_TA_01M180_TA_03M240": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "HIGH_FREQ_EXCEPTION",
+      "in_non_overlapping": false,
+      "signals_1x": 1208,
+      "signals_stress13x": 1216,
+      "trades_1x": 11637,
+      "trades_stress13x": 11717
+    },
+    "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_14M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "signals_1x": 1006,
+      "signals_stress13x": 1011,
+      "trades_1x": 9670,
+      "trades_stress13x": 9710
+    },
+    "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_19M180": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "HIGH_FREQ_EXCEPTION",
+      "in_non_overlapping": false,
+      "signals_1x": 1018,
+      "signals_stress13x": 1025,
+      "trades_1x": 9820,
+      "trades_stress13x": 9890
+    },
+    "EURJPY_COMP_3X_TA_01M240_TA_09M240_SE_01M60": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 1496,
+      "signals_stress13x": 1506,
+      "trades_1x": 13653,
+      "trades_stress13x": 13725
+    },
+    "EURJPY_COMP_3X_TA_01M240_TA_12M120_TA_01M180": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 1195,
+      "signals_stress13x": 1206,
+      "trades_1x": 10673,
+      "trades_stress13x": 10775
+    },
+    "EURJPY_COMP_3X_TA_03M240_TA_01M120_TA_14M120": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": false,
+      "signals_1x": 1320,
+      "signals_stress13x": 1322,
+      "trades_1x": 11674,
+      "trades_stress13x": 11693
+    },
+    "EURJPY_HYB2NT_MS05M60_SE02M180_3_26": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "signals_1x": 262,
+      "signals_stress13x": 212,
+      "trades_1x": 2320,
+      "trades_stress13x": 1850
+    },
+    "EURJPY_HYB3NT_MS05M60_TA01M240_TA01M120_3_14_20": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": false,
+      "signals_1x": 1410,
+      "signals_stress13x": 1369,
+      "trades_1x": 13612,
+      "trades_stress13x": 13232
+    },
+    "EURJPY_TA_01_M240_D14_RN": {
+      "symbol": "EURJPY",
+      "asset_class": "forex",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": false,
+      "signals_1x": 1171,
+      "signals_stress13x": 1173,
+      "trades_1x": 10367,
+      "trades_stress13x": 10387
+    }
+  },
+  "symbol_era_spans": [
+    {
+      "symbol": "EURJPY",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2015_2019",
+      "min_ts_ms": 1420408803438,
+      "max_ts_ms": 1577829585198,
+      "holdout_min_ts_ms": 1468789235220,
+      "holdout_max_ts_ms": 1529096374047,
+      "target_weeks_count": 261,
+      "holdout_weeks_count": 100,
+      "total_ticks": 168292761
+    },
+    {
+      "symbol": "EURJPY",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2026",
+      "min_ts_ms": 1609711200546,
+      "max_ts_ms": 1790812797796,
+      "holdout_min_ts_ms": 1670191443329,
+      "holdout_max_ts_ms": 1730494795935,
+      "target_weeks_count": 300,
+      "holdout_weeks_count": 100,
+      "total_ticks": 276536292
+    }
+  ],
+  "elapsed_sec": 5731.06
+}

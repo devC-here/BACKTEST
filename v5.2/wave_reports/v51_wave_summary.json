@@ -1,0 +1,128 @@
+{
+  "pipeline": "V51_MULTIASSET_WAVE",
+  "harvested_utc": "2026-12-09T18:08:22.916347+00:00",
+  "total_reports": 10,
+  "total_certified": 5,
+  "results": [
+    {
+      "symbol": "AAPL",
+      "mode": "ma_swarm_b",
+      "iid": 6,
+      "tested_configs": 8556,
+      "disc_survivors": 116,
+      "holdout_finalists": 13,
+      "certified_count": 1,
+      "strategies_saved": 1,
+      "elapsed_s": 318.9,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\aapl_ma_swarm_b_report.json"
+    },
+    {
+      "symbol": "FRXEUR",
+      "mode": "ma_swarm_b",
+      "iid": 6,
+      "tested_configs": 7024,
+      "disc_survivors": 161,
+      "holdout_finalists": 11,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 280.7,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\frxeur_ma_swarm_b_report.json"
+    },
+    {
+      "symbol": "HKXHKD",
+      "mode": "ma_swarm_b",
+      "iid": 2,
+      "tested_configs": 5232,
+      "disc_survivors": 29,
+      "holdout_finalists": 1,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 92.5,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\hkxhkd_ma_swarm_b_report.json"
+    },
+    {
+      "symbol": "MSFT",
+      "mode": "ma_swarm_b",
+      "iid": 2,
+      "tested_configs": 8876,
+      "disc_survivors": 534,
+      "holdout_finalists": 14,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 316.2,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\msft_ma_swarm_b_report.json"
+    },
+    {
+      "symbol": "NVDA",
+      "mode": "ma_swarm_b",
+      "iid": 6,
+      "tested_configs": 7980,
+      "disc_survivors": 250,
+      "holdout_finalists": 12,
+      "certified_count": 2,
+      "strategies_saved": 2,
+      "elapsed_s": 280.5,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\nvda_ma_swarm_b_report.json"
+    },
+    {
+      "symbol": "SPXUSD",
+      "mode": "ma_swarm_b",
+      "iid": 1,
+      "tested_configs": 6384,
+      "disc_survivors": 194,
+      "holdout_finalists": 13,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 309.0,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\spxusd_ma_swarm_b_report.json"
+    },
+    {
+      "symbol": "TSLA",
+      "mode": "ma_swarm_b",
+      "iid": 2,
+      "tested_configs": 9516,
+      "disc_survivors": 506,
+      "holdout_finalists": 14,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 299.0,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\tsla_ma_swarm_b_report.json"
+    },
+    {
+      "symbol": "UKXGBP",
+      "mode": "ma_swarm_b",
+      "iid": 2,
+      "tested_configs": 5744,
+      "disc_survivors": 53,
+      "holdout_finalists": 6,
+      "certified_count": 1,
+      "strategies_saved": 1,
+      "elapsed_s": 176.9,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\ukxgbp_ma_swarm_b_report.json"
+    },
+    {
+      "symbol": "XAGUSD",
+      "mode": "ma_swarm_b",
+      "iid": 6,
+      "tested_configs": 4080,
+      "disc_survivors": 5,
+      "holdout_finalists": 3,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "elapsed_s": 214.1,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\xagusd_ma_swarm_b_report.json"
+    },
+    {
+      "symbol": "XAUUSD",
+      "mode": "ma_swarm_b",
+      "iid": 2,
+      "tested_configs": 7344,
+      "disc_survivors": 214,
+      "holdout_finalists": 14,
+      "certified_count": 1,
+      "strategies_saved": 1,
+      "elapsed_s": 929.7,
+      "report_path": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\v5.1\\wave_reports\\xauusd_ma_swarm_b_report.json"
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+{
+  "schema": "trd_v5_3_immutable_lock_manifest_v1",
+  "locked_version": "v5.3.0",
+  "locked_utc": "2026-12-27T07:45:33Z",
+  "expected_v53_tree_count": 67,
+  "expected_companion_count": 2,
+  "total_protected_count": 69,
+  "bytecode_ignored_patterns": [
+    "__pycache__",
+    "*.pyc",
+    "*.pyo"
+  ],
+  "write_probe_rel_path": "v5.3/deployed_config.json",
+  "files": [
+    {
+      "rel_path": "v5.3/DEPLOYED_FLEET_MANIFEST.json",
+      "bytes": 265060,
+      "sha256": "5713d2941ef79dc9872adccee2c226545956f2cecfd71cb8bd12e3b9ba002511",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/FLEET_MANIFEST.json",
+      "bytes": 464797,
+      "sha256": "c48ddf6db844fe5e15c256e504e21a91a84b571dce9394021fc6045470704a6c",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/PORTFOLIO_10YR_REPORT.json",
+      "bytes": 874319,
+      "sha256": "cd1dcfc71a28188540de101586631ce19829977c2e36ab4e8bfa886db790a5c4",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/README.md",
+      "bytes": 2485,
+      "sha256": "a6d38369797d049fea42cd154ceb48b45b7ff977069708d730509c6d278a2c5d",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/V5_3_DEPLOYMENT_HANDOFF.md",
+      "bytes": 9535,
+      "sha256": "bfbaf0fbb0f725cdcbad2ccf1329470a33937b194912d7a505f8bbff80356fab",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/deployed_config.json",
+      "bytes": 41974,
+      "sha256": "133d730e0c6a59e5453586d48264301d285bcccfe1a79299c325d80effb6b7fa",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/models/V53_META_AND_CROSS_FILTERS.json",
+      "bytes": 177835,
+      "sha256": "a397229480f65a9ec443f21e996a9ac8826f65176d13f5ad80606b6d7b0dbe86",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/AUDJPY/AUDJPY_COMP_2X_SW_04M120_TA_02M180.py",
+      "bytes": 7984,
+      "sha256": "f2071c327aa04c460cc792f04b7589e033ddd5d287300478d5c43586f7d69ed8",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/AUDJPY/AUDJPY_COMP_3X_TA_09M180_TA_14M60_TA_22M120.py",
+      "bytes": 7744,
+      "sha256": "010575b91354589ce570a2818b8f97d09dd2f1695972076b4563ae467650367c",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/AUDJPY/AUDJPY_TA_14_M180_D33_RN.py",
+      "bytes": 8034,
+      "sha256": "75bef0326b22ebe5f9a3ce44974c5fdca22f68d3da6cde399ffdae8cafff9cb3",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/AUDUSD/AUDUSD_SX_01_M180_REF036.py",
+      "bytes": 7953,
+      "sha256": "1d0b09ab3a1f4ed62ec8b3e113bfb2207f0054d088bb5d026f5ae5941af4e182",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/DJI30/DJI30_CM_01_M120_0205.py",
+      "bytes": 8849,
+      "sha256": "8819dedfddee946bf83f8c03450ae1fb6a06d05024f40c0a2e6688d439f43769",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/DJI30/DJI30_IXRC2_NT_3X_IX_01M180_IX_17M240_IX_08M60_002433.py",
+      "bytes": 9289,
+      "sha256": "30845369fa13c9a10e7447f3e20785148c70f7937013fc954b97537506d30cac",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/DJI30/DJI30_TA_15_M180_REF031.py",
+      "bytes": 8071,
+      "sha256": "7e802ac8673636474461e2c5b8e93bc7bae13a4a01fb78805d215be5387124c1",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_COMP_2X_TA_14M120_SE_02M240.py",
+      "bytes": 7883,
+      "sha256": "e9872eea61176e829d3ff5561e5531c12a255be11ed401a523c7fb57ef8cbd0b",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_COMP_2X_TA_14M120_SW_05M120.py",
+      "bytes": 7861,
+      "sha256": "401160b91afe3b6074a1ea2a87a629089f2761826a92c323c0e727fe3b94755b",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_COMP_2X_TA_14M120_TA_10M180.py",
+      "bytes": 7867,
+      "sha256": "2f2d2de742a65f9caeb1dfc400ee96fdbae796f9b0f248101a65793f9a3859f4",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_COMP_3X_SE_01M60_TA_01M180_TA_01M120.py",
+      "bytes": 7739,
+      "sha256": "94e6f2f180fe49426fbece60b81b29552c6486f4c269da20cf78996fe5ddb412",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_COMP_3X_SE_01M60_TA_01M240_TA_12M120.py",
+      "bytes": 7752,
+      "sha256": "2743492b303878dc58df3790826a8b11c4c1a3f6d1d29058a6843120e24a0181",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_COMP_3X_SE_08M60_TA_01M180_TA_03M240.py",
+      "bytes": 7499,
+      "sha256": "5605aafb9202b378c86be7487805fd5c1ee8e85748aafb8fdd1d689b7252eb88",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_14M120.py",
+      "bytes": 7829,
+      "sha256": "1fa237d993011825e86a1f8ef12a059029d05615fe61adff01affaf7a06eaf7c",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_19M180.py",
+      "bytes": 7514,
+      "sha256": "f991fc9e8e60d1bf2630746967e9989551efb907ba7dd61e9fdc724a1ca6d244",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_COMP_3X_TA_01M240_TA_09M240_SE_01M60.py",
+      "bytes": 8196,
+      "sha256": "d57bf93bbeac7bfe18134ff365a75fb17c22992d19cd5d72a6f36953c533dc08",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_COMP_3X_TA_01M240_TA_12M120_TA_01M180.py",
+      "bytes": 8208,
+      "sha256": "070b28961f733cb7a559cdbb0705ce324d0b6aaa8cd380e1311baca308b171b4",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_COMP_3X_TA_03M240_TA_01M120_TA_14M120.py",
+      "bytes": 7783,
+      "sha256": "b2f7a5c6d072172b10b35781814a548e15951faed80166ab30d358294912c238",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_HYB2NT_MS05M60_SE02M180_3_26.py",
+      "bytes": 4444,
+      "sha256": "e6c7c91aa41dfdbe52bf884856872f495558702b3347c638ff2df58df93064b4",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_HYB3NT_MS05M60_TA01M240_TA01M120_3_14_20.py",
+      "bytes": 4726,
+      "sha256": "d3c70e3797e6490a1219b59e9afb35b272a043a5188e4309805ede7ed3194c28",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURJPY/EURJPY_TA_01_M240_D14_RN.py",
+      "bytes": 7992,
+      "sha256": "958eb579c71038cc39412dc7041a3a236bb8097cb866f17199625c57fc0f349c",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURUSD/EURUSD_COMP_2X_TA_12M120_TA_22M180.py",
+      "bytes": 7869,
+      "sha256": "af64b6a2b9cf60d70978a7d256abac3780b915c4cf7db64e3fc6ec0e9340d7eb",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURUSD/EURUSD_COMP_2X_TA_22M180_SE_02M60.py",
+      "bytes": 7868,
+      "sha256": "cbadd4ad2763f091948846beefb690c029e07fe698723b2c5742431d17769acc",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURUSD/EURUSD_COMP_3X_TA_13M240_TA_14M120_TA_22M180.py",
+      "bytes": 7753,
+      "sha256": "28b3f6d40324999a0c99f4843e266b7f332777e911eed3065f76a97f9e3cd5d9",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURUSD/EURUSD_COMP_3X_TA_14M120_HX_01M180_TA_22M180.py",
+      "bytes": 8226,
+      "sha256": "24f6f98e69fc70b5da8dc12659631c644a6351717e48692e7ba2682fe262938a",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURUSD/EURUSD_COMP_3X_TA_14M120_TA_01M180_SE_02M120.py",
+      "bytes": 8227,
+      "sha256": "f77ee6f1ceea1f28efd367189552cc66122340440f20b6be230b32e88e5c037f",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURUSD/EURUSD_COMP_3X_TA_22M180_SE_02M120_TA_13M120.py",
+      "bytes": 8209,
+      "sha256": "781e8a918e5cfafbd2cb73d4bbc9590515e3883009e90b5abc5f3e00afa3795b",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/EURUSD/EURUSD_TA_01_M240_D36_RAW.py",
+      "bytes": 7979,
+      "sha256": "278e6bea9bc9c5a0002e33f12d38814d35cdab9fa7268533ee52c90a92501808",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/FRXEUR/FRXEUR_CX_03_M240_REF055.py",
+      "bytes": 8104,
+      "sha256": "4876ba889164cb63e579cacbd32da3ef173fdc69d1b29888a9e544849d44f2e4",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/GBPJPY/GBPJPY_COMP_2X_TA_14M120_TA_23M120.py",
+      "bytes": 7261,
+      "sha256": "342062e5fa0092e12db491273dd974f6bfe26c4f7bd68e9036634beae9b95bfb",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/GBPJPY/GBPJPY_COMP_3X_SE_02M240_TA_03M120_TA_02M240.py",
+      "bytes": 7857,
+      "sha256": "04ac3a8252d4594c1615111c435c780038dfb08f27bfa00878de90c1bd6aeb5d",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/GBPJPY/GBPJPY_COMP_3X_TA_01M120_SE_02M240_TA_01M240.py",
+      "bytes": 7735,
+      "sha256": "23f6c18fceb137c80d60a3dc214cefe5ecf3a5d0340d950a06f6016d2dbcfe23",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/GBPJPY/GBPJPY_HYB2TR_MS09M120_TA14M120_13_14.py",
+      "bytes": 4459,
+      "sha256": "a47d4502cddea3212e2be4678e11dafc6cc287e71ad9ccb064e5c467944dcc21",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/GBPJPY/GBPJPY_TA_03_M120_D30_RN.py",
+      "bytes": 7959,
+      "sha256": "0c2fdacdcc12dc39cd7b4d8787f44c90ace675ea12c4f99f279ef0d8ebdcb1c2",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/GBPUSD/GBPUSD_MC3_MS04M60_MS04M120_MS01M120_2_5_12.py",
+      "bytes": 4725,
+      "sha256": "adc1961ad060c7e59103bce758caf5c0e41320bcf7987ac31e3945f7c9c5c3d7",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/GBPUSD/GBPUSD_MX_03_M120_REF018.py",
+      "bytes": 8039,
+      "sha256": "dfe59df79dc9b691ea2a90d855eed54bbb474e02096e298d1e6e22fafe0e2495",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/GER40/GER40_C2_4X_WX_01M180_PX_02M60_SE_07M180.py",
+      "bytes": 8430,
+      "sha256": "4ecbf441639d944e4cb47e9168ba41c3519f6609790705e7e0643b3f7add924e",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/GER40/GER40_C2_5X_DX_03M240_WX_01M180_LX_03M120_S09.py",
+      "bytes": 8759,
+      "sha256": "f5ddcacb9d6ecef5e5aff3de571799ac8676f681cf25d1007d7d41212ad9c821",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/GER40/GER40_COMP_2X_WX_01M180_SW_03M60.py",
+      "bytes": 7867,
+      "sha256": "7e844dc2fec5c886ea1f0db31aeb3464eae0780706c6e4d7956aad7780df2812",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/GER40/GER40_P3C_NT_3X_CM_02M120_MR_01M120_TA_01M180.py",
+      "bytes": 8527,
+      "sha256": "d32f0e7521d244266d0896a36f7e0034bddfd545209978bef0dc87fba49fd056",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/GER40/GER40_WX_01_M180_REF060.py",
+      "bytes": 8029,
+      "sha256": "7216f22fedc01668b35dacf0c936e1128931f8ee9d3ed5eb122cfd8d85ed3ee0",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/HKXHKD/HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222.py",
+      "bytes": 8955,
+      "sha256": "7f30a0e0049579530b7ec277f1182af5aee758ae7fbe131b6b1dcda9927e9160",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/HKXHKD/HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016.py",
+      "bytes": 8942,
+      "sha256": "31192e542973bf23eaa8837b279ce43ee2407566cb4ee65523b7987d0b1b1dd7",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/HKXHKD/HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213.py",
+      "bytes": 9263,
+      "sha256": "ea26f0d2458f0f90e8b9eb94d10a19b60e9e466fb416e3a6e51e3e97ea918d37",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/HKXHKD/HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824.py",
+      "bytes": 9565,
+      "sha256": "09ac4d0f445aec22887b424e0674fb685ea041046e0f945ff3d3e5c7224f4c90",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/SPXUSD/SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819.py",
+      "bytes": 8985,
+      "sha256": "8d705b7a68634715c2b89e41687d340617e1cedaa8c132e9508511fb6cd8184e",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/SPXUSD/SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521.py",
+      "bytes": 9299,
+      "sha256": "a4aec2bf661eed37abb9a47bb20b5704e12f5373cbe6eb930fb5af2c44aca61c",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/SPXUSD/SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031.py",
+      "bytes": 9264,
+      "sha256": "09d7dd87aca2fb3fc127ed3f72007448c7322d1c79d74cda900cab5c266e63a3",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/UKXGBP/UKXGBP_IXRC_NT_2X_SE_11M240_IX_12M60_1127.py",
+      "bytes": 8925,
+      "sha256": "30c4bd6b71dbf05bdb64202686c37a69714d9303019574a08c75b84b1e403bd0",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/UKXGBP/UKXGBP_IXSC_NT_4X_TA_17M120_IX_15M60_CM_05M60_IX_12M60_03252627.py",
+      "bytes": 9667,
+      "sha256": "fa522ff670ca5e851dcc00b2270f1f6060f6cf719ee58107b17dcb8a478f2280",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/UKXGBP/UKXGBP_QX_02_M120_REF061.py",
+      "bytes": 8087,
+      "sha256": "8654c1e54a5d9a89352956fcb04e4031532b38ab6d4e9cab838d7ae298f57247",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/USDCAD/USDCAD_COMP_2X_SW_04M240_CX_03M240.py",
+      "bytes": 7874,
+      "sha256": "c5b54e0315ce8ffc151011cf5f544c47474fac8bb5c9028697b17acad1e25cca",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/USDCAD/USDCAD_COMP_3X_SW_03M240_OX_01M180_OX_01M240.py",
+      "bytes": 8177,
+      "sha256": "ae963904db5e1286b6fe3b9bbacd7ad38dd879ad615e6e1a76ec0ee044c8a752",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/USDCAD/USDCAD_MR_01_M240_REF007.py",
+      "bytes": 7976,
+      "sha256": "805b3079390e9e058fa1907d949d82aa2398c486f018937bd6aeba87a7129d1e",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/USDCHF/USDCHF_COMP_2X_QX_01M180_AX_03M240.py",
+      "bytes": 7861,
+      "sha256": "a344db4c8fac685f3fba6dadaf1638273ee9ea0866f0ebef167c349e093cc7ca",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/USDCHF/USDCHF_MC3_MS05M60_MS05M120_MS01M240_2_8_10.py",
+      "bytes": 4711,
+      "sha256": "96612aca2ecf4a6b080e0b7b275e9be91f09932de63df99dd162e48319b59592",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/USDCHF/USDCHF_TA_17_M180_D26_RAW.py",
+      "bytes": 7933,
+      "sha256": "c93c50ce56fae54b0df6625e1f61ae8443d8cc60516291f48f7e454fb1693c0c",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/XAUUSD/XAUUSD_C2_4X_HX_01M180_TA_01M60_SE_01M240.py",
+      "bytes": 8750,
+      "sha256": "5376fb14900185153f7e99068078985444cb111d290027a8a2c2a0fa726a2f89",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/XAUUSD/XAUUSD_RX_03_M240_REF021.py",
+      "bytes": 8051,
+      "sha256": "74b765dd7748480e20b334c2945126086e7cd56d58989002d49d03d69a904fed",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "v5.3/strategies/XAUUSD/XAUUSD_TA_03_M240_S15_010.py",
+      "bytes": 8171,
+      "sha256": "05e3447b697b63587d780609a25bd65decf8161468ff5398fe9b7e453b4f71fc",
+      "group": "v5.3_tree",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "scripts/build_v53_deployment_handoff.py",
+      "bytes": 106920,
+      "sha256": "e4309cc8c2e62a047d3642082dc4d619e062bbc1c6f10903c255593bfd23168e",
+      "group": "v5.3_companion",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    },
+    {
+      "rel_path": "ta_edge_sop/v53_deploy_engine.py",
+      "bytes": 84550,
+      "sha256": "dd7c3ace57ea8ba98f78b1a977fff49e4e646fca81cde7791922396d76c6a205",
+      "group": "v5.3_companion",
+      "locked_utc": "2026-12-27T07:45:33Z"
+    }
+  ]
+}

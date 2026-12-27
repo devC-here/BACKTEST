@@ -1,0 +1,27 @@
+{
+  "shard_id": "fx_s2",
+  "era": "era_2026_10_12",
+  "symbols": [
+    "EURJPY"
+  ],
+  "strategy_count": 14,
+  "trades_1x_count": 276,
+  "trades_stress13x_count": 274,
+  "symbol_era_spans": [
+    {
+      "symbol": "EURJPY",
+      "era": "era_2026_10_12",
+      "raw_era_name": "era_2026_10_12",
+      "min_ts_ms": 1791149278630,
+      "max_ts_ms": 1797026398805,
+      "holdout_min_ts_ms": 1791149278630,
+      "holdout_max_ts_ms": 1797026398805,
+      "target_weeks_count": 10,
+      "holdout_weeks_count": 10,
+      "warmup_weeks_used": 2,
+      "warmup_ticks": 1204803,
+      "total_ticks": 9114007
+    }
+  ],
+  "elapsed_sec": 160.72
+}

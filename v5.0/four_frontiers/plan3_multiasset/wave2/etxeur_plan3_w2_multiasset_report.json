@@ -1,0 +1,63 @@
+{
+  "plan": "PLAN3_MULTIASSET",
+  "wave": "wave2",
+  "timeframes": [
+    60,
+    120,
+    180,
+    240
+  ],
+  "symbol": "ETXEUR",
+  "asset_class": "INDICES",
+  "spec": {
+    "symbol": "ETXEUR",
+    "asset_class": "INDICES",
+    "datasets": [
+      "sheldonrobinson/histdata-indices-etxeur"
+    ],
+    "pip_size": 0.1,
+    "pip_val_usd": 1.1,
+    "max_spread": 10.0,
+    "base_slip": 0.8,
+    "stress_slip": 1.5,
+    "comm_usd": 4.0,
+    "target_risk_usd": 75.0,
+    "min_lot": 0.01,
+    "max_lot": 2.0,
+    "max_sl_pips": 2500.0,
+    "spread_floor_pips": 1.0
+  },
+  "split": {
+    "total_weeks": 429,
+    "seg0_count": 72,
+    "seg1_count": 71,
+    "holdout_a_count": 71,
+    "holdout_b_count": 72,
+    "seg2_count": 72,
+    "seg3_count": 71
+  },
+  "ingest_summary": {
+    "symbol": "ETXEUR",
+    "week_count": 429,
+    "total_ticks": 7504654,
+    "start_ms": 1289786439000,
+    "end_ms": 1549029594712,
+    "shard_dir": "/tmp/multiasset_ticks/ETXEUR",
+    "cached": false
+  },
+  "modern_2023_2025_oos": {
+    "modern_oos_evaluated": 0
+  },
+  "accel_type": "CPU",
+  "accel_name": "CPU (4 vCPUs)",
+  "host_cpus": 4,
+  "families_count": 28,
+  "total_grid_configs": 30472,
+  "tested_configs": 6712,
+  "disc_survivors_count": 0,
+  "holdout_finalists_count": 0,
+  "certified_count": 0,
+  "elapsed_s": 152.8,
+  "top_disc_diagnostic": [],
+  "finalists": []
+}

@@ -1,33 +1,50 @@
-# v5.0 Strictly Causal Production Fleet
+# TRD v5.0 Certified 10-Year Institutional FX Fleet
 
-**Status:** Certified & Strictly Causal (`USDJPY` Permanently Excluded)  
-**Discovery Screening Partition:** Weeks `1..210` (parameter selection & regime calibration locked strictly here)  
-**Holdout Verification Partition:** Weeks `211..300` (unseen out-of-sample verification across 89–90 weeks)  
-**Execution Contract:** Strict subsequent-tick execution (`T_fill > T_signal`), `2`-week rolling causal warmup, floating raw ECN Bid/Ask spreads, `$4.00/lot` round-turn commission, `0.20` pips entry slippage, and **0 Gate-0 truncation-causality violations**.
+## Specification
+- **Account Basis**: `$10,000.00` (max `1` open position per strategy)
+- **Validation**: Discontinuous 10-Year Raw-Tick Blind Holdouts (`era_2015_2019` Weeks 81–180 and `era_2021_2026` Weeks 101–200; never stitched)
+- **Gate-0 Causality**: Verified `0` truncation/lookahead violations across all certified strategies (`smoke_test_rendered_strategy`)
 
----
+## Multi-Pair Portfolio Summary
+| Portfolio | Strategies | Symbols | Comb Return | Worst DD | Portfolio Calmar | 2015–19 Holdout | 2021–26 Holdout | 1.30x Stress (15–19 / 21–26) |
+| --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| `all_certified_fleet` | 33 | AUDJPY, AUDUSD, EURJPY, EURUSD, GBPJPY, GBPUSD, USDCAD, USDCHF | **+281.12%/yr** | 60.96% | **4.61** | +274.67%/yr (DD 36.97%) | +287.57%/yr (DD 60.96%) | +263.84% / +231.09%/yr |
+| `non_overlapping_fleet` | 21 | AUDJPY, AUDUSD, EURJPY, EURUSD, GBPJPY, GBPUSD, USDCAD, USDCHF | **+174.29%/yr** | 26.53% | **6.57** | +175.73%/yr (DD 21.61%) | +172.84%/yr (DD 26.53%) | +167.31% / +137.02%/yr |
+| `diversified_one_per_symbol` | 8 | AUDJPY, AUDUSD, EURJPY, EURUSD, GBPJPY, GBPUSD, USDCAD, USDCHF | **+72.31%/yr** | 17.57% | **4.12** | +74.67%/yr (DD 12.55%) | +69.94%/yr (DD 17.57%) | +68.36% / +52.98%/yr |
 
-## Certified Fleet Roster (4 Orthogonal Strategies, Aggregate Holdout: 151 trades, +1136.1p | Discovery: 366 trades, +1774.8p)
-
-| Slot | Symbol | Strategy File | Archetype | Base SL/TP (pips) | Discovery (`Weeks 1..210`) | Holdout (`Weeks 211..300`) | Holdout Ex-Top3 | Broker Stress |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | `AUDCAD` | `strategy_01_audcad_h4_bb_ema_mr.py` | `H4_BB_MR_V6` | 48 / 96 | 94 (55.3%, PF 1.47, +627.6p) | 43 (48.8%, PF 1.97, +330.4p) | +95.6p | PASS (5/5) |
-| 2 | `EURUSD` | `strategy_02_eurusd_daily_pivot_ny.py` | `DAILY_PIVOT_PB` | 14 / 28 | 89 (40.4%, PF 1.20, +153.6p) | 42 (54.8%, PF 2.06, +292.1p) | +208.2p | PASS (5/5) |
-| 3 | `GBPJPY` | `strategy_03_gbpjpy_h4_sqz_brk.py` | `H4_COMP_SQZ_V5` | 40 / 60 | 88 (51.1%, PF 1.38, +658.4p) | 40 (50.0%, PF 1.40, +326.3p) | +146.8p | PASS (Base) |
-| 4 | `USDCAD` | `strategy_04_usdcad_pdhl_sweep_ldn.py` | `PDHL_SWEEP` | 16 / 32 | 95 (42.1%, PF 1.36, +335.2p) | 26 (50.0%, PF 1.84, +187.3p) | +92.2p | PASS (5/5) |
-
-*(Note: `strategy_01_audcad_h4_bb_ema_mr.py` uses dynamic causal H4 ATR(14)-scaled SL/TP and forced EMA20/10-bar exits around a `48/96` baseline.)*
-
-## Included Deployment & Simulation Files
-
-- `FLEET_MANIFEST.json` — Machine-readable slot manifest, SHA-256 hashes, Discovery/Holdout metrics, and manifest/CSV paths
-- `live_regime_filter.py` — 5-state Discovery-calibrated strictly causal regime classifier (`LiveMarketRegimeFilter`)
-- `trade_controller.py` — Risk, spread guard, slot cap, and commission/pip-value controller
-- `run_portfolio_simulation.py` — Strictly causal Mark-to-Market 20-slot portfolio simulator (`scripts/run_v5_causal_portfolio_simulation.py`)
-
-## Quick Verification & Simulation Commands
-
-```powershell
-$env:OPENBLAS_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:OMP_NUM_THREADS='1'
-.venv\Scripts\python.exe v5.0\run_portfolio_simulation.py --manifest v5.0\FLEET_MANIFEST.json --trades-dir results\v5_certified_manifests --output results\v5_holdout_portfolio_simulation.json
-```
+## Certified Strategies
+| Symbol | Strategy ID | Family | Sizing | Tier | Comb Return | 2015–19 Holdout | 2021–26 Holdout | File |
+| --- | --- | --- | --- | --- | ---: | --- | --- | --- |
+| EURJPY | `EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_19M180` | C01 | fixed 0.20 | `HIGH_FREQ_EXCEPTION` | **+13.68%/yr** | +11.85%/yr (DD 9.23%, Cal 1.28, PF 1.43, 174t) | +15.50%/yr (DD 7.60%, Cal 2.04, PF 1.36, 198t) | `strategies/EURJPY/EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_19M180.py` |
+| GBPJPY | `GBPJPY_TA_03_M120_D30_RN` | TA_03 | atr_norm ($68) | `STRICT_DEPLOYABLE` | **+7.20%/yr** | +5.76%/yr (DD 6.14%, Cal 0.94, PF 1.28, 144t) | +8.64%/yr (DD 4.61%, Cal 1.87, PF 1.33, 168t) | `strategies/GBPJPY/GBPJPY_TA_03_M120_D30_RN.py` |
+| EURJPY | `EURJPY_TA_01_M240_D14_RN` | TA_01 | atr_norm ($68) | `STRICT_DEPLOYABLE` | **+11.32%/yr** | +9.38%/yr (DD 6.96%, Cal 1.35, PF 1.29, 188t) | +13.25%/yr (DD 7.88%, Cal 1.68, PF 1.39, 200t) | `strategies/EURJPY/EURJPY_TA_01_M240_D14_RN.py` |
+| EURJPY | `EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_14M120` | C01 | atr_norm ($78) | `STRICT_DEPLOYABLE` | **+15.24%/yr** | +16.38%/yr (DD 11.77%, Cal 1.39, PF 1.46, 170t) | +14.11%/yr (DD 11.09%, Cal 1.27, PF 1.30, 197t) | `strategies/EURJPY/EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_14M120.py` |
+| EURJPY | `EURJPY_COMP_3X_SE_01M60_TA_01M240_TA_12M120` | C01 | atr_norm ($78) | `HIGH_FREQ_EXCEPTION` | **+13.46%/yr** | +12.46%/yr (DD 15.88%, Cal 0.78, PF 1.22, 238t) | +14.46%/yr (DD 12.34%, Cal 1.17, PF 1.23, 252t) | `strategies/EURJPY/EURJPY_COMP_3X_SE_01M60_TA_01M240_TA_12M120.py` |
+| EURJPY | `EURJPY_COMP_3X_SE_08M60_TA_01M180_TA_03M240` | C01 | fixed 0.20 | `HIGH_FREQ_EXCEPTION` | **+10.96%/yr** | +9.21%/yr (DD 11.59%, Cal 0.79, PF 1.26, 230t) | +12.72%/yr (DD 10.53%, Cal 1.21, PF 1.25, 249t) | `strategies/EURJPY/EURJPY_COMP_3X_SE_08M60_TA_01M180_TA_03M240.py` |
+| GBPJPY | `GBPJPY_COMP_3X_SE_02M240_TA_03M120_TA_02M240` | C01 | atr_norm ($68) | `STRICT_DEPLOYABLE` | **+9.86%/yr** | +10.14%/yr (DD 6.30%, Cal 1.61, PF 1.29, 211t) | +9.58%/yr (DD 9.54%, Cal 1.00, PF 1.26, 204t) | `strategies/GBPJPY/GBPJPY_COMP_3X_SE_02M240_TA_03M120_TA_02M240.py` |
+| EURJPY | `EURJPY_COMP_3X_SE_01M60_TA_01M180_TA_01M120` | C01 | atr_norm ($78) | `STRICT_DEPLOYABLE` | **+12.69%/yr** | +13.73%/yr (DD 10.47%, Cal 1.31, PF 1.22, 275t) | +11.65%/yr (DD 11.87%, Cal 0.98, PF 1.17, 283t) | `strategies/EURJPY/EURJPY_COMP_3X_SE_01M60_TA_01M180_TA_01M120.py` |
+| EURUSD | `EURUSD_TA_01_M240_D36_RAW` | TA_01 | atr_norm ($78) | `PORTFOLIO_COMPONENT` | **+4.20%/yr** | +3.81%/yr (DD 5.10%, Cal 0.75, PF 1.27, 67t) | +4.58%/yr (DD 5.19%, Cal 0.88, PF 1.23, 93t) | `strategies/EURUSD/EURUSD_TA_01_M240_D36_RAW.py` |
+| AUDJPY | `AUDJPY_TA_14_M180_D33_RN` | TA_14 | atr_norm ($78) | `PORTFOLIO_COMPONENT` | **+3.15%/yr** | +3.17%/yr (DD 3.75%, Cal 0.85, PF 1.58, 34t) | +3.13%/yr (DD 2.12%, Cal 1.48, PF 1.36, 51t) | `strategies/AUDJPY/AUDJPY_TA_14_M180_D33_RN.py` |
+| USDCHF | `USDCHF_TA_17_M180_D26_RAW` | TA_17 | atr_norm ($78) | `PORTFOLIO_COMPONENT` | **+3.08%/yr** | +3.74%/yr (DD 5.74%, Cal 0.65, PF 1.54, 35t) | +2.42%/yr (DD 2.88%, Cal 0.84, PF 1.72, 20t) | `strategies/USDCHF/USDCHF_TA_17_M180_D26_RAW.py` |
+| GBPJPY | `GBPJPY_COMP_2X_TA_14M120_TA_23M120` | C01 | fixed 0.20 | `PORTFOLIO_COMPONENT` | **+2.91%/yr** | +2.96%/yr (DD 2.16%, Cal 1.37, PF 1.82, 36t) | +2.85%/yr (DD 4.98%, Cal 0.57, PF 1.34, 59t) | `strategies/GBPJPY/GBPJPY_COMP_2X_TA_14M120_TA_23M120.py` |
+| EURUSD | `EURUSD_COMP_3X_TA_13M240_TA_14M120_TA_22M180` | C01 | atr_norm ($72) | `PORTFOLIO_COMPONENT` | **+4.26%/yr** | +3.58%/yr (DD 4.99%, Cal 0.72, PF 1.26, 65t) | +4.95%/yr (DD 6.50%, Cal 0.76, PF 1.36, 65t) | `strategies/EURUSD/EURUSD_COMP_3X_TA_13M240_TA_14M120_TA_22M180.py` |
+| GBPJPY | `GBPJPY_COMP_3X_TA_01M120_SE_02M240_TA_01M240` | C01 | atr_norm ($72) | `PORTFOLIO_COMPONENT` | **+12.24%/yr** | +15.48%/yr (DD 10.50%, Cal 1.47, PF 1.28, 267t) | +8.99%/yr (DD 13.39%, Cal 0.67, PF 1.15, 292t) | `strategies/GBPJPY/GBPJPY_COMP_3X_TA_01M120_SE_02M240_TA_01M240.py` |
+| EURJPY | `EURJPY_COMP_3X_TA_03M240_TA_01M120_TA_14M120` | C01 | atr_norm ($72) | `PORTFOLIO_COMPONENT` | **+8.69%/yr** | +10.70%/yr (DD 7.88%, Cal 1.36, PF 1.24, 222t) | +6.68%/yr (DD 10.80%, Cal 0.62, PF 1.14, 224t) | `strategies/EURJPY/EURJPY_COMP_3X_TA_03M240_TA_01M120_TA_14M120.py` |
+| AUDJPY | `AUDJPY_COMP_3X_TA_09M180_TA_14M60_TA_22M120` | C01 | atr_norm ($72) | `STRICT_DEPLOYABLE` | **+11.37%/yr** | +8.71%/yr (DD 6.76%, Cal 1.29, PF 1.32, 154t) | +14.03%/yr (DD 4.79%, Cal 2.93, PF 1.47, 171t) | `strategies/AUDJPY/AUDJPY_COMP_3X_TA_09M180_TA_14M60_TA_22M120.py` |
+| USDCAD | `USDCAD_MR_01_M240_REF007` | MR_01 | atr_norm ($72) | `PORTFOLIO_COMPONENT` | **+6.51%/yr** | +7.23%/yr (DD 3.65%, Cal 1.98, PF 2.58, 30t) | +5.79%/yr (DD 2.92%, Cal 1.98, PF 2.17, 29t) | `strategies/USDCAD/USDCAD_MR_01_M240_REF007.py` |
+| EURUSD | `EURUSD_COMP_2X_TA_22M180_SE_02M60` | C01 | atr_norm ($75) | `STRICT_DEPLOYABLE` | **+6.97%/yr** | +4.97%/yr (DD 3.65%, Cal 1.36, PF 1.45, 53t) | +8.97%/yr (DD 5.23%, Cal 1.72, PF 2.14, 45t) | `strategies/EURUSD/EURUSD_COMP_2X_TA_22M180_SE_02M60.py` |
+| EURJPY | `EURJPY_COMP_3X_TA_01M240_TA_12M120_TA_01M180` | C01 | atr_norm ($75) | `PORTFOLIO_COMPONENT` | **+12.69%/yr** | +16.26%/yr (DD 5.49%, Cal 2.96, PF 1.47, 184t) | +9.11%/yr (DD 13.16%, Cal 0.69, PF 1.20, 220t) | `strategies/EURJPY/EURJPY_COMP_3X_TA_01M240_TA_12M120_TA_01M180.py` |
+| EURJPY | `EURJPY_COMP_2X_TA_14M120_SW_05M120` | C01 | atr_norm ($75) | `STRICT_DEPLOYABLE` | **+6.56%/yr** | +5.50%/yr (DD 5.49%, Cal 1.00, PF 1.37, 79t) | +7.62%/yr (DD 6.65%, Cal 1.15, PF 1.42, 90t) | `strategies/EURJPY/EURJPY_COMP_2X_TA_14M120_SW_05M120.py` |
+| EURJPY | `EURJPY_COMP_2X_TA_14M120_SE_02M240` | C01 | atr_norm ($75) | `STRICT_DEPLOYABLE` | **+9.13%/yr** | +6.22%/yr (DD 7.32%, Cal 0.85, PF 1.29, 91t) | +12.05%/yr (DD 8.99%, Cal 1.34, PF 1.46, 110t) | `strategies/EURJPY/EURJPY_COMP_2X_TA_14M120_SE_02M240.py` |
+| AUDUSD | `AUDUSD_SX_01_M180_REF036` | SX_01 | atr_norm ($75) | `PORTFOLIO_COMPONENT` | **+2.89%/yr** | +3.53%/yr (DD 4.73%, Cal 0.75, PF 1.54, 42t) | +2.25%/yr (DD 3.08%, Cal 0.73, PF 1.25, 60t) | `strategies/AUDUSD/AUDUSD_SX_01_M180_REF036.py` |
+| GBPUSD | `GBPUSD_MX_03_M120_REF018` | MX_03 | atr_norm ($75) | `PORTFOLIO_COMPONENT` | **+4.73%/yr** | +3.06%/yr (DD 4.92%, Cal 0.62, PF 1.20, 105t) | +6.40%/yr (DD 5.06%, Cal 1.26, PF 1.39, 131t) | `strategies/GBPUSD/GBPUSD_MX_03_M120_REF018.py` |
+| EURJPY | `EURJPY_COMP_3X_TA_01M240_TA_09M240_SE_01M60` | C01 | atr_norm ($75) | `PORTFOLIO_COMPONENT` | **+10.31%/yr** | +8.32%/yr (DD 13.89%, Cal 0.60, PF 1.15, 252t) | +12.31%/yr (DD 14.97%, Cal 0.82, PF 1.20, 282t) | `strategies/EURJPY/EURJPY_COMP_3X_TA_01M240_TA_09M240_SE_01M60.py` |
+| EURUSD | `EURUSD_COMP_3X_TA_14M120_TA_01M180_SE_02M120` | C01 | atr_norm ($75) | `STRICT_DEPLOYABLE` | **+9.29%/yr** | +9.60%/yr (DD 4.12%, Cal 2.33, PF 1.54, 92t) | +8.98%/yr (DD 9.37%, Cal 0.96, PF 1.33, 125t) | `strategies/EURUSD/EURUSD_COMP_3X_TA_14M120_TA_01M180_SE_02M120.py` |
+| EURUSD | `EURUSD_COMP_3X_TA_14M120_HX_01M180_TA_22M180` | C01 | atr_norm ($72) | `PORTFOLIO_COMPONENT` | **+7.63%/yr** | +5.98%/yr (DD 8.32%, Cal 0.72, PF 1.30, 87t) | +9.27%/yr (DD 6.19%, Cal 1.50, PF 1.37, 112t) | `strategies/EURUSD/EURUSD_COMP_3X_TA_14M120_HX_01M180_TA_22M180.py` |
+| EURUSD | `EURUSD_COMP_3X_TA_22M180_SE_02M120_TA_13M120` | C01 | atr_norm ($72) | `STRICT_DEPLOYABLE` | **+14.33%/yr** | +23.01%/yr (DD 2.56%, Cal 8.99, PF 2.88, 75t) | +5.66%/yr (DD 4.28%, Cal 1.32, PF 1.43, 66t) | `strategies/EURUSD/EURUSD_COMP_3X_TA_22M180_SE_02M120_TA_13M120.py` |
+| EURUSD | `EURUSD_COMP_2X_TA_12M120_TA_22M180` | C01 | atr_norm ($88) | `STRICT_DEPLOYABLE` | **+11.15%/yr** | +12.05%/yr (DD 7.39%, Cal 1.63, PF 1.49, 97t) | +10.26%/yr (DD 8.19%, Cal 1.25, PF 1.30, 129t) | `strategies/EURUSD/EURUSD_COMP_2X_TA_12M120_TA_22M180.py` |
+| USDCAD | `USDCAD_COMP_2X_SW_04M240_CX_03M240` | C01 | atr_norm ($85) | `PORTFOLIO_COMPONENT` | **+3.93%/yr** | +5.35%/yr (DD 4.31%, Cal 1.24, PF 1.46, 56t) | +2.50%/yr (DD 4.38%, Cal 0.57, PF 1.17, 66t) | `strategies/USDCAD/USDCAD_COMP_2X_SW_04M240_CX_03M240.py` |
+| EURJPY | `EURJPY_COMP_2X_TA_14M120_TA_10M180` | C01 | atr_norm ($85) | `PORTFOLIO_COMPONENT` | **+10.53%/yr** | +6.91%/yr (DD 9.14%, Cal 0.76, PF 1.50, 57t) | +14.15%/yr (DD 7.39%, Cal 1.91, PF 1.77, 74t) | `strategies/EURJPY/EURJPY_COMP_2X_TA_14M120_TA_10M180.py` |
+| USDCAD | `USDCAD_COMP_3X_SW_03M240_OX_01M180_OX_01M240` | C01 | atr_norm ($86) | `STRICT_DEPLOYABLE` | **+10.80%/yr** | +6.10%/yr (DD 4.49%, Cal 1.36, PF 1.24, 93t) | +15.49%/yr (DD 5.83%, Cal 2.66, PF 1.53, 117t) | `strategies/USDCAD/USDCAD_COMP_3X_SW_03M240_OX_01M180_OX_01M240.py` |
+| USDCHF | `USDCHF_COMP_2X_QX_01M180_AX_03M240` | C01 | atr_norm ($84) | `PORTFOLIO_COMPONENT` | **+3.13%/yr** | +3.44%/yr (DD 5.47%, Cal 0.63, PF 1.47, 32t) | +2.81%/yr (DD 3.73%, Cal 0.75, PF 1.29, 42t) | `strategies/USDCHF/USDCHF_COMP_2X_QX_01M180_AX_03M240.py` |
+| AUDJPY | `AUDJPY_COMP_2X_SW_04M120_TA_02M180` | C01 | atr_norm ($84) | `PORTFOLIO_COMPONENT` | **+6.23%/yr** | +6.06%/yr (DD 5.08%, Cal 1.19, PF 1.38, 96t) | +6.39%/yr (DD 8.19%, Cal 0.78, PF 1.36, 98t) | `strategies/AUDJPY/AUDJPY_COMP_2X_SW_04M120_TA_02M180.py` |

@@ -1,0 +1,32 @@
+{
+  "slot": "s54_cpu_ger40",
+  "symbols": [
+    "GER40"
+  ],
+  "symbol_era_spans": [
+    {
+      "symbol": "GER40",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357545743374,
+      "max_ts_ms": 1578085199602,
+      "holdout_min_ts_ms": 1428386405670,
+      "holdout_max_ts_ms": 1507319998499,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 114479501
+    },
+    {
+      "symbol": "GER40",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609714949867,
+      "max_ts_ms": 1728072000140,
+      "holdout_min_ts_ms": 1647212402041,
+      "holdout_max_ts_ms": 1689969595251,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 89847691
+    }
+  ]
+}

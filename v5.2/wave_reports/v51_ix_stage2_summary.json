@@ -1,0 +1,94 @@
+{
+  "pipeline": "V51_INDEX_FOCUS",
+  "stage": 2,
+  "harvested_utc": "2026-12-10T09:26:53.549465+00:00",
+  "max_overlap": 0.35,
+  "max_overlap_pct": 35.0,
+  "total_reports": 4,
+  "total_certified": 0,
+  "total_saved": 0,
+  "total_rejected_overlap": 0,
+  "total_rejected_syntax": 0,
+  "harvested_component_files": [
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage2_components/frxeur_ix_super_comp_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage2_components/hkxhkd_ix_super_comp_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage2_components/spxusd_ix_super_comp_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage2_components/ukxgbp_ix_super_comp_disc_components.json"
+  ],
+  "rejected_overlap": [],
+  "rejected_syntax": [],
+  "results": [
+    {
+      "stage": 2,
+      "symbol": "FRXEUR",
+      "mode": "ix_super_comp",
+      "iid": 1,
+      "tested_configs": 168,
+      "disc_survivors": 24,
+      "holdout_finalists": 20,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "frxeur_ix_super_comp_disc_components.json"
+      ],
+      "elapsed_s": 450.7,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/frxeur_ix_super_comp_report.json"
+    },
+    {
+      "stage": 2,
+      "symbol": "HKXHKD",
+      "mode": "ix_super_comp",
+      "iid": 2,
+      "tested_configs": 103,
+      "disc_survivors": 23,
+      "holdout_finalists": 20,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "hkxhkd_ix_super_comp_disc_components.json"
+      ],
+      "elapsed_s": 325.8,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/hkxhkd_ix_super_comp_report.json"
+    },
+    {
+      "stage": 2,
+      "symbol": "SPXUSD",
+      "mode": "ix_super_comp",
+      "iid": 2,
+      "tested_configs": 163,
+      "disc_survivors": 24,
+      "holdout_finalists": 20,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "spxusd_ix_super_comp_disc_components.json"
+      ],
+      "elapsed_s": 277.1,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/spxusd_ix_super_comp_report.json"
+    },
+    {
+      "stage": 2,
+      "symbol": "UKXGBP",
+      "mode": "ix_super_comp",
+      "iid": 6,
+      "tested_configs": 134,
+      "disc_survivors": 24,
+      "holdout_finalists": 20,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "ukxgbp_ix_super_comp_disc_components.json"
+      ],
+      "elapsed_s": 420.5,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/ukxgbp_ix_super_comp_report.json"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "frontier": "plan1_multipair_rv_w2",
+  "wave": "wave2",
+  "symbols": [
+    {
+      "symbol": "EURGBP",
+      "tested_configs": 2756,
+      "disc_survivors": 0,
+      "holdout_finalists": 3,
+      "certified": 0,
+      "elapsed_s": 533.0
+    },
+    {
+      "symbol": "GBPCHF",
+      "tested_configs": 2792,
+      "disc_survivors": 5,
+      "holdout_finalists": 3,
+      "certified": 0,
+      "elapsed_s": 256.9
+    },
+    {
+      "symbol": "AUDCAD",
+      "tested_configs": 2744,
+      "disc_survivors": 0,
+      "holdout_finalists": 0,
+      "certified": 0,
+      "elapsed_s": 52.3
+    },
+    {
+      "symbol": "NZDCAD",
+      "tested_configs": 2756,
+      "disc_survivors": 0,
+      "holdout_finalists": 0,
+      "certified": 0,
+      "elapsed_s": 36.3
+    },
+    {
+      "symbol": "AUDNZD",
+      "tested_configs": 2768,
+      "disc_survivors": 1,
+      "holdout_finalists": 1,
+      "certified": 0,
+      "elapsed_s": 346.2
+    },
+    {
+      "symbol": "EURNZD",
+      "tested_configs": 2804,
+      "disc_survivors": 1,
+      "holdout_finalists": 5,
+      "certified": 0,
+      "elapsed_s": 495.8
+    },
+    {
+      "symbol": "USDCHF",
+      "tested_configs": 2804,
+      "disc_survivors": 0,
+      "holdout_finalists": 5,
+      "certified": 0,
+      "elapsed_s": 653.2
+    },
+    {
+      "symbol": "AUDUSD",
+      "tested_configs": 2828,
+      "disc_survivors": 2,
+      "holdout_finalists": 5,
+      "certified": 0,
+      "elapsed_s": 356.6
+    },
+    {
+      "symbol": "GBPUSD",
+      "tested_configs": 2840,
+      "disc_survivors": 4,
+      "holdout_finalists": 9,
+      "certified": 0,
+      "elapsed_s": 1064.5
+    },
+    {
+      "symbol": "USDCAD",
+      "tested_configs": 2816,
+      "disc_survivors": 1,
+      "holdout_finalists": 8,
+      "certified": 0,
+      "elapsed_s": 729.6
+    },
+    {
+      "symbol": "EURUSD",
+      "tested_configs": 2780,
+      "disc_survivors": 0,
+      "holdout_finalists": 6,
+      "certified": 0,
+      "elapsed_s": 825.7
+    },
+    {
+      "symbol": "GBPJPY",
+      "tested_configs": 2840,
+      "disc_survivors": 22,
+      "holdout_finalists": 11,
+      "certified": 0,
+      "elapsed_s": 1202.7
+    },
+    {
+      "symbol": "EURJPY",
+      "tested_configs": 2840,
+      "disc_survivors": 17,
+      "holdout_finalists": 11,
+      "certified": 0,
+      "elapsed_s": 1637.6
+    },
+    {
+      "symbol": "AUDJPY",
+      "tested_configs": 2828,
+      "disc_survivors": 7,
+      "holdout_finalists": 9,
+      "certified": 0,
+      "elapsed_s": 854.1
+    }
+  ],
+  "total_certified": 0,
+  "certified_strategies": []
+}

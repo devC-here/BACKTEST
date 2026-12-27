@@ -1,0 +1,981 @@
+{
+  "schema": "trd_v51_10yr_portfolio_v1",
+  "fleet_version": "5.1",
+  "generated_at_utc": "2026-12-13T04:20:08Z",
+  "account_basis_usd": 10000.0,
+  "era_years": 1.9231,
+  "manifest_strategy_count": 52,
+  "disk_strategy_count": 52,
+  "manifest_disk_parity": true,
+  "py_compile_verified_count": 52,
+  "py_compile_failed_count": 0,
+  "gate0_verified_count": 52,
+  "gate0_violations_total": 0,
+  "missing_tr_audit": {
+    "strategies_checked": 52,
+    "missing_tr_count": 0,
+    "missing_tr_strategies": [],
+    "count_mismatch_count": 0,
+    "count_mismatch_strategies": []
+  },
+  "asset_class_breakdown": {
+    "forex": {
+      "strategy_count": 38,
+      "symbols_active": [
+        "AUDJPY",
+        "AUDUSD",
+        "EURJPY",
+        "EURUSD",
+        "GBPJPY",
+        "GBPUSD",
+        "USDCAD",
+        "USDCHF"
+      ],
+      "symbols_reserved": [],
+      "by_tier": {
+        "HIGH_FREQ_EXCEPTION": 3,
+        "STRICT_DEPLOYABLE": 14,
+        "PORTFOLIO_COMPONENT": 21
+      }
+    },
+    "metal": {
+      "strategy_count": 3,
+      "symbols_active": [
+        "XAUUSD"
+      ],
+      "symbols_reserved": [
+        "XAUUSD"
+      ],
+      "by_tier": {
+        "PORTFOLIO_COMPONENT": 2,
+        "STRICT_DEPLOYABLE": 1
+      }
+    },
+    "index": {
+      "strategy_count": 11,
+      "symbols_active": [
+        "FRXEUR",
+        "HKXHKD",
+        "SPXUSD",
+        "UKXGBP"
+      ],
+      "symbols_reserved": [
+        "FRXEUR",
+        "HKXHKD",
+        "SPXUSD",
+        "UKXGBP"
+      ],
+      "by_tier": {
+        "PORTFOLIO_COMPONENT": 8,
+        "STRICT_DEPLOYABLE": 3
+      }
+    },
+    "stock": {
+      "strategy_count": 0,
+      "symbols_active": [],
+      "symbols_reserved": [],
+      "by_tier": {}
+    }
+  },
+  "smoke_checks": [
+    {
+      "strategy_id": "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_19M180",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 11,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "GBPJPY_TA_03_M120_D30_RN",
+      "symbol": "GBPJPY",
+      "ok": true,
+      "emitted_signals": 23,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_TA_01_M240_D14_RN",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 13,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_14M120",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 11,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_COMP_3X_SE_01M60_TA_01M240_TA_12M120",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 20,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_COMP_3X_SE_08M60_TA_01M180_TA_03M240",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 14,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "GBPJPY_COMP_3X_SE_02M240_TA_03M120_TA_02M240",
+      "symbol": "GBPJPY",
+      "ok": true,
+      "emitted_signals": 21,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_COMP_3X_SE_01M60_TA_01M180_TA_01M120",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 19,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURUSD_TA_01_M240_D36_RAW",
+      "symbol": "EURUSD",
+      "ok": true,
+      "emitted_signals": 7,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "AUDJPY_TA_14_M180_D33_RN",
+      "symbol": "AUDJPY",
+      "ok": true,
+      "emitted_signals": 2,
+      "tested_signals": 2,
+      "violations": 0
+    },
+    {
+      "strategy_id": "USDCHF_TA_17_M180_D26_RAW",
+      "symbol": "USDCHF",
+      "ok": true,
+      "emitted_signals": 0,
+      "tested_signals": 0,
+      "violations": 0
+    },
+    {
+      "strategy_id": "GBPJPY_COMP_2X_TA_14M120_TA_23M120",
+      "symbol": "GBPJPY",
+      "ok": true,
+      "emitted_signals": 3,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURUSD_COMP_3X_TA_13M240_TA_14M120_TA_22M180",
+      "symbol": "EURUSD",
+      "ok": true,
+      "emitted_signals": 0,
+      "tested_signals": 0,
+      "violations": 0
+    },
+    {
+      "strategy_id": "GBPJPY_COMP_3X_TA_01M120_SE_02M240_TA_01M240",
+      "symbol": "GBPJPY",
+      "ok": true,
+      "emitted_signals": 24,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_COMP_3X_TA_03M240_TA_01M120_TA_14M120",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 10,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "AUDJPY_COMP_3X_TA_09M180_TA_14M60_TA_22M120",
+      "symbol": "AUDJPY",
+      "ok": true,
+      "emitted_signals": 9,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "USDCAD_MR_01_M240_REF007",
+      "symbol": "USDCAD",
+      "ok": true,
+      "emitted_signals": 0,
+      "tested_signals": 0,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURUSD_COMP_2X_TA_22M180_SE_02M60",
+      "symbol": "EURUSD",
+      "ok": true,
+      "emitted_signals": 4,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_COMP_3X_TA_01M240_TA_12M120_TA_01M180",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 28,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_COMP_2X_TA_14M120_SW_05M120",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 3,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_COMP_2X_TA_14M120_SE_02M240",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 8,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "AUDUSD_SX_01_M180_REF036",
+      "symbol": "AUDUSD",
+      "ok": true,
+      "emitted_signals": 0,
+      "tested_signals": 0,
+      "violations": 0
+    },
+    {
+      "strategy_id": "GBPUSD_MX_03_M120_REF018",
+      "symbol": "GBPUSD",
+      "ok": true,
+      "emitted_signals": 11,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_COMP_3X_TA_01M240_TA_09M240_SE_01M60",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 27,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURUSD_COMP_3X_TA_14M120_TA_01M180_SE_02M120",
+      "symbol": "EURUSD",
+      "ok": true,
+      "emitted_signals": 17,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURUSD_COMP_3X_TA_14M120_HX_01M180_TA_22M180",
+      "symbol": "EURUSD",
+      "ok": true,
+      "emitted_signals": 4,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURUSD_COMP_3X_TA_22M180_SE_02M120_TA_13M120",
+      "symbol": "EURUSD",
+      "ok": true,
+      "emitted_signals": 10,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURUSD_COMP_2X_TA_12M120_TA_22M180",
+      "symbol": "EURUSD",
+      "ok": true,
+      "emitted_signals": 11,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "USDCAD_COMP_2X_SW_04M240_CX_03M240",
+      "symbol": "USDCAD",
+      "ok": true,
+      "emitted_signals": 12,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_COMP_2X_TA_14M120_TA_10M180",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 6,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "USDCAD_COMP_3X_SW_03M240_OX_01M180_OX_01M240",
+      "symbol": "USDCAD",
+      "ok": true,
+      "emitted_signals": 18,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "USDCHF_COMP_2X_QX_01M180_AX_03M240",
+      "symbol": "USDCHF",
+      "ok": true,
+      "emitted_signals": 7,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "AUDJPY_COMP_2X_SW_04M120_TA_02M180",
+      "symbol": "AUDJPY",
+      "ok": true,
+      "emitted_signals": 9,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_HYB2NT_MS05M60_SE02M180_3_26",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 17,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "EURJPY_HYB3NT_MS05M60_TA01M240_TA01M120_3_14_20",
+      "symbol": "EURJPY",
+      "ok": true,
+      "emitted_signals": 22,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "GBPJPY_HYB2TR_MS09M120_TA14M120_13_14",
+      "symbol": "GBPJPY",
+      "ok": true,
+      "emitted_signals": 3,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "GBPUSD_MC3_MS04M60_MS04M120_MS01M120_2_5_12",
+      "symbol": "GBPUSD",
+      "ok": true,
+      "emitted_signals": 0,
+      "tested_signals": 0,
+      "violations": 0
+    },
+    {
+      "strategy_id": "USDCHF_MC3_MS05M60_MS05M120_MS01M240_2_8_10",
+      "symbol": "USDCHF",
+      "ok": true,
+      "emitted_signals": 19,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "FRXEUR_CX_03_M240_REF055",
+      "symbol": "FRXEUR",
+      "ok": true,
+      "emitted_signals": 20,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "UKXGBP_QX_02_M120_REF061",
+      "symbol": "UKXGBP",
+      "ok": true,
+      "emitted_signals": 5,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "XAUUSD_RX_03_M240_REF021",
+      "symbol": "XAUUSD",
+      "ok": true,
+      "emitted_signals": 0,
+      "tested_signals": 0,
+      "violations": 0
+    },
+    {
+      "strategy_id": "XAUUSD_TA_03_M240_S15_010",
+      "symbol": "XAUUSD",
+      "ok": true,
+      "emitted_signals": 1,
+      "tested_signals": 1,
+      "violations": 0
+    },
+    {
+      "strategy_id": "XAUUSD_C2_4X_HX_01M180_TA_01M60_SE_01M240",
+      "symbol": "XAUUSD",
+      "ok": true,
+      "emitted_signals": 1,
+      "tested_signals": 1,
+      "violations": 0
+    },
+    {
+      "strategy_id": "UKXGBP_IXSC_NT_4X_TA_17M120_IX_15M60_CM_05M60_IX_12M60_03252627",
+      "symbol": "UKXGBP",
+      "ok": true,
+      "emitted_signals": 8,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213",
+      "symbol": "HKXHKD",
+      "ok": true,
+      "emitted_signals": 8,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824",
+      "symbol": "HKXHKD",
+      "ok": true,
+      "emitted_signals": 13,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016",
+      "symbol": "HKXHKD",
+      "ok": true,
+      "emitted_signals": 10,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031",
+      "symbol": "SPXUSD",
+      "ok": true,
+      "emitted_signals": 15,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "UKXGBP_IXRC_NT_2X_SE_11M240_IX_12M60_1127",
+      "symbol": "UKXGBP",
+      "ok": true,
+      "emitted_signals": 1,
+      "tested_signals": 1,
+      "violations": 0
+    },
+    {
+      "strategy_id": "HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222",
+      "symbol": "HKXHKD",
+      "ok": true,
+      "emitted_signals": 8,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521",
+      "symbol": "SPXUSD",
+      "ok": true,
+      "emitted_signals": 3,
+      "tested_signals": 3,
+      "violations": 0
+    },
+    {
+      "strategy_id": "SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819",
+      "symbol": "SPXUSD",
+      "ok": true,
+      "emitted_signals": 20,
+      "tested_signals": 3,
+      "violations": 0
+    }
+  ],
+  "v50_forex_base": {
+    "portfolio_name": "v50_forex_base",
+    "strategy_count": 38,
+    "symbols": [
+      "AUDJPY",
+      "AUDUSD",
+      "EURJPY",
+      "EURUSD",
+      "GBPJPY",
+      "GBPUSD",
+      "USDCAD",
+      "USDCHF"
+    ],
+    "strategy_ids": [
+      "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_19M180",
+      "GBPJPY_TA_03_M120_D30_RN",
+      "EURJPY_TA_01_M240_D14_RN",
+      "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_14M120",
+      "EURJPY_COMP_3X_SE_01M60_TA_01M240_TA_12M120",
+      "EURJPY_COMP_3X_SE_08M60_TA_01M180_TA_03M240",
+      "GBPJPY_COMP_3X_SE_02M240_TA_03M120_TA_02M240",
+      "EURJPY_COMP_3X_SE_01M60_TA_01M180_TA_01M120",
+      "EURUSD_TA_01_M240_D36_RAW",
+      "AUDJPY_TA_14_M180_D33_RN",
+      "USDCHF_TA_17_M180_D26_RAW",
+      "GBPJPY_COMP_2X_TA_14M120_TA_23M120",
+      "EURUSD_COMP_3X_TA_13M240_TA_14M120_TA_22M180",
+      "GBPJPY_COMP_3X_TA_01M120_SE_02M240_TA_01M240",
+      "EURJPY_COMP_3X_TA_03M240_TA_01M120_TA_14M120",
+      "AUDJPY_COMP_3X_TA_09M180_TA_14M60_TA_22M120",
+      "USDCAD_MR_01_M240_REF007",
+      "EURUSD_COMP_2X_TA_22M180_SE_02M60",
+      "EURJPY_COMP_3X_TA_01M240_TA_12M120_TA_01M180",
+      "EURJPY_COMP_2X_TA_14M120_SW_05M120",
+      "EURJPY_COMP_2X_TA_14M120_SE_02M240",
+      "AUDUSD_SX_01_M180_REF036",
+      "GBPUSD_MX_03_M120_REF018",
+      "EURJPY_COMP_3X_TA_01M240_TA_09M240_SE_01M60",
+      "EURUSD_COMP_3X_TA_14M120_TA_01M180_SE_02M120",
+      "EURUSD_COMP_3X_TA_14M120_HX_01M180_TA_22M180",
+      "EURUSD_COMP_3X_TA_22M180_SE_02M120_TA_13M120",
+      "EURUSD_COMP_2X_TA_12M120_TA_22M180",
+      "USDCAD_COMP_2X_SW_04M240_CX_03M240",
+      "EURJPY_COMP_2X_TA_14M120_TA_10M180",
+      "USDCAD_COMP_3X_SW_03M240_OX_01M180_OX_01M240",
+      "USDCHF_COMP_2X_QX_01M180_AX_03M240",
+      "AUDJPY_COMP_2X_SW_04M120_TA_02M180",
+      "EURJPY_HYB2NT_MS05M60_SE02M180_3_26",
+      "EURJPY_HYB3NT_MS05M60_TA01M240_TA01M120_3_14_20",
+      "GBPJPY_HYB2TR_MS09M120_TA14M120_13_14",
+      "GBPUSD_MC3_MS04M60_MS04M120_MS01M120_2_5_12",
+      "USDCHF_MC3_MS05M60_MS05M120_MS01M240_2_8_10"
+    ],
+    "comb_ann_return_pct": 303.9,
+    "worst_dd_pct": 62.22,
+    "portfolio_calmar": 4.88,
+    "era_2015_2019": {
+      "years": 1.9231,
+      "trades": 4511,
+      "trades_per_yr": 2345.7,
+      "wr": 43.1,
+      "pf": 1.34,
+      "total_return_pct": 571.47,
+      "ann_return_pct": 297.16,
+      "max_dd_pct": 39.25,
+      "calmar": 7.57
+    },
+    "era_2021_2026": {
+      "years": 1.9231,
+      "trades": 5047,
+      "trades_per_yr": 2624.4,
+      "wr": 41.8,
+      "pf": 1.3,
+      "total_return_pct": 597.37,
+      "ann_return_pct": 310.63,
+      "max_dd_pct": 62.22,
+      "calmar": 4.99
+    },
+    "era_2015_2019_stress_13x": {
+      "years": 1.9231,
+      "trades": 4482,
+      "trades_per_yr": 2330.6,
+      "wr": 43.0,
+      "pf": 1.33,
+      "total_return_pct": 551.29,
+      "ann_return_pct": 286.67,
+      "max_dd_pct": 42.08,
+      "calmar": 6.81
+    },
+    "era_2021_2026_stress_13x": {
+      "years": 1.9231,
+      "trades": 4877,
+      "trades_per_yr": 2536.0,
+      "wr": 41.0,
+      "pf": 1.24,
+      "total_return_pct": 478.2,
+      "ann_return_pct": 248.66,
+      "max_dd_pct": 69.2,
+      "calmar": 3.59
+    }
+  },
+  "v51_non_fx_multiasset": {
+    "portfolio_name": "v51_non_fx_multiasset",
+    "strategy_count": 14,
+    "symbols": [
+      "FRXEUR",
+      "HKXHKD",
+      "SPXUSD",
+      "UKXGBP",
+      "XAUUSD"
+    ],
+    "strategy_ids": [
+      "FRXEUR_CX_03_M240_REF055",
+      "UKXGBP_QX_02_M120_REF061",
+      "XAUUSD_RX_03_M240_REF021",
+      "XAUUSD_TA_03_M240_S15_010",
+      "XAUUSD_C2_4X_HX_01M180_TA_01M60_SE_01M240",
+      "UKXGBP_IXSC_NT_4X_TA_17M120_IX_15M60_CM_05M60_IX_12M60_03252627",
+      "HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213",
+      "HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824",
+      "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016",
+      "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031",
+      "UKXGBP_IXRC_NT_2X_SE_11M240_IX_12M60_1127",
+      "HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222",
+      "SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521",
+      "SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819"
+    ],
+    "comb_ann_return_pct": 67.75,
+    "worst_dd_pct": 11.72,
+    "portfolio_calmar": 5.78,
+    "era_2015_2019": {
+      "years": 1.9231,
+      "trades": 1014,
+      "trades_per_yr": 527.3,
+      "wr": 41.9,
+      "pf": 1.4,
+      "total_return_pct": 146.04,
+      "ann_return_pct": 75.94,
+      "max_dd_pct": 11.72,
+      "calmar": 6.48
+    },
+    "era_2021_2026": {
+      "years": 1.9231,
+      "trades": 825,
+      "trades_per_yr": 429.0,
+      "wr": 41.5,
+      "pf": 1.39,
+      "total_return_pct": 114.53,
+      "ann_return_pct": 59.56,
+      "max_dd_pct": 10.16,
+      "calmar": 5.86
+    },
+    "era_2015_2019_stress_13x": {
+      "years": 1.9231,
+      "trades": 1023,
+      "trades_per_yr": 532.0,
+      "wr": 41.3,
+      "pf": 1.35,
+      "total_return_pct": 132.63,
+      "ann_return_pct": 68.97,
+      "max_dd_pct": 11.41,
+      "calmar": 6.04
+    },
+    "era_2021_2026_stress_13x": {
+      "years": 1.9231,
+      "trades": 827,
+      "trades_per_yr": 430.0,
+      "wr": 40.9,
+      "pf": 1.34,
+      "total_return_pct": 100.87,
+      "ann_return_pct": 52.45,
+      "max_dd_pct": 10.8,
+      "calmar": 4.86
+    }
+  },
+  "v51_all_certified_fleet": {
+    "portfolio_name": "v51_all_certified_fleet",
+    "strategy_count": 52,
+    "symbols": [
+      "AUDJPY",
+      "AUDUSD",
+      "EURJPY",
+      "EURUSD",
+      "FRXEUR",
+      "GBPJPY",
+      "GBPUSD",
+      "HKXHKD",
+      "SPXUSD",
+      "UKXGBP",
+      "USDCAD",
+      "USDCHF",
+      "XAUUSD"
+    ],
+    "strategy_ids": [
+      "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_19M180",
+      "GBPJPY_TA_03_M120_D30_RN",
+      "EURJPY_TA_01_M240_D14_RN",
+      "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_14M120",
+      "EURJPY_COMP_3X_SE_01M60_TA_01M240_TA_12M120",
+      "EURJPY_COMP_3X_SE_08M60_TA_01M180_TA_03M240",
+      "GBPJPY_COMP_3X_SE_02M240_TA_03M120_TA_02M240",
+      "EURJPY_COMP_3X_SE_01M60_TA_01M180_TA_01M120",
+      "EURUSD_TA_01_M240_D36_RAW",
+      "AUDJPY_TA_14_M180_D33_RN",
+      "USDCHF_TA_17_M180_D26_RAW",
+      "GBPJPY_COMP_2X_TA_14M120_TA_23M120",
+      "EURUSD_COMP_3X_TA_13M240_TA_14M120_TA_22M180",
+      "GBPJPY_COMP_3X_TA_01M120_SE_02M240_TA_01M240",
+      "EURJPY_COMP_3X_TA_03M240_TA_01M120_TA_14M120",
+      "AUDJPY_COMP_3X_TA_09M180_TA_14M60_TA_22M120",
+      "USDCAD_MR_01_M240_REF007",
+      "EURUSD_COMP_2X_TA_22M180_SE_02M60",
+      "EURJPY_COMP_3X_TA_01M240_TA_12M120_TA_01M180",
+      "EURJPY_COMP_2X_TA_14M120_SW_05M120",
+      "EURJPY_COMP_2X_TA_14M120_SE_02M240",
+      "AUDUSD_SX_01_M180_REF036",
+      "GBPUSD_MX_03_M120_REF018",
+      "EURJPY_COMP_3X_TA_01M240_TA_09M240_SE_01M60",
+      "EURUSD_COMP_3X_TA_14M120_TA_01M180_SE_02M120",
+      "EURUSD_COMP_3X_TA_14M120_HX_01M180_TA_22M180",
+      "EURUSD_COMP_3X_TA_22M180_SE_02M120_TA_13M120",
+      "EURUSD_COMP_2X_TA_12M120_TA_22M180",
+      "USDCAD_COMP_2X_SW_04M240_CX_03M240",
+      "EURJPY_COMP_2X_TA_14M120_TA_10M180",
+      "USDCAD_COMP_3X_SW_03M240_OX_01M180_OX_01M240",
+      "USDCHF_COMP_2X_QX_01M180_AX_03M240",
+      "AUDJPY_COMP_2X_SW_04M120_TA_02M180",
+      "EURJPY_HYB2NT_MS05M60_SE02M180_3_26",
+      "EURJPY_HYB3NT_MS05M60_TA01M240_TA01M120_3_14_20",
+      "GBPJPY_HYB2TR_MS09M120_TA14M120_13_14",
+      "GBPUSD_MC3_MS04M60_MS04M120_MS01M120_2_5_12",
+      "USDCHF_MC3_MS05M60_MS05M120_MS01M240_2_8_10",
+      "FRXEUR_CX_03_M240_REF055",
+      "UKXGBP_QX_02_M120_REF061",
+      "XAUUSD_RX_03_M240_REF021",
+      "XAUUSD_TA_03_M240_S15_010",
+      "XAUUSD_C2_4X_HX_01M180_TA_01M60_SE_01M240",
+      "UKXGBP_IXSC_NT_4X_TA_17M120_IX_15M60_CM_05M60_IX_12M60_03252627",
+      "HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213",
+      "HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824",
+      "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016",
+      "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031",
+      "UKXGBP_IXRC_NT_2X_SE_11M240_IX_12M60_1127",
+      "HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222",
+      "SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521",
+      "SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819"
+    ],
+    "comb_ann_return_pct": 371.64,
+    "worst_dd_pct": 61.4,
+    "portfolio_calmar": 6.05,
+    "era_2015_2019": {
+      "years": 1.9231,
+      "trades": 5525,
+      "trades_per_yr": 2873.0,
+      "wr": 42.9,
+      "pf": 1.35,
+      "total_return_pct": 717.5,
+      "ann_return_pct": 373.1,
+      "max_dd_pct": 38.97,
+      "calmar": 9.57
+    },
+    "era_2021_2026": {
+      "years": 1.9231,
+      "trades": 5872,
+      "trades_per_yr": 3053.4,
+      "wr": 41.8,
+      "pf": 1.31,
+      "total_return_pct": 711.9,
+      "ann_return_pct": 370.19,
+      "max_dd_pct": 61.4,
+      "calmar": 6.03
+    },
+    "era_2015_2019_stress_13x": {
+      "years": 1.9231,
+      "trades": 5505,
+      "trades_per_yr": 2862.6,
+      "wr": 42.7,
+      "pf": 1.33,
+      "total_return_pct": 683.92,
+      "ann_return_pct": 355.64,
+      "max_dd_pct": 41.59,
+      "calmar": 8.55
+    },
+    "era_2021_2026_stress_13x": {
+      "years": 1.9231,
+      "trades": 5704,
+      "trades_per_yr": 2966.1,
+      "wr": 41.0,
+      "pf": 1.26,
+      "total_return_pct": 579.07,
+      "ann_return_pct": 301.12,
+      "max_dd_pct": 70.54,
+      "calmar": 4.27
+    }
+  },
+  "v51_non_overlapping_fleet": {
+    "portfolio_name": "v51_non_overlapping_fleet",
+    "strategy_count": 39,
+    "symbols": [
+      "AUDJPY",
+      "AUDUSD",
+      "EURJPY",
+      "EURUSD",
+      "FRXEUR",
+      "GBPJPY",
+      "GBPUSD",
+      "HKXHKD",
+      "SPXUSD",
+      "UKXGBP",
+      "USDCAD",
+      "USDCHF",
+      "XAUUSD"
+    ],
+    "strategy_ids": [
+      "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_14M120",
+      "EURUSD_COMP_3X_TA_22M180_SE_02M120_TA_13M120",
+      "EURJPY_COMP_3X_SE_01M60_TA_01M240_TA_12M120",
+      "EURJPY_COMP_3X_TA_01M240_TA_12M120_TA_01M180",
+      "GBPJPY_COMP_3X_TA_01M120_SE_02M240_TA_01M240",
+      "AUDJPY_COMP_3X_TA_09M180_TA_14M60_TA_22M120",
+      "EURUSD_COMP_2X_TA_12M120_TA_22M180",
+      "USDCAD_COMP_3X_SW_03M240_OX_01M180_OX_01M240",
+      "EURJPY_COMP_2X_TA_14M120_TA_10M180",
+      "EURJPY_COMP_3X_TA_01M240_TA_09M240_SE_01M60",
+      "GBPJPY_COMP_3X_SE_02M240_TA_03M120_TA_02M240",
+      "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016",
+      "EURUSD_COMP_3X_TA_14M120_HX_01M180_TA_22M180",
+      "UKXGBP_IXSC_NT_4X_TA_17M120_IX_15M60_CM_05M60_IX_12M60_03252627",
+      "USDCAD_MR_01_M240_REF007",
+      "XAUUSD_C2_4X_HX_01M180_TA_01M60_SE_01M240",
+      "AUDJPY_COMP_2X_SW_04M120_TA_02M180",
+      "GBPUSD_MC3_MS04M60_MS04M120_MS01M120_2_5_12",
+      "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031",
+      "XAUUSD_TA_03_M240_S15_010",
+      "HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213",
+      "GBPUSD_MX_03_M120_REF018",
+      "FRXEUR_CX_03_M240_REF055",
+      "UKXGBP_IXRC_NT_2X_SE_11M240_IX_12M60_1127",
+      "EURUSD_TA_01_M240_D36_RAW",
+      "XAUUSD_RX_03_M240_REF021",
+      "SPXUSD_IXRC2_NT_3X_CM_01M240_VX_02M120_IX_30M240_010521",
+      "HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824",
+      "GBPJPY_HYB2TR_MS09M120_TA14M120_13_14",
+      "USDCHF_MC3_MS05M60_MS05M120_MS01M240_2_8_10",
+      "SPXUSD_IXRC2_NTC3_2X_IX_11M180_CM_08M240_0819",
+      "AUDJPY_TA_14_M180_D33_RN",
+      "USDCHF_COMP_2X_QX_01M180_AX_03M240",
+      "USDCHF_TA_17_M180_D26_RAW",
+      "HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222",
+      "EURJPY_HYB2NT_MS05M60_SE02M180_3_26",
+      "GBPJPY_COMP_2X_TA_14M120_TA_23M120",
+      "AUDUSD_SX_01_M180_REF036",
+      "UKXGBP_QX_02_M120_REF061"
+    ],
+    "comb_ann_return_pct": 260.68,
+    "worst_dd_pct": 33.18,
+    "portfolio_calmar": 7.86,
+    "era_2015_2019": {
+      "years": 1.9231,
+      "trades": 3612,
+      "trades_per_yr": 1878.2,
+      "wr": 43.0,
+      "pf": 1.38,
+      "total_return_pct": 520.89,
+      "ann_return_pct": 270.86,
+      "max_dd_pct": 24.55,
+      "calmar": 11.03
+    },
+    "era_2021_2026": {
+      "years": 1.9231,
+      "trades": 3769,
+      "trades_per_yr": 1959.9,
+      "wr": 42.7,
+      "pf": 1.33,
+      "total_return_pct": 481.74,
+      "ann_return_pct": 250.51,
+      "max_dd_pct": 33.18,
+      "calmar": 7.55
+    },
+    "era_2015_2019_stress_13x": {
+      "years": 1.9231,
+      "trades": 3605,
+      "trades_per_yr": 1874.6,
+      "wr": 42.7,
+      "pf": 1.35,
+      "total_return_pct": 487.26,
+      "ann_return_pct": 253.38,
+      "max_dd_pct": 25.76,
+      "calmar": 9.84
+    },
+    "era_2021_2026_stress_13x": {
+      "years": 1.9231,
+      "trades": 3658,
+      "trades_per_yr": 1902.2,
+      "wr": 41.9,
+      "pf": 1.27,
+      "total_return_pct": 395.08,
+      "ann_return_pct": 205.44,
+      "max_dd_pct": 34.37,
+      "calmar": 5.98
+    }
+  },
+  "v51_diversified_one_per_symbol": {
+    "portfolio_name": "v51_diversified_one_per_symbol",
+    "strategy_count": 13,
+    "symbols": [
+      "AUDJPY",
+      "AUDUSD",
+      "EURJPY",
+      "EURUSD",
+      "FRXEUR",
+      "GBPJPY",
+      "GBPUSD",
+      "HKXHKD",
+      "SPXUSD",
+      "UKXGBP",
+      "USDCAD",
+      "USDCHF",
+      "XAUUSD"
+    ],
+    "strategy_ids": [
+      "AUDJPY_COMP_3X_TA_09M180_TA_14M60_TA_22M120",
+      "AUDUSD_SX_01_M180_REF036",
+      "EURJPY_COMP_3X_TA_01M180_TA_03M240_TA_14M120",
+      "EURUSD_COMP_3X_TA_22M180_SE_02M120_TA_13M120",
+      "FRXEUR_CX_03_M240_REF055",
+      "GBPJPY_COMP_3X_TA_01M120_SE_02M240_TA_01M240",
+      "GBPUSD_MC3_MS04M60_MS04M120_MS01M120_2_5_12",
+      "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016",
+      "SPXUSD_IXRC_NT_3X_CM_01M240_SE_08M120_IX_23M180_011031",
+      "UKXGBP_IXSC_NT_4X_TA_17M120_IX_15M60_CM_05M60_IX_12M60_03252627",
+      "USDCAD_COMP_3X_SW_03M240_OX_01M180_OX_01M240",
+      "USDCHF_MC3_MS05M60_MS05M120_MS01M240_2_8_10",
+      "XAUUSD_C2_4X_HX_01M180_TA_01M60_SE_01M240"
+    ],
+    "comb_ann_return_pct": 108.23,
+    "worst_dd_pct": 20.43,
+    "portfolio_calmar": 5.3,
+    "era_2015_2019": {
+      "years": 1.9231,
+      "trades": 1433,
+      "trades_per_yr": 745.2,
+      "wr": 43.6,
+      "pf": 1.43,
+      "total_return_pct": 232.07,
+      "ann_return_pct": 120.68,
+      "max_dd_pct": 14.5,
+      "calmar": 8.32
+    },
+    "era_2021_2026": {
+      "years": 1.9231,
+      "trades": 1437,
+      "trades_per_yr": 747.2,
+      "wr": 41.9,
+      "pf": 1.33,
+      "total_return_pct": 184.2,
+      "ann_return_pct": 95.78,
+      "max_dd_pct": 20.43,
+      "calmar": 4.69
+    },
+    "era_2015_2019_stress_13x": {
+      "years": 1.9231,
+      "trades": 1428,
+      "trades_per_yr": 742.6,
+      "wr": 42.9,
+      "pf": 1.38,
+      "total_return_pct": 206.77,
+      "ann_return_pct": 107.52,
+      "max_dd_pct": 13.08,
+      "calmar": 8.22
+    },
+    "era_2021_2026_stress_13x": {
+      "years": 1.9231,
+      "trades": 1386,
+      "trades_per_yr": 720.7,
+      "wr": 41.4,
+      "pf": 1.29,
+      "total_return_pct": 161.12,
+      "ann_return_pct": 83.78,
+      "max_dd_pct": 19.09,
+      "calmar": 4.39
+    }
+  }
+}

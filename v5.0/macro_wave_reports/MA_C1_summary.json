@@ -1,0 +1,170 @@
+{
+  "ta_id": "MA_C1",
+  "family_name": "MA_C1",
+  "symbols": [
+    {
+      "symbol": "WTIUSD",
+      "tested": 664,
+      "hope_seeds": 0,
+      "refined_surv": 0,
+      "disc_surv": 585,
+      "finalists": 11,
+      "certified": 0,
+      "elapsed_s": 241.4
+    }
+  ],
+  "new_certified_count": 0,
+  "new_certified": [],
+  "top_diagnostics": [
+    {
+      "candidate_id": "WTIUSD_COMP_3X_MR_03M240_SE_01M240_TA_14M180",
+      "symbol": "WTIUSD",
+      "family": "C01",
+      "family_name": "SINGLE_POS_MULTI_REGIME_COMPOSITE",
+      "tf": 15,
+      "idxs": [
+        3,
+        6,
+        8
+      ],
+      "components": [
+        {
+          "candidate_id": "WTIUSD_MR_03_M240_REF014",
+          "family": "MR_03",
+          "tf": 240,
+          "params": {
+            "lb": 56,
+            "mode": "decile_fade",
+            "adx_max": 28.0,
+            "exit_mode": "tp_time",
+            "sl_m": 1.5,
+            "tp_m": 2.8,
+            "max_hold": 24,
+            "atr_max": 1.75,
+            "roll_flat": 0,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 75.0,
+            "entry_ref": "candle_confirm",
+            "risk_usd": 72.0
+          }
+        },
+        {
+          "candidate_id": "WTIUSD_SE_01_M240_REF075",
+          "family": "SE_01",
+          "tf": 240,
+          "params": {
+            "mode": "tom_drift",
+            "dir_m": "momentum",
+            "sess": "london_ny",
+            "exit_mode": "chandelier_22",
+            "sl_m": 1.2,
+            "tp_m": 4.2,
+            "max_hold": 28,
+            "atr_max": 1.65,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 75.0,
+            "entry_ref": "h4_strict",
+            "risk_usd": 80.0,
+            "roll_flat": 0
+          }
+        },
+        {
+          "candidate_id": "WTIUSD_TA_14_M180_REF087",
+          "family": "TA_14",
+          "tf": 180,
+          "params": {
+            "trip": [
+              5,
+              15,
+              40
+            ],
+            "osc": "ibs",
+            "er_min": 0.25,
+            "sess": "all_clean",
+            "atr_max": 1.7,
+            "exit_mode": "be_ratchet",
+            "sl_m": 1.1,
+            "tp_m": 2.4,
+            "max_hold": 16,
+            "sizing_mode": "atr_norm",
+            "target_risk_usd": 75.0,
+            "entry_ref": "no_runaway_adx",
+            "risk_usd": 75.0,
+            "roll_flat": 0
+          }
+        }
+      ],
+      "max_spread": 8.0,
+      "enable_trail": true,
+      "disc_tier": "STRICT_DISC",
+      "disc_score": 66.72,
+      "diag_score": 30.14,
+      "disc_viability": {
+        "comb_ann_return_pct": 16.63,
+        "worst_dd_pct": 8.03,
+        "worst_calmar": 2.07,
+        "min_trades_per_yr": 64.0,
+        "avg_trades_per_yr": 69.7,
+        "stress_both_pos": true
+      },
+      "disc_15_19": {
+        "years": 4.5,
+        "trades": 288,
+        "trades_per_yr": 64.0,
+        "wr": 48.3,
+        "pf": 1.72,
+        "net": 3442.2,
+        "ann_pips": 764.9,
+        "max_dd": 388.6,
+        "t": 3.76,
+        "ex3": 3033.6,
+        "ann_return_pct": 15.3,
+        "total_return_pct": 68.84,
+        "max_dd_pct": 7.77,
+        "calmar": 1.97,
+        "avg_lot": 0.119,
+        "max_lot_used": 0.3
+      },
+      "disc_21_26": {
+        "years": 2.4038,
+        "trades": 181,
+        "trades_per_yr": 75.3,
+        "wr": 46.4,
+        "pf": 1.75,
+        "net": 2297.1,
+        "ann_pips": 955.6,
+        "max_dd": 401.6,
+        "t": 3.13,
+        "ex3": 1878.8,
+        "ann_return_pct": 19.11,
+        "total_return_pct": 45.94,
+        "max_dd_pct": 8.03,
+        "calmar": 2.38,
+        "avg_lot": 0.084,
+        "max_lot_used": 0.18
+      },
+      "disc_combined": {
+        "years": 6.9038,
+        "trades": 469,
+        "trades_per_yr": 67.9,
+        "wr": 47.5,
+        "pf": 1.73,
+        "net": 5739.3,
+        "ann_pips": 831.3,
+        "max_dd": 401.6,
+        "t": 4.9,
+        "ex3": 5313.7,
+        "ann_return_pct": 16.63,
+        "total_return_pct": 114.79,
+        "max_dd_pct": 8.03,
+        "calmar": 2.07,
+        "avg_lot": 0.106,
+        "max_lot_used": 0.3
+      },
+      "sizing_mode": "atr_norm",
+      "target_risk_usd": 75.0,
+      "min_lot": 0.01,
+      "max_lot": 2.0
+    }
+  ]
+}

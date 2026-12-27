@@ -16,6 +16,8 @@ DEFAULT_ENTRY_SLIPPAGE_PIPS = 0.20
 WARMUP_TICKS = 100000
 
 PIP_SIZES: Dict[str, float] = {
+    "AUDJPY": 0.01,
+    "EURJPY": 0.01,
     "GBPJPY": 0.01,
     "USDJPY": 0.01,
     "EURUSD": 0.0001,
@@ -27,6 +29,9 @@ PIP_SIZES: Dict[str, float] = {
     "AUDNZD": 0.0001,
     "EURGBP": 0.0001,
     "NZDCAD": 0.0001,
+    "EURCHF": 0.0001,
+    "NZDCHF": 0.0001,
+    "GBPNZD": 0.0001,
     "AUDUSD": 0.0001,
     "NZDUSD": 0.0001,
     "USDCHF": 0.0001,
@@ -39,6 +44,8 @@ PIP_VALUES_USD: Dict[str, float] = {
     "NZDUSD": 10.00,
     "USDJPY": 6.34,
     "GBPJPY": 6.34,
+    "EURJPY": 6.34,
+    "AUDJPY": 6.34,
     "USDCAD": 7.12,
     "AUDCAD": 7.12,
     "NZDCAD": 7.12,
@@ -47,6 +54,9 @@ PIP_VALUES_USD: Dict[str, float] = {
     "EURGBP": 11.99,
     "EURNZD": 5.56,
     "AUDNZD": 5.56,
+    "GBPNZD": 5.56,
+    "EURCHF": 12.25,
+    "NZDCHF": 12.25,
 }
 
 

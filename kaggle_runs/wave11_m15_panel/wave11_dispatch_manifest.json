@@ -1,0 +1,142 @@
+{
+  "instance": 1,
+  "username": "devchaudharyyyy",
+  "mode": "pushed",
+  "schema_columns": [
+    "symbol",
+    "era",
+    "bar_close_ms",
+    "open",
+    "high",
+    "low",
+    "close",
+    "mean_spread_pips",
+    "tick_count",
+    "m15_ofi",
+    "m15_rv",
+    "m15_bv"
+  ],
+  "compression": "zstd",
+  "expected_symbols": [
+    "AUDJPY",
+    "AUDUSD",
+    "DJI30",
+    "EURJPY",
+    "EURUSD",
+    "FRXEUR",
+    "GBPJPY",
+    "GBPUSD",
+    "GER40",
+    "HKXHKD",
+    "SPXUSD",
+    "UKXGBP",
+    "USDCAD",
+    "USDCHF",
+    "XAUUSD"
+  ],
+  "expected_eras": [
+    "era_2015_2019",
+    "era_2021_2026"
+  ],
+  "updated_at_utc": "2026-12-25T19:30:40.963821+00:00",
+  "slots": [
+    {
+      "slot": "w11_cpu_fx_s14",
+      "accel": "cpu",
+      "machine_shape": null,
+      "iid": 1,
+      "username": "devchaudharyyyy",
+      "slug": "devchaudharyyyy/trd-k1-w11-cpu-m15-fx-s14",
+      "title": "TRD K1 W11 CPU M15 FX S14",
+      "symbols": [
+        "EURUSD",
+        "USDCAD",
+        "AUDJPY",
+        "AUDUSD"
+      ],
+      "datasets": [
+        "devchaudharyyy2/trd-10yr-ticks-shard-1",
+        "devchaudharyyy2/trd-10yr-ticks-shard-4",
+        "devchaudharyyyy/trd-10yr-code-sync"
+      ],
+      "kdir": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\kaggle_runs\\wave11_m15_panel\\w11_cpu_fx_s14",
+      "push_rc": 0,
+      "push_out": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/devchaudharyyyy/trd-k1-w11-cpu-m15-fx-s14",
+      "pushed_at_utc": "2026-12-25T19:29:57.807259+00:00"
+    },
+    {
+      "slot": "w11_tpu_fx_s5",
+      "accel": "tpu",
+      "machine_shape": "TpuV5E8",
+      "iid": 1,
+      "username": "devchaudharyyyy",
+      "slug": "devchaudharyyyy/trd-k1-w11-tpu-m15-fx-s5",
+      "title": "TRD K1 W11 TPU M15 FX S5",
+      "symbols": [
+        "EURJPY"
+      ],
+      "datasets": [
+        "devchaudharyyy2/trd-10yr-ticks-shard-5",
+        "devchaudharyyyy/trd-10yr-code-sync"
+      ],
+      "kdir": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\kaggle_runs\\wave11_m15_panel\\w11_tpu_fx_s5",
+      "push_rc": 0,
+      "push_out": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/devchaudharyyyy/trd-k1-w11-tpu-m15-fx-s5",
+      "pushed_at_utc": "2026-12-25T19:30:11.727924+00:00"
+    },
+    {
+      "slot": "w11_gpu1_fx_s6_xau",
+      "accel": "gpu",
+      "machine_shape": "NvidiaTeslaT4",
+      "iid": 1,
+      "username": "devchaudharyyyy",
+      "slug": "devchaudharyyyy/trd-k1-w11-gpu1-m15-fx-s6-xau",
+      "title": "TRD K1 W11 GPU1 M15 FX S6 XAU",
+      "symbols": [
+        "GBPUSD",
+        "GBPJPY",
+        "USDCHF",
+        "XAUUSD"
+      ],
+      "datasets": [
+        "devchaudharyyy2/trd-10yr-ticks-shard-6",
+        "devchaudharyyy2/trd-10yr-macro-xauusd",
+        "devchaudharyyyy/trd-10yr-code-sync"
+      ],
+      "kdir": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\kaggle_runs\\wave11_m15_panel\\w11_gpu1_fx_s6_xau",
+      "push_rc": 0,
+      "push_out": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/devchaudharyyyy/trd-k1-w11-gpu1-m15-fx-s6-xau",
+      "pushed_at_utc": "2026-12-25T19:30:25.830127+00:00"
+    },
+    {
+      "slot": "w11_gpu2_indices6",
+      "accel": "gpu",
+      "machine_shape": "NvidiaTeslaT4",
+      "iid": 1,
+      "username": "devchaudharyyyy",
+      "slug": "devchaudharyyyy/trd-k1-w11-gpu2-m15-indices6",
+      "title": "TRD K1 W11 GPU2 M15 Indices6",
+      "symbols": [
+        "DJI30",
+        "FRXEUR",
+        "GER40",
+        "HKXHKD",
+        "SPXUSD",
+        "UKXGBP"
+      ],
+      "datasets": [
+        "devchaudharyyy2/trd-10yr-macro-dji30",
+        "devchaudharyyy2/trd-10yr-macro-frxeur",
+        "devchaudharyyy2/trd-10yr-macro-ger40",
+        "devchaudharyyy2/trd-10yr-macro-hkxhkd",
+        "devchaudharyyy2/trd-10yr-macro-spxusd",
+        "devchaudharyyy2/trd-10yr-macro-ukxgbp",
+        "devchaudharyyyy/trd-10yr-code-sync"
+      ],
+      "kdir": "D:\\PROJECT\\TRD\\MODELS GENERATIONS\\BACKTEST\\kaggle_runs\\wave11_m15_panel\\w11_gpu2_indices6",
+      "push_rc": 0,
+      "push_out": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/devchaudharyyyy/trd-k1-w11-gpu2-m15-indices6",
+      "pushed_at_utc": "2026-12-25T19:30:40.963601+00:00"
+    }
+  ]
+}

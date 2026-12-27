@@ -1,0 +1,277 @@
+{
+  "slot": "s54_gpu1_hkx",
+  "accel": "gpu",
+  "status": "OK",
+  "fail": "",
+  "errors": [],
+  "parquet_file": "s54_idx_gb_s54_gpu1_hkx_trades.parquet",
+  "compression": "zstd",
+  "symbols": [
+    "HKXHKD"
+  ],
+  "strategy_count": 4,
+  "expected_strategy_count": 4,
+  "fleet_total_strategies": 19,
+  "eval_sl_multiplier": 0.5,
+  "eval_max_lot": 2.0,
+  "giveback_engine_sha256": "dcdffb56758d2a2689936404b441d25c6e64bbfafae3f1b1fb6cd0c9096caeca",
+  "variants": [
+    "GB_00_NONE_BASE",
+    "GB_01_T15_BE",
+    "GB_02_T20_BE",
+    "GB_03_T20_LOCK025",
+    "GB_04_T25_BE",
+    "GB_05_T25_LOCK050",
+    "GB_06_T30_LOCK050"
+  ],
+  "feature_columns": [
+    "spread_to_atr_ratio",
+    "sl_to_atr_ratio",
+    "tp_to_sl_ratio",
+    "vol_regime_ratio",
+    "gk_vol_zscore",
+    "h1_er20",
+    "h4_er20",
+    "dir_htf_align",
+    "dir_d1_mom",
+    "dir_ofi_align",
+    "micro_jump_share",
+    "is_thin_hour",
+    "is_peak_session",
+    "fri_close_prox"
+  ],
+  "parquet_column_count": 41,
+  "ctx_build_count": 58,
+  "nonfinite_feature_counts": {
+    "spread_to_atr_ratio": 0,
+    "sl_to_atr_ratio": 0,
+    "tp_to_sl_ratio": 0,
+    "vol_regime_ratio": 0,
+    "gk_vol_zscore": 0,
+    "h1_er20": 0,
+    "h4_er20": 0,
+    "dir_htf_align": 0,
+    "dir_d1_mom": 0,
+    "dir_ofi_align": 0,
+    "micro_jump_share": 0,
+    "is_thin_hour": 0,
+    "is_peak_session": 0,
+    "fri_close_prox": 0
+  },
+  "trades_1x_count": 10162,
+  "trades_stress13x_count": 10766,
+  "total_rows": 20928,
+  "variant_counts": {
+    "GB_00_NONE_BASE": 2988,
+    "GB_01_T15_BE": 2990,
+    "GB_02_T20_BE": 2990,
+    "GB_03_T20_LOCK025": 2991,
+    "GB_04_T25_BE": 2990,
+    "GB_05_T25_LOCK050": 2991,
+    "GB_06_T30_LOCK050": 2988
+  },
+  "trail_be_exit_counts": {
+    "GB_00_NONE_BASE": 0,
+    "GB_01_T15_BE": 572,
+    "GB_02_T20_BE": 375,
+    "GB_03_T20_LOCK025": 420,
+    "GB_04_T25_BE": 227,
+    "GB_05_T25_LOCK050": 283,
+    "GB_06_T30_LOCK050": 143
+  },
+  "per_strategy_counts": {
+    "HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "7f30a0e0049579530b7ec277f1182af5aee758ae7fbe131b6b1dcda9927e9160",
+      "signals_1x": 321,
+      "signals_stress13x": 339,
+      "trades_1x": 2077,
+      "trades_stress13x": 2198
+    },
+    "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "STRICT_DEPLOYABLE",
+      "in_non_overlapping": true,
+      "sha256": "31192e542973bf23eaa8837b279ce43ee2407566cb4ee65523b7987d0b1b1dd7",
+      "signals_1x": 538,
+      "signals_stress13x": 568,
+      "trades_1x": 3661,
+      "trades_stress13x": 3864
+    },
+    "HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "ea26f0d2458f0f90e8b9eb94d10a19b60e9e466fb416e3a6e51e3e97ea918d37",
+      "signals_1x": 328,
+      "signals_stress13x": 348,
+      "trades_1x": 2170,
+      "trades_stress13x": 2296
+    },
+    "HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824": {
+      "symbol": "HKXHKD",
+      "asset_class": "index",
+      "tier": "PORTFOLIO_COMPONENT",
+      "in_non_overlapping": true,
+      "sha256": "09ac4d0f445aec22887b424e0674fb685ea041046e0f945ff3d3e5c7224f4c90",
+      "signals_1x": 350,
+      "signals_stress13x": 372,
+      "trades_1x": 2254,
+      "trades_stress13x": 2408
+    }
+  },
+  "per_strategy_variant_counts": {
+    "HKXHKD_IXRC_NT_2X_CM_01M120_IX_24M240_0222": {
+      "GB_00_NONE_BASE": {
+        "1x": 296,
+        "stress13x": 313
+      },
+      "GB_01_T15_BE": {
+        "1x": 297,
+        "stress13x": 314
+      },
+      "GB_02_T20_BE": {
+        "1x": 297,
+        "stress13x": 314
+      },
+      "GB_03_T20_LOCK025": {
+        "1x": 297,
+        "stress13x": 315
+      },
+      "GB_04_T25_BE": {
+        "1x": 297,
+        "stress13x": 314
+      },
+      "GB_05_T25_LOCK050": {
+        "1x": 297,
+        "stress13x": 315
+      },
+      "GB_06_T30_LOCK050": {
+        "1x": 296,
+        "stress13x": 313
+      }
+    },
+    "HKXHKD_IXRC_NT_2X_IX_02M180_IX_10M120_0016": {
+      "GB_00_NONE_BASE": {
+        "1x": 523,
+        "stress13x": 552
+      },
+      "GB_01_T15_BE": {
+        "1x": 523,
+        "stress13x": 552
+      },
+      "GB_02_T20_BE": {
+        "1x": 523,
+        "stress13x": 552
+      },
+      "GB_03_T20_LOCK025": {
+        "1x": 523,
+        "stress13x": 552
+      },
+      "GB_04_T25_BE": {
+        "1x": 523,
+        "stress13x": 552
+      },
+      "GB_05_T25_LOCK050": {
+        "1x": 523,
+        "stress13x": 552
+      },
+      "GB_06_T30_LOCK050": {
+        "1x": 523,
+        "stress13x": 552
+      }
+    },
+    "HKXHKD_IXSC_NT_3X_MR_01M240_IX_13M240_CM_08M120_031213": {
+      "GB_00_NONE_BASE": {
+        "1x": 310,
+        "stress13x": 328
+      },
+      "GB_01_T15_BE": {
+        "1x": 310,
+        "stress13x": 328
+      },
+      "GB_02_T20_BE": {
+        "1x": 310,
+        "stress13x": 328
+      },
+      "GB_03_T20_LOCK025": {
+        "1x": 310,
+        "stress13x": 328
+      },
+      "GB_04_T25_BE": {
+        "1x": 310,
+        "stress13x": 328
+      },
+      "GB_05_T25_LOCK050": {
+        "1x": 310,
+        "stress13x": 328
+      },
+      "GB_06_T30_LOCK050": {
+        "1x": 310,
+        "stress13x": 328
+      }
+    },
+    "HKXHKD_IXSC_NT_4X_IX_14M180_SW_03M120_MR_01M180_HX_02M1_00010824": {
+      "GB_00_NONE_BASE": {
+        "1x": 322,
+        "stress13x": 344
+      },
+      "GB_01_T15_BE": {
+        "1x": 322,
+        "stress13x": 344
+      },
+      "GB_02_T20_BE": {
+        "1x": 322,
+        "stress13x": 344
+      },
+      "GB_03_T20_LOCK025": {
+        "1x": 322,
+        "stress13x": 344
+      },
+      "GB_04_T25_BE": {
+        "1x": 322,
+        "stress13x": 344
+      },
+      "GB_05_T25_LOCK050": {
+        "1x": 322,
+        "stress13x": 344
+      },
+      "GB_06_T30_LOCK050": {
+        "1x": 322,
+        "stress13x": 344
+      }
+    }
+  },
+  "symbol_era_spans": [
+    {
+      "symbol": "HKXHKD",
+      "era": "era_2015_2019",
+      "raw_era_name": "era_2013_2019",
+      "min_ts_ms": 1357518559565,
+      "max_ts_ms": 1578070797113,
+      "holdout_min_ts_ms": 1428386401710,
+      "holdout_max_ts_ms": 1507304697787,
+      "target_weeks_count": 365,
+      "holdout_weeks_count": 131,
+      "total_ticks": 57966702
+    },
+    {
+      "symbol": "HKXHKD",
+      "era": "era_2021_2026",
+      "raw_era_name": "era_2021_2024",
+      "min_ts_ms": 1609722900738,
+      "max_ts_ms": 1728061199685,
+      "holdout_min_ts_ms": 1647220500297,
+      "holdout_max_ts_ms": 1689958797725,
+      "target_weeks_count": 196,
+      "holdout_weeks_count": 71,
+      "total_ticks": 37784113
+    }
+  ],
+  "elapsed_sec": 398.56
+}

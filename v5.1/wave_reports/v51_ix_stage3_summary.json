@@ -1,0 +1,246 @@
+{
+  "pipeline": "V51_INDEX_FOCUS",
+  "stage": 3,
+  "harvested_utc": "2026-12-10T09:55:40.132504+00:00",
+  "max_overlap": 0.35,
+  "max_overlap_pct": 35.0,
+  "total_reports": 12,
+  "total_certified": 0,
+  "total_saved": 0,
+  "total_rejected_overlap": 0,
+  "total_rejected_syntax": 0,
+  "harvested_component_files": [
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage3_components/frxeur_ix_htf_proven_asym_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage3_components/frxeur_ix_htf_struct_asym_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage3_components/frxeur_ix_swing_cal_11_15_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage3_components/hkxhkd_ix_htf_proven_asym_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage3_components/hkxhkd_ix_htf_struct_asym_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage3_components/hkxhkd_ix_swing_cal_11_15_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage3_components/spxusd_ix_htf_proven_asym_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage3_components/spxusd_ix_htf_struct_asym_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage3_components/spxusd_ix_swing_cal_11_15_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage3_components/ukxgbp_ix_htf_proven_asym_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage3_components/ukxgbp_ix_htf_struct_asym_disc_components.json",
+    "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/scratch/v51_index_focus/stage3_components/ukxgbp_ix_swing_cal_11_15_disc_components.json"
+  ],
+  "rejected_overlap": [],
+  "rejected_syntax": [],
+  "results": [
+    {
+      "stage": 3,
+      "symbol": "FRXEUR",
+      "mode": "ix_htf_proven_asym",
+      "iid": 1,
+      "tested_configs": 3312,
+      "disc_survivors": 34,
+      "holdout_finalists": 5,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "frxeur_ix_htf_proven_asym_disc_components.json"
+      ],
+      "elapsed_s": 156.3,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/frxeur_ix_htf_proven_asym_report.json"
+    },
+    {
+      "stage": 3,
+      "symbol": "HKXHKD",
+      "mode": "ix_htf_proven_asym",
+      "iid": 2,
+      "tested_configs": 3312,
+      "disc_survivors": 7,
+      "holdout_finalists": 4,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "hkxhkd_ix_htf_proven_asym_disc_components.json"
+      ],
+      "elapsed_s": 69.4,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/hkxhkd_ix_htf_proven_asym_report.json"
+    },
+    {
+      "stage": 3,
+      "symbol": "SPXUSD",
+      "mode": "ix_htf_proven_asym",
+      "iid": 2,
+      "tested_configs": 3285,
+      "disc_survivors": 12,
+      "holdout_finalists": 3,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "spxusd_ix_htf_proven_asym_disc_components.json"
+      ],
+      "elapsed_s": 114.2,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/spxusd_ix_htf_proven_asym_report.json"
+    },
+    {
+      "stage": 3,
+      "symbol": "UKXGBP",
+      "mode": "ix_htf_proven_asym",
+      "iid": 6,
+      "tested_configs": 3312,
+      "disc_survivors": 9,
+      "holdout_finalists": 4,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "ukxgbp_ix_htf_proven_asym_disc_components.json"
+      ],
+      "elapsed_s": 136.6,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/ukxgbp_ix_htf_proven_asym_report.json"
+    },
+    {
+      "stage": 3,
+      "symbol": "FRXEUR",
+      "mode": "ix_htf_struct_asym",
+      "iid": 6,
+      "tested_configs": 4784,
+      "disc_survivors": 34,
+      "holdout_finalists": 5,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "frxeur_ix_htf_struct_asym_disc_components.json"
+      ],
+      "elapsed_s": 148.8,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/frxeur_ix_htf_struct_asym_report.json"
+    },
+    {
+      "stage": 3,
+      "symbol": "HKXHKD",
+      "mode": "ix_htf_struct_asym",
+      "iid": 2,
+      "tested_configs": 4614,
+      "disc_survivors": 4,
+      "holdout_finalists": 4,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "hkxhkd_ix_htf_struct_asym_disc_components.json"
+      ],
+      "elapsed_s": 110.5,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/hkxhkd_ix_htf_struct_asym_report.json"
+    },
+    {
+      "stage": 3,
+      "symbol": "SPXUSD",
+      "mode": "ix_htf_struct_asym",
+      "iid": 6,
+      "tested_configs": 4790,
+      "disc_survivors": 34,
+      "holdout_finalists": 6,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "spxusd_ix_htf_struct_asym_disc_components.json"
+      ],
+      "elapsed_s": 107.9,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/spxusd_ix_htf_struct_asym_report.json"
+    },
+    {
+      "stage": 3,
+      "symbol": "UKXGBP",
+      "mode": "ix_htf_struct_asym",
+      "iid": 2,
+      "tested_configs": 4803,
+      "disc_survivors": 27,
+      "holdout_finalists": 7,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "ukxgbp_ix_htf_struct_asym_disc_components.json"
+      ],
+      "elapsed_s": 192.9,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/ukxgbp_ix_htf_struct_asym_report.json"
+    },
+    {
+      "stage": 3,
+      "symbol": "FRXEUR",
+      "mode": "ix_swing_cal_11_15",
+      "iid": 6,
+      "tested_configs": 3840,
+      "disc_survivors": 12,
+      "holdout_finalists": 3,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "frxeur_ix_swing_cal_11_15_disc_components.json"
+      ],
+      "elapsed_s": 140.8,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/frxeur_ix_swing_cal_11_15_report.json"
+    },
+    {
+      "stage": 3,
+      "symbol": "HKXHKD",
+      "mode": "ix_swing_cal_11_15",
+      "iid": 2,
+      "tested_configs": 3840,
+      "disc_survivors": 12,
+      "holdout_finalists": 3,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "hkxhkd_ix_swing_cal_11_15_disc_components.json"
+      ],
+      "elapsed_s": 100.4,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/hkxhkd_ix_swing_cal_11_15_report.json"
+    },
+    {
+      "stage": 3,
+      "symbol": "SPXUSD",
+      "mode": "ix_swing_cal_11_15",
+      "iid": 6,
+      "tested_configs": 3840,
+      "disc_survivors": 15,
+      "holdout_finalists": 5,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "spxusd_ix_swing_cal_11_15_disc_components.json"
+      ],
+      "elapsed_s": 157.0,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/spxusd_ix_swing_cal_11_15_report.json"
+    },
+    {
+      "stage": 3,
+      "symbol": "UKXGBP",
+      "mode": "ix_swing_cal_11_15",
+      "iid": 2,
+      "tested_configs": 3840,
+      "disc_survivors": 5,
+      "holdout_finalists": 2,
+      "certified_count": 0,
+      "strategies_saved": 0,
+      "rejected_overlap_count": 0,
+      "rejected_syntax_count": 0,
+      "components_saved": [
+        "ukxgbp_ix_swing_cal_11_15_disc_components.json"
+      ],
+      "elapsed_s": 100.2,
+      "report_path": "D:/PROJECT/TRD/MODELS GENERATIONS/BACKTEST/v5.1/wave_reports/ukxgbp_ix_swing_cal_11_15_report.json"
+    }
+  ]
+}
